@@ -2,7 +2,7 @@
 
 <p align="center"><a href="https://nj-burrito.github.io/"><picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/signature/nj-signature-dark.gif">
-  <img src="docs/signature/nj-signature-light.gif" alt="Nader Alzghoul's signature" width="300">
+  <img src="docs/signature/nj-signature-light.gif" alt="Nader Alzghoul's signature" width="380">
 </picture></a></p>
 
 <h1 align="center">Open Camera</h1>
