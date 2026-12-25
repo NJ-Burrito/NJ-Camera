@@ -1,0 +1,507 @@
+{
+  "format_version": 1,
+  "id": "open-camera-looks-2026",
+  "name": "Open Looks",
+  "author": "Open Camera",
+  "effects": [
+    {
+      "id": "soft-portrait",
+      "name": "Soft portrait",
+      "description": "A gentle camera look tuned for flattering portrait color.",
+      "category": "Portrait",
+      "tags": [
+        "portrait",
+        "soft",
+        "natural",
+        "skin",
+        "call",
+        "meeting",
+        "everyday"
+      ],
+      "settings": {
+        "brightness": 0.03,
+        "contrast": 1.02,
+        "saturation": 0.9,
+        "mirror": false,
+        "monochrome": false
+      }
+    },
+    {
+      "id": "bright-portrait",
+      "name": "Bright portrait",
+      "description": "A gentle camera look tuned for flattering portrait color.",
+      "category": "Portrait",
+      "tags": [
+        "portrait",
+        "brighten",
+        "light",
+        "clear",
+        "call",
+        "meeting",
+        "fresh"
+      ],
+      "settings": {
+        "brightness": 0.08,
+        "contrast": 1.08,
+        "saturation": 1.05,
+        "mirror": false,
+        "monochrome": false
+      }
+    },
+    {
+      "id": "golden-hour",
+      "name": "Golden hour",
+      "description": "A gentle camera look tuned for flattering portrait color.",
+      "category": "Portrait",
+      "tags": [
+        "warm",
+        "golden",
+        "sunset",
+        "soft",
+        "portrait",
+        "summer"
+      ],
+      "settings": {
+        "brightness": 0.07,
+        "contrast": 1.08,
+        "saturation": 1.18,
+        "mirror": false,
+        "monochrome": false
+      }
+    },
+    {
+      "id": "dreamy-face",
+      "name": "Dreamy face",
+      "description": "A gentle camera look tuned for flattering portrait color.",
+      "category": "Portrait",
+      "tags": [
+        "portrait",
+        "dreamy",
+        "soft",
+        "pale",
+        "hazy",
+        "muted",
+        "calm"
+      ],
+      "settings": {
+        "brightness": 0.08,
+        "contrast": 0.95,
+        "saturation": 0.85,
+        "mirror": false,
+        "monochrome": false
+      }
+    },
+    {
+      "id": "vintage-fade",
+      "name": "Vintage fade",
+      "description": "An original film-inspired color grade.",
+      "category": "Film",
+      "tags": [
+        "vintage",
+        "faded",
+        "retro",
+        "matte",
+        "film",
+        "nostalgic",
+        "muted"
+      ],
+      "settings": {
+        "brightness": 0.08,
+        "contrast": 0.84,
+        "saturation": 0.7,
+        "mirror": false,
+        "monochrome": false
+      }
+    },
+    {
+      "id": "cine-warm",
+      "name": "Cine warm",
+      "description": "An original film-inspired color grade.",
+      "category": "Film",
+      "tags": [
+        "cinema",
+        "movie",
+        "warm",
+        "rich",
+        "film",
+        "stream",
+        "contrast"
+      ],
+      "settings": {
+        "brightness": 0.02,
+        "contrast": 1.12,
+        "saturation": 1.1,
+        "mirror": false,
+        "monochrome": false
+      }
+    },
+    {
+      "id": "cine-cool",
+      "name": "Cine cool",
+      "description": "An original film-inspired color grade.",
+      "category": "Film",
+      "tags": [
+        "cinema",
+        "movie",
+        "cold",
+        "film",
+        "restrained",
+        "contrast",
+        "serious"
+      ],
+      "settings": {
+        "brightness": -0.02,
+        "contrast": 1.1,
+        "saturation": 0.9,
+        "mirror": false,
+        "monochrome": false
+      }
+    },
+    {
+      "id": "muted-cinema",
+      "name": "Muted cinema",
+      "description": "An original film-inspired color grade.",
+      "category": "Film",
+      "tags": [
+        "cinema",
+        "movie",
+        "muted",
+        "desaturated",
+        "film",
+        "quiet",
+        "flat"
+      ],
+      "settings": {
+        "brightness": 0.02,
+        "contrast": 0.92,
+        "saturation": 0.72,
+        "mirror": false,
+        "monochrome": false
+      }
+    },
+    {
+      "id": "night-movie",
+      "name": "Night movie",
+      "description": "An original film-inspired color grade.",
+      "category": "Film",
+      "tags": [
+        "cinema",
+        "movie",
+        "night",
+        "dark",
+        "moody",
+        "film",
+        "thriller"
+      ],
+      "settings": {
+        "brightness": -0.04,
+        "contrast": 1.18,
+        "saturation": 0.82,
+        "mirror": false,
+        "monochrome": false
+      }
+    },
+    {
+      "id": "vivid-pop",
+      "name": "Vivid pop",
+      "description": "A bold color treatment made with the built-in color controls.",
+      "category": "Color",
+      "tags": [
+        "vivid",
+        "saturated",
+        "colourful",
+        "punchy",
+        "bright",
+        "stream",
+        "fun"
+      ],
+      "settings": {
+        "brightness": 0,
+        "contrast": 1.12,
+        "saturation": 1.48,
+        "mirror": false,
+        "monochrome": false
+      }
+    },
+    {
+      "id": "electric",
+      "name": "Electric",
+      "description": "A bold color treatment made with the built-in color controls.",
+      "category": "Color",
+      "tags": [
+        "electric",
+        "neon",
+        "bold",
+        "saturated",
+        "contrast",
+        "gaming",
+        "stream"
+      ],
+      "settings": {
+        "brightness": -0.02,
+        "contrast": 1.3,
+        "saturation": 1.55,
+        "mirror": false,
+        "monochrome": false
+      }
+    },
+    {
+      "id": "pastel",
+      "name": "Pastel",
+      "description": "A bold color treatment made with the built-in color controls.",
+      "category": "Color",
+      "tags": [
+        "pastel",
+        "pale",
+        "soft",
+        "airy",
+        "candy",
+        "spring",
+        "cute"
+      ],
+      "settings": {
+        "brightness": 0.1,
+        "contrast": 0.86,
+        "saturation": 1.15,
+        "mirror": false,
+        "monochrome": false
+      }
+    },
+    {
+      "id": "neon-night",
+      "name": "Neon night",
+      "description": "A bold color treatment made with the built-in color controls.",
+      "category": "Color",
+      "tags": [
+        "neon",
+        "night",
+        "dark",
+        "vivid",
+        "club",
+        "gaming",
+        "party"
+      ],
+      "settings": {
+        "brightness": -0.08,
+        "contrast": 1.22,
+        "saturation": 1.45,
+        "mirror": false,
+        "monochrome": false
+      }
+    },
+    {
+      "id": "silver-print",
+      "name": "Silver print",
+      "description": "A distinct monochrome tone using grayscale and contrast.",
+      "category": "Monochrome",
+      "tags": [
+        "black and white",
+        "monochrome",
+        "silver",
+        "classic",
+        "photo",
+        "portrait"
+      ],
+      "settings": {
+        "brightness": 0,
+        "contrast": 1.12,
+        "saturation": 1,
+        "mirror": false,
+        "monochrome": true
+      }
+    },
+    {
+      "id": "soft-mono",
+      "name": "Soft mono",
+      "description": "A distinct monochrome tone using grayscale and contrast.",
+      "category": "Monochrome",
+      "tags": [
+        "black and white",
+        "monochrome",
+        "soft",
+        "gentle",
+        "flat",
+        "portrait"
+      ],
+      "settings": {
+        "brightness": 0.05,
+        "contrast": 0.9,
+        "saturation": 1,
+        "mirror": false,
+        "monochrome": true
+      }
+    },
+    {
+      "id": "high-contrast-mono",
+      "name": "High contrast mono",
+      "description": "A distinct monochrome tone using grayscale and contrast.",
+      "category": "Monochrome",
+      "tags": [
+        "black and white",
+        "monochrome",
+        "contrast",
+        "dramatic",
+        "bold",
+        "graphic"
+      ],
+      "settings": {
+        "brightness": 0,
+        "contrast": 1.4,
+        "saturation": 1,
+        "mirror": false,
+        "monochrome": true
+      }
+    },
+    {
+      "id": "warm-gray",
+      "name": "Warm gray",
+      "description": "A distinct monochrome tone using grayscale and contrast.",
+      "category": "Monochrome",
+      "tags": [
+        "black and white",
+        "monochrome",
+        "grey",
+        "plain",
+        "neutral",
+        "calm"
+      ],
+      "settings": {
+        "brightness": 0.04,
+        "contrast": 1.02,
+        "saturation": 1,
+        "mirror": false,
+        "monochrome": true
+      }
+    },
+    {
+      "id": "noir",
+      "name": "Noir",
+      "description": "A distinct monochrome tone using grayscale and contrast.",
+      "category": "Monochrome",
+      "tags": [
+        "black and white",
+        "monochrome",
+        "noir",
+        "dark",
+        "detective",
+        "movie",
+        "shadow"
+      ],
+      "settings": {
+        "brightness": -0.08,
+        "contrast": 1.5,
+        "saturation": 1,
+        "mirror": false,
+        "monochrome": true
+      }
+    },
+    {
+      "id": "flat-mono",
+      "name": "Flat mono",
+      "description": "A distinct monochrome tone using grayscale and contrast.",
+      "category": "Monochrome",
+      "tags": [
+        "black and white",
+        "monochrome",
+        "flat",
+        "matte",
+        "faded",
+        "muted"
+      ],
+      "settings": {
+        "brightness": 0.02,
+        "contrast": 0.78,
+        "saturation": 1,
+        "mirror": false,
+        "monochrome": true
+      }
+    },
+    {
+      "id": "bright-mono",
+      "name": "Bright mono",
+      "description": "A distinct monochrome tone using grayscale and contrast.",
+      "category": "Monochrome",
+      "tags": [
+        "black and white",
+        "monochrome",
+        "bright",
+        "light",
+        "high key",
+        "clean"
+      ],
+      "settings": {
+        "brightness": 0.12,
+        "contrast": 1.1,
+        "saturation": 1,
+        "mirror": false,
+        "monochrome": true
+      }
+    },
+    {
+      "id": "cloudy-day",
+      "name": "Cloudy day",
+      "description": "A subtle brightness and contrast mood.",
+      "category": "Mood",
+      "tags": [
+        "cloudy",
+        "overcast",
+        "grey",
+        "muted",
+        "rainy",
+        "calm",
+        "soft"
+      ],
+      "settings": {
+        "brightness": -0.02,
+        "contrast": 0.9,
+        "saturation": 0.82,
+        "mirror": false,
+        "monochrome": false
+      }
+    },
+    {
+      "id": "low-key",
+      "name": "Low key",
+      "description": "A subtle brightness and contrast mood.",
+      "category": "Mood",
+      "tags": [
+        "dark",
+        "low key",
+        "moody",
+        "shadow",
+        "dramatic",
+        "night",
+        "evening"
+      ],
+      "settings": {
+        "brightness": -0.1,
+        "contrast": 1.2,
+        "saturation": 0.86,
+        "mirror": false,
+        "monochrome": false
+      }
+    },
+    {
+      "id": "airy",
+      "name": "Airy",
+      "description": "A subtle brightness and contrast mood.",
+      "category": "Mood",
+      "tags": [
+        "airy",
+        "bright",
+        "pale",
+        "light",
+        "soft",
+        "morning",
+        "clean"
+      ],
+      "settings": {
+        "brightness": 0.12,
+        "contrast": 0.84,
+        "saturation": 0.88,
+        "mirror": false,
+        "monochrome": false
+      }
+    }
+  ]
+}

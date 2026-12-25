@@ -1,0 +1,8966 @@
+{
+ "format_version": 2,
+ "id": "open-camera-effects",
+ "name": "Open Camera effects",
+ "author": "Open Camera",
+ "effects": [
+  {
+   "id": "round-glasses",
+   "name": "Round glasses",
+   "description": "Thin gold frames with clear lenses.",
+   "category": "Wear",
+   "tags": [
+    "glasses",
+    "eyewear",
+    "specs",
+    "gold",
+    "frames",
+    "smart",
+    "call"
+   ],
+   "params": [
+    {
+     "name": "size",
+     "min": 0.6,
+     "max": 1.6,
+     "default": 1.0,
+     "step": 0.05
+    },
+    {
+     "name": "height",
+     "min": -0.4,
+     "max": 0.4,
+     "default": 0.0,
+     "step": 0.01
+    }
+   ],
+   "layers": [
+    {
+     "type": "sprite",
+     "art": "temple-gold.svg",
+     "landmark": 168,
+     "offset": [
+      -0.5,
+      -0.005,
+      -0.22
+     ],
+     "size": [
+      0.6,
+      0.14
+     ],
+     "yaw": 90
+    },
+    {
+     "type": "sprite",
+     "art": "temple-gold.svg",
+     "landmark": 168,
+     "offset": [
+      0.5,
+      -0.005,
+      -0.22
+     ],
+     "size": [
+      0.6,
+      0.14
+     ],
+     "yaw": 90
+    },
+    {
+     "type": "sprite",
+     "art": "round-glasses.svg",
+     "landmark": 168,
+     "offset": [
+      0,
+      -0.035,
+      0.09
+     ],
+     "size": [
+      1.02,
+      0.4
+     ],
+     "bend": 28
+    }
+   ]
+  },
+  {
+   "id": "shades",
+   "name": "Shades",
+   "description": "Dark gradient sunglasses.",
+   "category": "Wear",
+   "tags": [
+    "glasses",
+    "sunglasses",
+    "eyewear",
+    "dark",
+    "summer",
+    "stream",
+    "style"
+   ],
+   "params": [
+    {
+     "name": "size",
+     "min": 0.6,
+     "max": 1.6,
+     "default": 1.0,
+     "step": 0.05
+    },
+    {
+     "name": "height",
+     "min": -0.4,
+     "max": 0.4,
+     "default": 0.0,
+     "step": 0.01
+    }
+   ],
+   "layers": [
+    {
+     "type": "sprite",
+     "art": "temple-dark.svg",
+     "landmark": 168,
+     "offset": [
+      -0.5,
+      -0.005,
+      -0.22
+     ],
+     "size": [
+      0.6,
+      0.14
+     ],
+     "yaw": 90
+    },
+    {
+     "type": "sprite",
+     "art": "temple-dark.svg",
+     "landmark": 168,
+     "offset": [
+      0.5,
+      -0.005,
+      -0.22
+     ],
+     "size": [
+      0.6,
+      0.14
+     ],
+     "yaw": 90
+    },
+    {
+     "type": "sprite",
+     "art": "shades.svg",
+     "landmark": 168,
+     "offset": [
+      0,
+      -0.035,
+      0.09
+     ],
+     "size": [
+      1.02,
+      0.4
+     ],
+     "bend": 28
+    }
+   ]
+  },
+  {
+   "id": "star-glasses",
+   "name": "Star glasses",
+   "description": "Pink star-shaped party glasses.",
+   "category": "Wear",
+   "tags": [
+    "glasses",
+    "eyewear",
+    "pink",
+    "party",
+    "birthday",
+    "disco",
+    "fun"
+   ],
+   "params": [
+    {
+     "name": "size",
+     "min": 0.6,
+     "max": 1.6,
+     "default": 1.0,
+     "step": 0.05
+    },
+    {
+     "name": "height",
+     "min": -0.4,
+     "max": 0.4,
+     "default": 0.0,
+     "step": 0.01
+    }
+   ],
+   "layers": [
+    {
+     "type": "sprite",
+     "art": "temple-pink.svg",
+     "landmark": 168,
+     "offset": [
+      -0.5,
+      -0.005,
+      -0.22
+     ],
+     "size": [
+      0.6,
+      0.14
+     ],
+     "yaw": 90
+    },
+    {
+     "type": "sprite",
+     "art": "temple-pink.svg",
+     "landmark": 168,
+     "offset": [
+      0.5,
+      -0.005,
+      -0.22
+     ],
+     "size": [
+      0.6,
+      0.14
+     ],
+     "yaw": 90
+    },
+    {
+     "type": "sprite",
+     "art": "star-glasses.svg",
+     "landmark": 168,
+     "offset": [
+      0,
+      -0.035,
+      0.09
+     ],
+     "size": [
+      1.02,
+      0.4
+     ],
+     "bend": 28
+    }
+   ]
+  },
+  {
+   "id": "cat-ears",
+   "name": "Cat ears",
+   "description": "Soft dark ears.",
+   "category": "Wear",
+   "tags": [
+    "ears",
+    "animal",
+    "kitten",
+    "headwear",
+    "black",
+    "cute",
+    "stream"
+   ],
+   "params": [
+    {
+     "name": "size",
+     "min": 0.6,
+     "max": 1.6,
+     "default": 1.0,
+     "step": 0.05
+    },
+    {
+     "name": "height",
+     "min": -0.4,
+     "max": 0.4,
+     "default": 0.0,
+     "step": 0.01
+    }
+   ],
+   "layers": [
+    {
+     "type": "sprite",
+     "art": "cat-ears.svg",
+     "landmark": 10,
+     "offset": [
+      0,
+      0.34,
+      -0.24
+     ],
+     "size": [
+      1.2,
+      0.52
+     ],
+     "bend": 50
+    }
+   ]
+  },
+  {
+   "id": "bunny-ears",
+   "name": "Bunny ears",
+   "description": "Tall white ears.",
+   "category": "Wear",
+   "tags": [
+    "ears",
+    "animal",
+    "rabbit",
+    "headwear",
+    "white",
+    "easter",
+    "cute"
+   ],
+   "params": [
+    {
+     "name": "size",
+     "min": 0.6,
+     "max": 1.6,
+     "default": 1.0,
+     "step": 0.05
+    },
+    {
+     "name": "height",
+     "min": -0.4,
+     "max": 0.4,
+     "default": 0.0,
+     "step": 0.01
+    }
+   ],
+   "layers": [
+    {
+     "type": "sprite",
+     "art": "bunny-ears.svg",
+     "landmark": 10,
+     "offset": [
+      0,
+      0.64,
+      -0.27
+     ],
+     "size": [
+      1.0,
+      1.0
+     ],
+     "bend": 35
+    }
+   ]
+  },
+  {
+   "id": "bear-ears",
+   "name": "Bear ears",
+   "description": "Round brown ears.",
+   "category": "Wear",
+   "tags": [
+    "ears",
+    "animal",
+    "teddy",
+    "headwear",
+    "brown",
+    "cute",
+    "cosy"
+   ],
+   "params": [
+    {
+     "name": "size",
+     "min": 0.6,
+     "max": 1.6,
+     "default": 1.0,
+     "step": 0.05
+    },
+    {
+     "name": "height",
+     "min": -0.4,
+     "max": 0.4,
+     "default": 0.0,
+     "step": 0.01
+    }
+   ],
+   "layers": [
+    {
+     "type": "sprite",
+     "art": "bear-ears.svg",
+     "landmark": 10,
+     "offset": [
+      0,
+      0.39,
+      -0.36
+     ],
+     "size": [
+      1.22,
+      0.46
+     ],
+     "bend": 60
+    }
+   ]
+  },
+  {
+   "id": "top-hat",
+   "name": "Top hat",
+   "description": "A tall black hat with a red band.",
+   "category": "Wear",
+   "tags": [
+    "hat",
+    "headwear",
+    "black",
+    "magician",
+    "formal",
+    "gentleman",
+    "show"
+   ],
+   "params": [
+    {
+     "name": "size",
+     "min": 0.6,
+     "max": 1.6,
+     "default": 1.0,
+     "step": 0.05
+    },
+    {
+     "name": "height",
+     "min": -0.4,
+     "max": 0.4,
+     "default": 0.0,
+     "step": 0.01
+    }
+   ],
+   "layers": [
+    {
+     "type": "sprite",
+     "art": "top-hat.svg",
+     "landmark": 10,
+     "offset": [
+      0,
+      0.56,
+      -0.14
+     ],
+     "size": [
+      1.34,
+      1.04
+     ],
+     "bend": 55
+    }
+   ]
+  },
+  {
+   "id": "crown",
+   "name": "Crown",
+   "description": "A gold crown with stones.",
+   "category": "Wear",
+   "tags": [
+    "headwear",
+    "king",
+    "queen",
+    "gold",
+    "royal",
+    "jewels",
+    "birthday",
+    "winner"
+   ],
+   "params": [
+    {
+     "name": "size",
+     "min": 0.6,
+     "max": 1.6,
+     "default": 1.0,
+     "step": 0.05
+    },
+    {
+     "name": "height",
+     "min": -0.4,
+     "max": 0.4,
+     "default": 0.0,
+     "step": 0.01
+    }
+   ],
+   "layers": [
+    {
+     "type": "sprite",
+     "art": "crown.svg",
+     "landmark": 10,
+     "offset": [
+      0,
+      0.36,
+      -0.08
+     ],
+     "size": [
+      1.02,
+      0.544
+     ],
+     "bend": 100
+    }
+   ]
+  },
+  {
+   "id": "party-hat",
+   "name": "Party hat",
+   "description": "A striped cone, worn at an angle.",
+   "category": "Wear",
+   "tags": [
+    "hat",
+    "headwear",
+    "birthday",
+    "celebration",
+    "stripes",
+    "fun",
+    "new year"
+   ],
+   "params": [
+    {
+     "name": "size",
+     "min": 0.6,
+     "max": 1.6,
+     "default": 1.0,
+     "step": 0.05
+    },
+    {
+     "name": "height",
+     "min": -0.4,
+     "max": 0.4,
+     "default": 0.0,
+     "step": 0.01
+    }
+   ],
+   "layers": [
+    {
+     "type": "sprite",
+     "art": "party-hat.svg",
+     "landmark": 10,
+     "offset": [
+      0.16,
+      0.45,
+      -0.24
+     ],
+     "size": [
+      0.58,
+      0.725
+     ],
+     "roll": -14
+    }
+   ]
+  },
+  {
+   "id": "flower-crown",
+   "name": "Flower crown",
+   "description": "A ring of spring flowers.",
+   "category": "Wear",
+   "tags": [
+    "flowers",
+    "headwear",
+    "spring",
+    "floral",
+    "wreath",
+    "wedding",
+    "summer",
+    "pink"
+   ],
+   "params": [
+    {
+     "name": "size",
+     "min": 0.6,
+     "max": 1.6,
+     "default": 1.0,
+     "step": 0.05
+    },
+    {
+     "name": "height",
+     "min": -0.4,
+     "max": 0.4,
+     "default": 0.0,
+     "step": 0.01
+    }
+   ],
+   "layers": [
+    {
+     "type": "sprite",
+     "art": "flower-crown.svg",
+     "landmark": 10,
+     "offset": [
+      0,
+      0.12,
+      -0.04
+     ],
+     "size": [
+      1.28,
+      0.43
+     ],
+     "bend": 120
+    }
+   ]
+  },
+  {
+   "id": "halo",
+   "name": "Halo",
+   "description": "A glowing ring overhead.",
+   "category": "Wear",
+   "tags": [
+    "angel",
+    "ring",
+    "glow",
+    "gold",
+    "headwear",
+    "saint",
+    "costume"
+   ],
+   "params": [
+    {
+     "name": "size",
+     "min": 0.6,
+     "max": 1.6,
+     "default": 1.0,
+     "step": 0.05
+    },
+    {
+     "name": "height",
+     "min": -0.4,
+     "max": 0.4,
+     "default": 0.0,
+     "step": 0.01
+    }
+   ],
+   "layers": [
+    {
+     "type": "sprite",
+     "art": "halo.svg",
+     "landmark": 10,
+     "offset": [
+      0,
+      0.52,
+      -0.33
+     ],
+     "size": [
+      0.92,
+      0.245
+     ]
+    }
+   ]
+  },
+  {
+   "id": "moustache",
+   "name": "Moustache",
+   "description": "A curled handlebar moustache.",
+   "category": "Wear",
+   "tags": [
+    "mustache",
+    "facial hair",
+    "handlebar",
+    "gentleman",
+    "brown",
+    "disguise",
+    "funny"
+   ],
+   "params": [
+    {
+     "name": "size",
+     "min": 0.6,
+     "max": 1.6,
+     "default": 1.0,
+     "step": 0.05
+    },
+    {
+     "name": "height",
+     "min": -0.4,
+     "max": 0.4,
+     "default": 0.0,
+     "step": 0.01
+    }
+   ],
+   "layers": [
+    {
+     "type": "sprite",
+     "art": "moustache.svg",
+     "landmark": 164,
+     "offset": [
+      0,
+      -0.025,
+      0.07
+     ],
+     "size": [
+      0.62,
+      0.22
+     ],
+     "bend": 45
+    }
+   ]
+  },
+  {
+   "id": "big-eyes",
+   "name": "Big eyes",
+   "description": "Larger eyes.",
+   "category": "Shape",
+   "tags": [
+    "eyes",
+    "face shape",
+    "cute",
+    "cartoon",
+    "anime",
+    "warp",
+    "funny"
+   ],
+   "params": [
+    {
+     "name": "amount",
+     "min": 0.0,
+     "max": 0.65,
+     "default": 0.52,
+     "step": 0.05
+    },
+    {
+     "name": "radius",
+     "min": 0.6,
+     "max": 1.5,
+     "default": 1.0,
+     "step": 0.05
+    }
+   ],
+   "layers": [
+    {
+     "type": "warp",
+     "kind": "big_eyes",
+     "amount": 0.52,
+     "radius": 1.0
+    }
+   ]
+  },
+  {
+   "id": "small-face",
+   "name": "Small face",
+   "description": "A smaller face in a normal head.",
+   "category": "Shape",
+   "tags": [
+    "face shape",
+    "tiny",
+    "big head",
+    "warp",
+    "funny",
+    "shrink"
+   ],
+   "params": [
+    {
+     "name": "amount",
+     "min": 0.0,
+     "max": 0.6,
+     "default": 0.38,
+     "step": 0.05
+    },
+    {
+     "name": "radius",
+     "min": 0.6,
+     "max": 1.5,
+     "default": 1.0,
+     "step": 0.05
+    }
+   ],
+   "layers": [
+    {
+     "type": "warp",
+     "kind": "small_face",
+     "amount": 0.38,
+     "radius": 1.0
+    }
+   ]
+  },
+  {
+   "id": "big-nose",
+   "name": "Balloon nose",
+   "description": "The nose swells out.",
+   "category": "Shape",
+   "tags": [
+    "nose",
+    "face shape",
+    "balloon",
+    "big",
+    "warp",
+    "funny",
+    "clown"
+   ],
+   "params": [
+    {
+     "name": "amount",
+     "min": 0.0,
+     "max": 0.8,
+     "default": 0.55,
+     "step": 0.05
+    },
+    {
+     "name": "radius",
+     "min": 0.6,
+     "max": 1.5,
+     "default": 1.0,
+     "step": 0.05
+    }
+   ],
+   "layers": [
+    {
+     "type": "warp",
+     "kind": "bulge",
+     "amount": 0.55,
+     "radius": 1.0
+    }
+   ]
+  },
+  {
+   "id": "swirl",
+   "name": "Swirl",
+   "description": "The middle of the face twists.",
+   "category": "Shape",
+   "tags": [
+    "twist",
+    "spiral",
+    "distortion",
+    "warp",
+    "funny",
+    "face shape",
+    "dizzy"
+   ],
+   "params": [
+    {
+     "name": "amount",
+     "min": -3.0,
+     "max": 3.0,
+     "default": 1.5,
+     "step": 0.05
+    },
+    {
+     "name": "radius",
+     "min": 0.6,
+     "max": 1.5,
+     "default": 1.0,
+     "step": 0.05
+    }
+   ],
+   "layers": [
+    {
+     "type": "warp",
+     "kind": "twirl",
+     "amount": 1.5,
+     "radius": 1.0
+    }
+   ]
+  },
+  {
+   "id": "wide-mouth",
+   "name": "Wide mouth",
+   "description": "A much broader mouth.",
+   "category": "Shape",
+   "tags": [
+    "mouth",
+    "smile",
+    "grin",
+    "face shape",
+    "warp",
+    "funny",
+    "lips"
+   ],
+   "params": [
+    {
+     "name": "amount",
+     "min": 0.0,
+     "max": 0.6,
+     "default": 0.58,
+     "step": 0.05
+    },
+    {
+     "name": "radius",
+     "min": 0.6,
+     "max": 1.5,
+     "default": 1.0,
+     "step": 0.05
+    }
+   ],
+   "layers": [
+    {
+     "type": "warp",
+     "kind": "wide_mouth",
+     "amount": 0.58,
+     "radius": 1.0
+    }
+   ]
+  },
+  {
+   "id": "freckles",
+   "name": "Freckles and blush",
+   "description": "Sun freckles with rosy cheeks.",
+   "category": "Paint",
+   "tags": [
+    "freckles",
+    "blush",
+    "face paint",
+    "makeup",
+    "summer",
+    "cute",
+    "rosy",
+    "call"
+   ],
+   "params": [
+    {
+     "name": "opacity",
+     "min": 0.0,
+     "max": 1.0,
+     "default": 1.0,
+     "step": 0.05
+    }
+   ],
+   "layers": [
+    {
+     "type": "paint",
+     "art": "freckles.svg",
+     "blend": "multiply"
+    }
+   ]
+  },
+  {
+   "id": "butterfly",
+   "name": "Butterfly paint",
+   "description": "Painted wings around the eyes.",
+   "category": "Paint",
+   "tags": [
+    "face paint",
+    "wings",
+    "blue",
+    "purple",
+    "festival",
+    "party",
+    "mask",
+    "summer"
+   ],
+   "params": [
+    {
+     "name": "opacity",
+     "min": 0.0,
+     "max": 1.0,
+     "default": 0.9,
+     "step": 0.05
+    }
+   ],
+   "layers": [
+    {
+     "type": "paint",
+     "art": "butterfly.svg",
+     "opacity": 0.9
+    }
+   ]
+  },
+  {
+   "id": "hero-mask",
+   "name": "Hero mask",
+   "description": "A painted red mask with a gold edge.",
+   "category": "Paint",
+   "tags": [
+    "mask",
+    "face paint",
+    "red",
+    "gold",
+    "superhero",
+    "costume",
+    "comic"
+   ],
+   "params": [
+    {
+     "name": "opacity",
+     "min": 0.0,
+     "max": 1.0,
+     "default": 1.0,
+     "step": 0.05
+    }
+   ],
+   "layers": [
+    {
+     "type": "paint",
+     "art": "hero-mask.svg"
+    }
+   ]
+  },
+  {
+   "id": "solid-colour",
+   "name": "Solid colour",
+   "description": "One colour behind you, green unless you choose, for OBS to key out.",
+   "category": "Background",
+   "tags": [
+    "background",
+    "green screen",
+    "chroma key",
+    "plain",
+    "stream",
+    "obs",
+    "key out"
+   ],
+   "params": [
+    {
+     "name": "red",
+     "min": 0,
+     "max": 255,
+     "default": 0,
+     "step": 1
+    },
+    {
+     "name": "green",
+     "min": 0,
+     "max": 255,
+     "default": 177,
+     "step": 1
+    },
+    {
+     "name": "blue",
+     "min": 0,
+     "max": 255,
+     "default": 64,
+     "step": 1
+    }
+   ],
+   "layers": [
+    {
+     "type": "background_color",
+     "color": [
+      0,
+      177,
+      64
+     ]
+    }
+   ]
+  },
+  {
+   "id": "soft-blur",
+   "name": "Blurred room",
+   "description": "Blurs what is behind you.",
+   "category": "Background",
+   "tags": [
+    "background",
+    "blur",
+    "bokeh",
+    "privacy",
+    "hide room",
+    "call",
+    "meeting",
+    "work"
+   ],
+   "params": [
+    {
+     "name": "blur",
+     "min": 0.02,
+     "max": 0.2,
+     "default": 0.09,
+     "step": 0.01
+    }
+   ],
+   "layers": [
+    {
+     "type": "background_blur",
+     "radius": 0.09
+    }
+   ]
+  },
+  {
+   "id": "sunset-shore",
+   "name": "Sunset shore",
+   "description": "Palms and a low sun behind you.",
+   "category": "Background",
+   "tags": [
+    "background",
+    "beach",
+    "sea",
+    "palms",
+    "holiday",
+    "summer",
+    "orange",
+    "travel"
+   ],
+   "params": [],
+   "layers": [
+    {
+     "type": "background_image",
+     "art": "sunset.svg"
+    }
+   ]
+  },
+  {
+   "id": "deep-space",
+   "name": "Deep space",
+   "description": "Stars and a ringed planet behind you.",
+   "category": "Background",
+   "tags": [
+    "background",
+    "space",
+    "stars",
+    "planet",
+    "galaxy",
+    "night",
+    "sci-fi"
+   ],
+   "params": [],
+   "layers": [
+    {
+     "type": "background_image",
+     "art": "space.svg"
+    }
+   ]
+  },
+  {
+   "id": "city-lights",
+   "name": "Soft lights",
+   "description": "A teal wall of out-of-focus lights.",
+   "category": "Background",
+   "tags": [
+    "background",
+    "bokeh",
+    "lights",
+    "teal",
+    "call",
+    "meeting",
+    "soft",
+    "evening"
+   ],
+   "params": [],
+   "layers": [
+    {
+     "type": "background_image",
+     "art": "bokeh.svg"
+    }
+   ]
+  },
+  {
+   "id": "love-breath",
+   "name": "Hearts",
+   "description": "Open your mouth and hearts float out.",
+   "category": "Triggered",
+   "tags": [
+    "hearts",
+    "love",
+    "particles",
+    "mouth",
+    "valentine",
+    "pink",
+    "trigger",
+    "stream",
+    "animated",
+    "open your mouth"
+   ],
+   "params": [
+    {
+     "name": "size",
+     "min": 0.5,
+     "max": 2.0,
+     "default": 1.0,
+     "step": 0.05
+    },
+    {
+     "name": "count",
+     "min": 4,
+     "max": 80,
+     "default": 22,
+     "step": 1
+    }
+   ],
+   "layers": [
+    {
+     "type": "particles",
+     "art": "heart.svg",
+     "trigger": "mouth_open",
+     "count": 22,
+     "size": 0.13,
+     "fall": -0.55,
+     "spread": 0.7,
+     "life": 1.8
+    }
+   ]
+  },
+  {
+   "id": "bubble-breath",
+   "name": "Bubbles",
+   "description": "Open your mouth and bubbles float out from behind you.",
+   "category": "Triggered",
+   "tags": [
+    "bubbles",
+    "particles",
+    "mouth",
+    "soap",
+    "playful",
+    "blue",
+    "trigger",
+    "stream",
+    "animated",
+    "open your mouth"
+   ],
+   "params": [
+    {
+     "name": "size",
+     "min": 0.5,
+     "max": 2.0,
+     "default": 1.0,
+     "step": 0.05
+    },
+    {
+     "name": "count",
+     "min": 4,
+     "max": 80,
+     "default": 28,
+     "step": 1
+    }
+   ],
+   "layers": [
+    {
+     "type": "particles",
+     "art": "bubble.svg",
+     "trigger": "mouth_open",
+     "count": 28,
+     "size": 0.14,
+     "fall": -0.38,
+     "spread": 2.0,
+     "life": 2.4,
+     "behind": true
+    }
+   ]
+  },
+  {
+   "id": "confetti-shout",
+   "name": "Confetti",
+   "description": "Open your mouth for confetti.",
+   "category": "Triggered",
+   "tags": [
+    "confetti",
+    "party",
+    "celebration",
+    "birthday",
+    "particles",
+    "mouth",
+    "trigger",
+    "winner",
+    "animated",
+    "open your mouth"
+   ],
+   "params": [
+    {
+     "name": "size",
+     "min": 0.5,
+     "max": 2.0,
+     "default": 1.0,
+     "step": 0.05
+    },
+    {
+     "name": "count",
+     "min": 4,
+     "max": 80,
+     "default": 70,
+     "step": 1
+    }
+   ],
+   "layers": [
+    {
+     "type": "particles",
+     "art": "confetti.svg",
+     "trigger": "mouth_open",
+     "count": 70,
+     "size": 0.19,
+     "fall": 0.5,
+     "spread": 1.7,
+     "life": 1.5
+    }
+   ]
+  },
+  {
+   "id": "blink-sparkle",
+   "name": "Sparkle blink",
+   "description": "Blink and sparkles fly out to both sides.",
+   "category": "Triggered",
+   "tags": [
+    "sparkle",
+    "stars",
+    "eyes",
+    "blink",
+    "magic",
+    "particles",
+    "trigger",
+    "glitter",
+    "animated"
+   ],
+   "params": [
+    {
+     "name": "size",
+     "min": 0.5,
+     "max": 2.0,
+     "default": 1.0,
+     "step": 0.05
+    },
+    {
+     "name": "count",
+     "min": 4,
+     "max": 80,
+     "default": 18,
+     "step": 1
+    }
+   ],
+   "layers": [
+    {
+     "type": "particles",
+     "art": "sparkle.svg",
+     "trigger": "blink",
+     "count": 18,
+     "size": 0.2,
+     "fall": -0.08,
+     "spread": 2.6,
+     "life": 1.1,
+     "behind": true
+    }
+   ]
+  },
+  {
+   "id": "golden-hour",
+   "name": "Golden hour",
+   "description": "Warm light with a soft edge.",
+   "category": "Looks",
+   "tags": [
+    "colour grade",
+    "warm",
+    "sunset",
+    "golden",
+    "soft",
+    "summer",
+    "call",
+    "filter"
+   ],
+   "params": [
+    {
+     "name": "saturation",
+     "min": 0.0,
+     "max": 2.0,
+     "default": 1.12,
+     "step": 0.05
+    },
+    {
+     "name": "vignette",
+     "min": 0.0,
+     "max": 1.0,
+     "default": 0.3,
+     "step": 0.05
+    }
+   ],
+   "layers": [
+    {
+     "type": "look",
+     "shadows": [
+      0.05,
+      0.015,
+      -0.02
+     ],
+     "highlights": [
+      1.08,
+      1.0,
+      0.86
+     ],
+     "gamma": 1.06,
+     "saturation": 1.12
+    },
+    {
+     "type": "vignette",
+     "amount": 0.3,
+     "radius": 0.5
+    }
+   ]
+  },
+  {
+   "id": "teal-evening",
+   "name": "Teal evening",
+   "description": "Cool shadows, warm skin.",
+   "category": "Looks",
+   "tags": [
+    "colour grade",
+    "teal",
+    "orange",
+    "evening",
+    "cinema",
+    "contrast",
+    "filter"
+   ],
+   "params": [
+    {
+     "name": "contrast",
+     "min": 0.6,
+     "max": 1.6,
+     "default": 1.12,
+     "step": 0.05
+    }
+   ],
+   "layers": [
+    {
+     "type": "look",
+     "shadows": [
+      -0.2,
+      0.11,
+      0.16
+     ],
+     "highlights": [
+      1.12,
+      0.99,
+      0.86
+     ],
+     "contrast": 1.12
+    }
+   ]
+  },
+  {
+   "id": "old-film",
+   "name": "Old film",
+   "description": "Black and white with grain.",
+   "category": "Looks",
+   "tags": [
+    "black and white",
+    "monochrome",
+    "vintage",
+    "retro",
+    "grain",
+    "movie",
+    "filter"
+   ],
+   "params": [
+    {
+     "name": "grain",
+     "min": 0.0,
+     "max": 0.4,
+     "default": 0.16,
+     "step": 0.01
+    },
+    {
+     "name": "vignette",
+     "min": 0.0,
+     "max": 1.0,
+     "default": 0.55,
+     "step": 0.05
+    }
+   ],
+   "layers": [
+    {
+     "type": "color",
+     "settings": {
+      "monochrome": true,
+      "contrast": 1.18
+     }
+    },
+    {
+     "type": "grain",
+     "amount": 0.16,
+     "size": 1.5
+    },
+    {
+     "type": "vignette",
+     "amount": 0.55,
+     "radius": 0.4
+    }
+   ]
+  },
+  {
+   "id": "dream-glow",
+   "name": "Dream glow",
+   "description": "Bright areas bloom softly.",
+   "category": "Looks",
+   "tags": [
+    "glow",
+    "bloom",
+    "dreamy",
+    "soft",
+    "pastel",
+    "wedding",
+    "filter"
+   ],
+   "params": [
+    {
+     "name": "bloom",
+     "min": 0.0,
+     "max": 2.0,
+     "default": 0.85,
+     "step": 0.05
+    }
+   ],
+   "layers": [
+    {
+     "type": "bloom",
+     "amount": 0.85,
+     "threshold": 0.55
+    },
+    {
+     "type": "look",
+     "shadows": [
+      0.05,
+      0.03,
+      0.08
+     ],
+     "gamma": 1.08,
+     "saturation": 1.05
+    }
+   ]
+  },
+  {
+   "id": "puppy",
+   "name": "Puppy",
+   "description": "Floppy ears, a wet nose and a tongue.",
+   "category": "Wear",
+   "tags": [
+    "dog",
+    "puppy",
+    "ears",
+    "nose",
+    "animal",
+    "tongue",
+    "cute",
+    "pet"
+   ],
+   "params": [
+    {
+     "name": "size",
+     "min": 0.6,
+     "max": 1.6,
+     "default": 1.0,
+     "step": 0.05
+    },
+    {
+     "name": "height",
+     "min": -0.4,
+     "max": 0.4,
+     "default": 0.0,
+     "step": 0.01
+    }
+   ],
+   "layers": [
+    {
+     "type": "sprite",
+     "art": "puppy-ears.svg",
+     "landmark": 10,
+     "offset": [
+      0,
+      0.0,
+      -0.12
+     ],
+     "size": [
+      1.6,
+      0.76
+     ],
+     "bend": 80
+    },
+    {
+     "type": "sprite",
+     "art": "puppy-tongue.svg",
+     "landmark": 14,
+     "offset": [
+      0,
+      -0.11,
+      0.05
+     ],
+     "size": [
+      0.2,
+      0.25
+     ]
+    },
+    {
+     "type": "sprite",
+     "art": "puppy-nose.svg",
+     "landmark": 4,
+     "offset": [
+      0,
+      -0.01,
+      0.015
+     ],
+     "size": [
+      0.28,
+      0.215
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fox",
+   "name": "Red fox",
+   "description": "Pointed rust ears and a small black nose.",
+   "category": "Wear",
+   "tags": [
+    "fox",
+    "ears",
+    "nose",
+    "animal",
+    "orange",
+    "forest",
+    "costume"
+   ],
+   "params": [
+    {
+     "name": "size",
+     "min": 0.6,
+     "max": 1.6,
+     "default": 1.0,
+     "step": 0.05
+    },
+    {
+     "name": "height",
+     "min": -0.4,
+     "max": 0.4,
+     "default": 0.0,
+     "step": 0.01
+    }
+   ],
+   "layers": [
+    {
+     "type": "sprite",
+     "art": "fox-ears.svg",
+     "landmark": 10,
+     "offset": [
+      0,
+      0.27,
+      -0.22
+     ],
+     "size": [
+      1.34,
+      0.68
+     ],
+     "bend": 55
+    },
+    {
+     "type": "sprite",
+     "art": "fox-nose.svg",
+     "landmark": 4,
+     "offset": [
+      0,
+      -0.005,
+      0.015
+     ],
+     "size": [
+      0.2,
+      0.145
+     ]
+    }
+   ]
+  },
+  {
+   "id": "panda",
+   "name": "Panda",
+   "description": "Round black ears and a button nose.",
+   "category": "Wear",
+   "tags": [
+    "panda",
+    "ears",
+    "nose",
+    "animal",
+    "black",
+    "bear",
+    "cute"
+   ],
+   "params": [
+    {
+     "name": "size",
+     "min": 0.6,
+     "max": 1.6,
+     "default": 1.0,
+     "step": 0.05
+    },
+    {
+     "name": "height",
+     "min": -0.4,
+     "max": 0.4,
+     "default": 0.0,
+     "step": 0.01
+    }
+   ],
+   "layers": [
+    {
+     "type": "paint",
+     "art": "panda-patches.svg",
+     "opacity": 1.0
+    },
+    {
+     "type": "sprite",
+     "art": "panda-ears.svg",
+     "landmark": 10,
+     "offset": [
+      0,
+      0.2,
+      -0.22
+     ],
+     "size": [
+      1.4,
+      0.56
+     ],
+     "bend": 60
+    },
+    {
+     "type": "sprite",
+     "art": "panda-nose.svg",
+     "landmark": 4,
+     "offset": [
+      0,
+      -0.005,
+      0.015
+     ],
+     "size": [
+      0.2,
+      0.145
+     ]
+    }
+   ]
+  },
+  {
+   "id": "antlers",
+   "name": "Antlers",
+   "description": "Branching antlers and a red nose.",
+   "category": "Wear",
+   "tags": [
+    "deer",
+    "reindeer",
+    "antlers",
+    "christmas",
+    "holiday",
+    "winter",
+    "nose",
+    "animal"
+   ],
+   "params": [
+    {
+     "name": "size",
+     "min": 0.6,
+     "max": 1.6,
+     "default": 1.0,
+     "step": 0.05
+    },
+    {
+     "name": "height",
+     "min": -0.4,
+     "max": 0.4,
+     "default": 0.0,
+     "step": 0.01
+    }
+   ],
+   "layers": [
+    {
+     "type": "sprite",
+     "art": "antlers.svg",
+     "landmark": 10,
+     "offset": [
+      0,
+      0.43,
+      -0.24
+     ],
+     "size": [
+      1.6,
+      0.82
+     ],
+     "bend": 40
+    },
+    {
+     "type": "sprite",
+     "art": "deer-nose.svg",
+     "landmark": 4,
+     "offset": [
+      0,
+      -0.005,
+      0.02
+     ],
+     "size": [
+      0.23,
+      0.17
+     ]
+    }
+   ]
+  },
+  {
+   "id": "little-horns",
+   "name": "Little horns",
+   "description": "Two curved red horns.",
+   "category": "Wear",
+   "tags": [
+    "horns",
+    "devil",
+    "imp",
+    "red",
+    "halloween",
+    "costume",
+    "cheeky"
+   ],
+   "params": [
+    {
+     "name": "size",
+     "min": 0.6,
+     "max": 1.6,
+     "default": 1.0,
+     "step": 0.05
+    },
+    {
+     "name": "height",
+     "min": -0.4,
+     "max": 0.4,
+     "default": 0.0,
+     "step": 0.01
+    }
+   ],
+   "layers": [
+    {
+     "type": "sprite",
+     "art": "little-horns.svg",
+     "landmark": 10,
+     "offset": [
+      0,
+      0.17,
+      -0.12
+     ],
+     "size": [
+      1.0,
+      0.452
+     ],
+     "bend": 60
+    }
+   ]
+  },
+  {
+   "id": "unicorn",
+   "name": "Unicorn horn",
+   "description": "A golden horn with a pastel mane.",
+   "category": "Wear",
+   "tags": [
+    "unicorn",
+    "horn",
+    "fantasy",
+    "magic",
+    "pastel",
+    "rainbow",
+    "animal",
+    "pink"
+   ],
+   "params": [
+    {
+     "name": "size",
+     "min": 0.6,
+     "max": 1.6,
+     "default": 1.0,
+     "step": 0.05
+    },
+    {
+     "name": "height",
+     "min": -0.4,
+     "max": 0.4,
+     "default": 0.0,
+     "step": 0.01
+    }
+   ],
+   "layers": [
+    {
+     "type": "sprite",
+     "art": "unicorn.svg",
+     "landmark": 10,
+     "offset": [
+      0,
+      0.3,
+      -0.06
+     ],
+     "size": [
+      0.95,
+      0.708
+     ],
+     "bend": 40
+    }
+   ]
+  },
+  {
+   "id": "headphones",
+   "name": "Headphones",
+   "description": "Big teal cans over your ears.",
+   "category": "Wear",
+   "tags": [
+    "headset",
+    "music",
+    "gaming",
+    "stream",
+    "audio",
+    "teal",
+    "podcast",
+    "dj"
+   ],
+   "params": [
+    {
+     "name": "size",
+     "min": 0.6,
+     "max": 1.6,
+     "default": 1.0,
+     "step": 0.05
+    },
+    {
+     "name": "height",
+     "min": -0.4,
+     "max": 0.4,
+     "default": 0.0,
+     "step": 0.01
+    }
+   ],
+   "layers": [
+    {
+     "type": "sprite",
+     "art": "headphones.svg",
+     "landmark": 10,
+     "offset": [
+      0,
+      -0.17,
+      -0.3
+     ],
+     "size": [
+      1.5,
+      1.15
+     ],
+     "bend": 20
+    }
+   ]
+  },
+  {
+   "id": "wizard-hat",
+   "name": "Star hat",
+   "description": "A tall violet hat scattered with stars.",
+   "category": "Wear",
+   "tags": [
+    "hat",
+    "wizard",
+    "witch",
+    "magic",
+    "purple",
+    "stars",
+    "halloween",
+    "headwear"
+   ],
+   "params": [
+    {
+     "name": "size",
+     "min": 0.6,
+     "max": 1.6,
+     "default": 1.0,
+     "step": 0.05
+    },
+    {
+     "name": "height",
+     "min": -0.4,
+     "max": 0.4,
+     "default": 0.0,
+     "step": 0.01
+    }
+   ],
+   "layers": [
+    {
+     "type": "sprite",
+     "art": "wizard-hat.svg",
+     "landmark": 10,
+     "offset": [
+      0.02,
+      0.56,
+      -0.16
+     ],
+     "size": [
+      1.3,
+      1.207
+     ],
+     "bend": 50
+    }
+   ]
+  },
+  {
+   "id": "beanie",
+   "name": "Bobble beanie",
+   "description": "A knitted mustard cap with a bobble.",
+   "category": "Wear",
+   "tags": [
+    "hat",
+    "beanie",
+    "knit",
+    "winter",
+    "cosy",
+    "orange",
+    "headwear",
+    "casual"
+   ],
+   "params": [
+    {
+     "name": "size",
+     "min": 0.6,
+     "max": 1.6,
+     "default": 1.0,
+     "step": 0.05
+    },
+    {
+     "name": "height",
+     "min": -0.4,
+     "max": 0.4,
+     "default": 0.0,
+     "step": 0.01
+    }
+   ],
+   "layers": [
+    {
+     "type": "sprite",
+     "art": "beanie.svg",
+     "landmark": 10,
+     "offset": [
+      0,
+      0.2,
+      -0.06
+     ],
+     "size": [
+      1.42,
+      0.93
+     ],
+     "bend": 100
+    }
+   ]
+  },
+  {
+   "id": "heart-glasses",
+   "name": "Heart glasses",
+   "description": "Rosy heart-shaped lenses.",
+   "category": "Wear",
+   "tags": [
+    "glasses",
+    "eyewear",
+    "hearts",
+    "pink",
+    "love",
+    "valentine",
+    "party",
+    "cute"
+   ],
+   "params": [
+    {
+     "name": "size",
+     "min": 0.6,
+     "max": 1.6,
+     "default": 1.0,
+     "step": 0.05
+    },
+    {
+     "name": "height",
+     "min": -0.4,
+     "max": 0.4,
+     "default": 0.0,
+     "step": 0.01
+    }
+   ],
+   "layers": [
+    {
+     "type": "sprite",
+     "art": "temple-pink.svg",
+     "landmark": 168,
+     "offset": [
+      -0.5,
+      -0.005,
+      -0.22
+     ],
+     "size": [
+      0.6,
+      0.14
+     ],
+     "yaw": 90
+    },
+    {
+     "type": "sprite",
+     "art": "temple-pink.svg",
+     "landmark": 168,
+     "offset": [
+      0.5,
+      -0.005,
+      -0.22
+     ],
+     "size": [
+      0.6,
+      0.14
+     ],
+     "yaw": 90
+    },
+    {
+     "type": "sprite",
+     "art": "heart-glasses.svg",
+     "landmark": 168,
+     "offset": [
+      0,
+      -0.035,
+      0.09
+     ],
+     "size": [
+      1.02,
+      0.4
+     ],
+     "bend": 28
+    }
+   ]
+  },
+  {
+   "id": "aviators",
+   "name": "Aviators",
+   "description": "Green mirrored teardrop lenses.",
+   "category": "Wear",
+   "tags": [
+    "glasses",
+    "sunglasses",
+    "eyewear",
+    "pilot",
+    "gold",
+    "green",
+    "retro",
+    "summer"
+   ],
+   "params": [
+    {
+     "name": "size",
+     "min": 0.6,
+     "max": 1.6,
+     "default": 1.0,
+     "step": 0.05
+    },
+    {
+     "name": "height",
+     "min": -0.4,
+     "max": 0.4,
+     "default": 0.0,
+     "step": 0.01
+    }
+   ],
+   "layers": [
+    {
+     "type": "sprite",
+     "art": "temple-gold.svg",
+     "landmark": 168,
+     "offset": [
+      -0.5,
+      -0.005,
+      -0.22
+     ],
+     "size": [
+      0.6,
+      0.14
+     ],
+     "yaw": 90
+    },
+    {
+     "type": "sprite",
+     "art": "temple-gold.svg",
+     "landmark": 168,
+     "offset": [
+      0.5,
+      -0.005,
+      -0.22
+     ],
+     "size": [
+      0.6,
+      0.14
+     ],
+     "yaw": 90
+    },
+    {
+     "type": "sprite",
+     "art": "aviators.svg",
+     "landmark": 168,
+     "offset": [
+      0,
+      -0.035,
+      0.09
+     ],
+     "size": [
+      1.02,
+      0.4
+     ],
+     "bend": 28
+    }
+   ]
+  },
+  {
+   "id": "beard",
+   "name": "Full beard",
+   "description": "A thick brown beard and moustache.",
+   "category": "Wear",
+   "tags": [
+    "beard",
+    "facial hair",
+    "moustache",
+    "brown",
+    "disguise",
+    "lumberjack",
+    "funny"
+   ],
+   "params": [
+    {
+     "name": "size",
+     "min": 0.6,
+     "max": 1.6,
+     "default": 1.0,
+     "step": 0.05
+    },
+    {
+     "name": "height",
+     "min": -0.4,
+     "max": 0.4,
+     "default": 0.0,
+     "step": 0.01
+    }
+   ],
+   "layers": [
+    {
+     "type": "sprite",
+     "art": "beard.svg",
+     "landmark": 13,
+     "offset": [
+      0,
+      -0.02,
+      -0.01
+     ],
+     "size": [
+      0.98,
+      0.692
+     ],
+     "bend": 90
+    }
+   ]
+  },
+  {
+   "id": "clown-nose",
+   "name": "Clown nose",
+   "description": "A shiny red nose.",
+   "category": "Wear",
+   "tags": [
+    "nose",
+    "clown",
+    "red",
+    "circus",
+    "party",
+    "funny",
+    "charity"
+   ],
+   "params": [
+    {
+     "name": "size",
+     "min": 0.6,
+     "max": 1.6,
+     "default": 1.0,
+     "step": 0.05
+    },
+    {
+     "name": "height",
+     "min": -0.4,
+     "max": 0.4,
+     "default": 0.0,
+     "step": 0.01
+    }
+   ],
+   "layers": [
+    {
+     "type": "sprite",
+     "art": "clown-nose.svg",
+     "landmark": 4,
+     "offset": [
+      0,
+      0.0,
+      0.035
+     ],
+     "size": [
+      0.29,
+      0.29
+     ]
+    }
+   ]
+  },
+  {
+   "id": "masquerade",
+   "name": "Masquerade",
+   "description": "A violet velvet mask with feathers.",
+   "category": "Wear",
+   "tags": [
+    "mask",
+    "carnival",
+    "venetian",
+    "feathers",
+    "purple",
+    "gold",
+    "ball",
+    "costume"
+   ],
+   "params": [
+    {
+     "name": "size",
+     "min": 0.6,
+     "max": 1.6,
+     "default": 1.0,
+     "step": 0.05
+    },
+    {
+     "name": "height",
+     "min": -0.4,
+     "max": 0.4,
+     "default": 0.0,
+     "step": 0.01
+    }
+   ],
+   "layers": [
+    {
+     "type": "sprite",
+     "art": "masquerade.svg",
+     "landmark": 168,
+     "offset": [
+      0,
+      0.047,
+      0.03
+     ],
+     "size": [
+      1.3,
+      0.748
+     ],
+     "bend": 30
+    }
+   ]
+  },
+  {
+   "id": "tiger",
+   "name": "Tiger paint",
+   "description": "Orange and black stripes with a dark nose.",
+   "category": "Paint",
+   "tags": [
+    "face paint",
+    "animal",
+    "stripes",
+    "orange",
+    "wild",
+    "festival",
+    "halloween",
+    "kids"
+   ],
+   "params": [
+    {
+     "name": "opacity",
+     "min": 0.0,
+     "max": 1.0,
+     "default": 0.92,
+     "step": 0.05
+    }
+   ],
+   "layers": [
+    {
+     "type": "paint",
+     "art": "tiger.svg",
+     "opacity": 0.92
+    }
+   ]
+  },
+  {
+   "id": "whiskers",
+   "name": "Whiskers",
+   "description": "A pink nose, whiskers and flicked liner.",
+   "category": "Paint",
+   "tags": [
+    "face paint",
+    "cat",
+    "kitten",
+    "nose",
+    "pink",
+    "cute",
+    "halloween",
+    "animal"
+   ],
+   "params": [
+    {
+     "name": "opacity",
+     "min": 0.0,
+     "max": 1.0,
+     "default": 1.0,
+     "step": 0.05
+    }
+   ],
+   "layers": [
+    {
+     "type": "paint",
+     "art": "whiskers.svg",
+     "opacity": 1.0
+    }
+   ]
+  },
+  {
+   "id": "marigold-skull",
+   "name": "Marigold skull",
+   "description": "A flowered sugar-skull face.",
+   "category": "Paint",
+   "tags": [
+    "face paint",
+    "skull",
+    "day of the dead",
+    "halloween",
+    "flowers",
+    "festival",
+    "white"
+   ],
+   "params": [
+    {
+     "name": "opacity",
+     "min": 0.0,
+     "max": 1.0,
+     "default": 0.95,
+     "step": 0.05
+    }
+   ],
+   "layers": [
+    {
+     "type": "paint",
+     "art": "marigold-skull.svg",
+     "opacity": 0.95
+    }
+   ]
+  },
+  {
+   "id": "star-cheeks",
+   "name": "Star glitter",
+   "description": "Glitter and little stars across the cheeks.",
+   "category": "Paint",
+   "tags": [
+    "face paint",
+    "glitter",
+    "stars",
+    "sparkle",
+    "festival",
+    "party",
+    "makeup"
+   ],
+   "params": [
+    {
+     "name": "opacity",
+     "min": 0.0,
+     "max": 1.0,
+     "default": 1.0,
+     "step": 0.05
+    }
+   ],
+   "layers": [
+    {
+     "type": "paint",
+     "art": "star-cheeks.svg",
+     "opacity": 1.0
+    }
+   ]
+  },
+  {
+   "id": "glam",
+   "name": "Evening makeup",
+   "description": "Red lips, winged liner, shadow and blush.",
+   "category": "Paint",
+   "tags": [
+    "makeup",
+    "lipstick",
+    "eyeliner",
+    "beauty",
+    "red lips",
+    "glamour",
+    "call"
+   ],
+   "params": [
+    {
+     "name": "opacity",
+     "min": 0.0,
+     "max": 1.0,
+     "default": 0.9,
+     "step": 0.05
+    }
+   ],
+   "layers": [
+    {
+     "type": "paint",
+     "art": "glam.svg",
+     "opacity": 0.9
+    }
+   ]
+  },
+  {
+   "id": "dragon-breath",
+   "name": "Dragon breath",
+   "description": "Open your mouth to breathe fire.",
+   "category": "Triggered",
+   "tags": [
+    "fire",
+    "flames",
+    "dragon",
+    "orange",
+    "mouth",
+    "game",
+    "stream",
+    "particles",
+    "trigger",
+    "animated",
+    "open your mouth"
+   ],
+   "params": [
+    {
+     "name": "size",
+     "min": 0.5,
+     "max": 2.0,
+     "default": 1.0,
+     "step": 0.05
+    },
+    {
+     "name": "count",
+     "min": 4,
+     "max": 80,
+     "default": 44,
+     "step": 1
+    }
+   ],
+   "layers": [
+    {
+     "type": "particles",
+     "art": "flame.svg",
+     "trigger": "mouth_open",
+     "count": 44,
+     "size": 0.19,
+     "fall": 1.1,
+     "spread": 1.2,
+     "life": 0.9
+    }
+   ]
+  },
+  {
+   "id": "song-notes",
+   "name": "Sing out",
+   "description": "Open your mouth and notes float up.",
+   "category": "Triggered",
+   "tags": [
+    "music",
+    "notes",
+    "singing",
+    "karaoke",
+    "mouth",
+    "song",
+    "particles",
+    "trigger",
+    "animated",
+    "open your mouth"
+   ],
+   "params": [
+    {
+     "name": "size",
+     "min": 0.5,
+     "max": 2.0,
+     "default": 1.0,
+     "step": 0.05
+    },
+    {
+     "name": "count",
+     "min": 4,
+     "max": 80,
+     "default": 16,
+     "step": 1
+    }
+   ],
+   "layers": [
+    {
+     "type": "particles",
+     "art": "note.svg",
+     "trigger": "mouth_open",
+     "count": 16,
+     "size": 0.17,
+     "fall": -0.45,
+     "spread": 1.4,
+     "life": 2.0
+    }
+   ]
+  },
+  {
+   "id": "blown-kisses",
+   "name": "Kisses",
+   "description": "Blink to send kisses.",
+   "category": "Triggered",
+   "tags": [
+    "kiss",
+    "lips",
+    "love",
+    "blink",
+    "red",
+    "flirt",
+    "valentine",
+    "particles",
+    "trigger",
+    "animated"
+   ],
+   "params": [
+    {
+     "name": "size",
+     "min": 0.5,
+     "max": 2.0,
+     "default": 1.0,
+     "step": 0.05
+    },
+    {
+     "name": "count",
+     "min": 4,
+     "max": 80,
+     "default": 10,
+     "step": 1
+    }
+   ],
+   "layers": [
+    {
+     "type": "particles",
+     "art": "kiss.svg",
+     "trigger": "blink",
+     "count": 10,
+     "size": 0.2,
+     "fall": -0.45,
+     "spread": 1.1,
+     "life": 1.6
+    }
+   ]
+  },
+  {
+   "id": "petal-shower",
+   "name": "Petal shower",
+   "description": "Open your mouth for a drift of petals.",
+   "category": "Triggered",
+   "tags": [
+    "petals",
+    "flowers",
+    "blossom",
+    "spring",
+    "pink",
+    "wedding",
+    "mouth",
+    "particles",
+    "trigger",
+    "animated",
+    "open your mouth"
+   ],
+   "params": [
+    {
+     "name": "size",
+     "min": 0.5,
+     "max": 2.0,
+     "default": 1.0,
+     "step": 0.05
+    },
+    {
+     "name": "count",
+     "min": 4,
+     "max": 80,
+     "default": 45,
+     "step": 1
+    }
+   ],
+   "layers": [
+    {
+     "type": "particles",
+     "art": "petal.svg",
+     "trigger": "mouth_open",
+     "count": 45,
+     "size": 0.18,
+     "fall": -0.12,
+     "spread": 2.2,
+     "life": 2.4
+    }
+   ]
+  },
+  {
+   "id": "book-room",
+   "name": "Bookshelves",
+   "description": "A warm wall of books behind you.",
+   "category": "Background",
+   "tags": [
+    "background",
+    "books",
+    "library",
+    "office",
+    "study",
+    "call",
+    "meeting",
+    "work",
+    "warm"
+   ],
+   "layers": [
+    {
+     "type": "background_image",
+     "art": "room-books.svg"
+    }
+   ]
+  },
+  {
+   "id": "brick-loft",
+   "name": "Brick loft",
+   "description": "A brick wall, a tall window and a lamp.",
+   "category": "Background",
+   "tags": [
+    "background",
+    "brick",
+    "office",
+    "window",
+    "plant",
+    "call",
+    "meeting",
+    "home",
+    "work"
+   ],
+   "layers": [
+    {
+     "type": "background_image",
+     "art": "room-loft.svg"
+    }
+   ]
+  },
+  {
+   "id": "night-city",
+   "name": "Night city",
+   "description": "Lit towers under a crescent moon.",
+   "category": "Background",
+   "tags": [
+    "background",
+    "city",
+    "skyline",
+    "night",
+    "moon",
+    "buildings",
+    "evening",
+    "stream",
+    "purple"
+   ],
+   "layers": [
+    {
+     "type": "background_image",
+     "art": "room-city.svg"
+    }
+   ]
+  },
+  {
+   "id": "forest-walk",
+   "name": "Forest light",
+   "description": "Sunbeams between the trees.",
+   "category": "Background",
+   "tags": [
+    "background",
+    "forest",
+    "trees",
+    "nature",
+    "green",
+    "outdoors",
+    "sunny",
+    "calm"
+   ],
+   "layers": [
+    {
+     "type": "background_image",
+     "art": "room-forest.svg"
+    }
+   ]
+  },
+  {
+   "id": "northern-lights",
+   "name": "Northern lights",
+   "description": "An aurora over snowy peaks.",
+   "category": "Background",
+   "tags": [
+    "background",
+    "aurora",
+    "night",
+    "sky",
+    "stars",
+    "mountains",
+    "snow",
+    "winter",
+    "green"
+   ],
+   "layers": [
+    {
+     "type": "background_image",
+     "art": "room-aurora.svg"
+    }
+   ]
+  },
+  {
+   "id": "photo-studio",
+   "name": "Photo studio",
+   "description": "A pale backdrop with studio lamps.",
+   "category": "Background",
+   "tags": [
+    "background",
+    "studio",
+    "plain",
+    "white",
+    "clean",
+    "interview",
+    "call",
+    "professional"
+   ],
+   "layers": [
+    {
+     "type": "background_image",
+     "art": "room-studio.svg"
+    }
+   ]
+  },
+  {
+   "id": "soft-skin",
+   "name": "Soft skin",
+   "description": "Gentle, warm and even, for calls.",
+   "category": "Looks",
+   "tags": [
+    "colour grade",
+    "color",
+    "filter",
+    "skin",
+    "call",
+    "meeting",
+    "soft",
+    "warm",
+    "flattering",
+    "natural"
+   ],
+   "params": [
+    {
+     "name": "saturation",
+     "min": 0.0,
+     "max": 2.0,
+     "default": 0.98,
+     "step": 0.05
+    },
+    {
+     "name": "contrast",
+     "min": 0.6,
+     "max": 1.6,
+     "default": 0.92,
+     "step": 0.05
+    },
+    {
+     "name": "bloom",
+     "min": 0.0,
+     "max": 2.0,
+     "default": 0.35,
+     "step": 0.05
+    }
+   ],
+   "layers": [
+    {
+     "type": "bloom",
+     "amount": 0.35,
+     "threshold": 0.45
+    },
+    {
+     "type": "look",
+     "shadows": [
+      0.07,
+      0.03,
+      0.0
+     ],
+     "highlights": [
+      1.08,
+      1.0,
+      0.9
+     ],
+     "gamma": 1.14,
+     "contrast": 0.92,
+     "saturation": 0.98
+    }
+   ]
+  },
+  {
+   "id": "bright-call",
+   "name": "Bright call",
+   "description": "Lifts a dim room without changing colours.",
+   "category": "Looks",
+   "tags": [
+    "colour grade",
+    "color",
+    "filter",
+    "call",
+    "meeting",
+    "brighten",
+    "light",
+    "dim room",
+    "natural",
+    "clear"
+   ],
+   "params": [
+    {
+     "name": "saturation",
+     "min": 0.0,
+     "max": 2.0,
+     "default": 1.08,
+     "step": 0.05
+    },
+    {
+     "name": "contrast",
+     "min": 0.6,
+     "max": 1.6,
+     "default": 1.05,
+     "step": 0.05
+    }
+   ],
+   "layers": [
+    {
+     "type": "look",
+     "shadows": [
+      0.02,
+      0.02,
+      0.025
+     ],
+     "highlights": [
+      1.04,
+      1.04,
+      1.04
+     ],
+     "gamma": 1.34,
+     "contrast": 1.05,
+     "saturation": 1.08
+    }
+   ]
+  },
+  {
+   "id": "amber-noon",
+   "name": "Amber noon",
+   "description": "Strong orange sunlight.",
+   "category": "Looks",
+   "tags": [
+    "colour grade",
+    "color",
+    "filter",
+    "warm",
+    "amber",
+    "orange",
+    "sunny",
+    "summer",
+    "bright"
+   ],
+   "params": [
+    {
+     "name": "saturation",
+     "min": 0.0,
+     "max": 2.0,
+     "default": 1.15,
+     "step": 0.05
+    },
+    {
+     "name": "contrast",
+     "min": 0.6,
+     "max": 1.6,
+     "default": 1.05,
+     "step": 0.05
+    }
+   ],
+   "layers": [
+    {
+     "type": "look",
+     "shadows": [
+      0.04,
+      0.0,
+      -0.06
+     ],
+     "highlights": [
+      1.22,
+      1.02,
+      0.68
+     ],
+     "gamma": 1.05,
+     "contrast": 1.05,
+     "saturation": 1.15
+    }
+   ]
+  },
+  {
+   "id": "candlelight",
+   "name": "Candlelight",
+   "description": "Dim, golden and close.",
+   "category": "Looks",
+   "tags": [
+    "colour grade",
+    "color",
+    "filter",
+    "warm",
+    "candle",
+    "dark",
+    "cosy",
+    "night",
+    "golden",
+    "intimate"
+   ],
+   "params": [
+    {
+     "name": "saturation",
+     "min": 0.0,
+     "max": 2.0,
+     "default": 0.9,
+     "step": 0.05
+    },
+    {
+     "name": "contrast",
+     "min": 0.6,
+     "max": 1.6,
+     "default": 1.05,
+     "step": 0.05
+    },
+    {
+     "name": "vignette",
+     "min": 0.0,
+     "max": 1.0,
+     "default": 0.7,
+     "step": 0.05
+    }
+   ],
+   "layers": [
+    {
+     "type": "look",
+     "shadows": [
+      0.02,
+      -0.01,
+      -0.04
+     ],
+     "highlights": [
+      1.14,
+      0.92,
+      0.6
+     ],
+     "gamma": 0.82,
+     "contrast": 1.05,
+     "saturation": 0.9
+    },
+    {
+     "type": "vignette",
+     "amount": 0.7,
+     "radius": 0.3
+    }
+   ]
+  },
+  {
+   "id": "arctic",
+   "name": "Arctic",
+   "description": "Icy blue all over.",
+   "category": "Looks",
+   "tags": [
+    "colour grade",
+    "color",
+    "filter",
+    "blue",
+    "cold",
+    "ice",
+    "winter",
+    "crisp",
+    "snow"
+   ],
+   "params": [
+    {
+     "name": "saturation",
+     "min": 0.0,
+     "max": 2.0,
+     "default": 0.85,
+     "step": 0.05
+    },
+    {
+     "name": "contrast",
+     "min": 0.6,
+     "max": 1.6,
+     "default": 1.08,
+     "step": 0.05
+    }
+   ],
+   "layers": [
+    {
+     "type": "look",
+     "shadows": [
+      -0.02,
+      0.03,
+      0.12
+     ],
+     "highlights": [
+      0.76,
+      0.98,
+      1.22
+     ],
+     "gamma": 1.08,
+     "contrast": 1.08,
+     "saturation": 0.85
+    }
+   ]
+  },
+  {
+   "id": "moonlight",
+   "name": "Moonlight",
+   "description": "Night shot by day: deep and blue.",
+   "category": "Looks",
+   "tags": [
+    "colour grade",
+    "color",
+    "filter",
+    "blue",
+    "night",
+    "dark",
+    "cold",
+    "moody",
+    "horror",
+    "spooky"
+   ],
+   "params": [
+    {
+     "name": "saturation",
+     "min": 0.0,
+     "max": 2.0,
+     "default": 0.45,
+     "step": 0.05
+    },
+    {
+     "name": "contrast",
+     "min": 0.6,
+     "max": 1.6,
+     "default": 1.12,
+     "step": 0.05
+    },
+    {
+     "name": "vignette",
+     "min": 0.0,
+     "max": 1.0,
+     "default": 0.55,
+     "step": 0.05
+    }
+   ],
+   "layers": [
+    {
+     "type": "look",
+     "shadows": [
+      -0.01,
+      0.01,
+      0.07
+     ],
+     "highlights": [
+      0.5,
+      0.66,
+      0.96
+     ],
+     "gamma": 0.82,
+     "contrast": 1.12,
+     "saturation": 0.45
+    },
+    {
+     "type": "vignette",
+     "amount": 0.55,
+     "radius": 0.35
+    }
+   ]
+  },
+  {
+   "id": "film-noir",
+   "name": "Film noir",
+   "description": "Hard black and white with deep shadow.",
+   "category": "Looks",
+   "tags": [
+    "colour grade",
+    "color",
+    "filter",
+    "black and white",
+    "monochrome",
+    "dramatic",
+    "detective",
+    "dark",
+    "movie"
+   ],
+   "params": [
+    {
+     "name": "vignette",
+     "min": 0.0,
+     "max": 1.0,
+     "default": 0.8,
+     "step": 0.05
+    }
+   ],
+   "layers": [
+    {
+     "type": "color",
+     "settings": {
+      "monochrome": true
+     }
+    },
+    {
+     "type": "look",
+     "shadows": [
+      0,
+      0,
+      0
+     ],
+     "highlights": [
+      1,
+      1,
+      1
+     ],
+     "gamma": 0.94,
+     "contrast": 1.75,
+     "saturation": 1.0
+    },
+    {
+     "type": "vignette",
+     "amount": 0.8,
+     "radius": 0.28
+    }
+   ]
+  },
+  {
+   "id": "silver-mist",
+   "name": "Silver mist",
+   "description": "A pale, soft black and white.",
+   "category": "Looks",
+   "tags": [
+    "colour grade",
+    "color",
+    "filter",
+    "black and white",
+    "monochrome",
+    "soft",
+    "pale",
+    "portrait",
+    "calm"
+   ],
+   "params": [
+    {
+     "name": "bloom",
+     "min": 0.0,
+     "max": 2.0,
+     "default": 0.3,
+     "step": 0.05
+    }
+   ],
+   "layers": [
+    {
+     "type": "color",
+     "settings": {
+      "monochrome": true
+     }
+    },
+    {
+     "type": "look",
+     "shadows": [
+      0.2,
+      0.2,
+      0.21
+     ],
+     "highlights": [
+      0.98,
+      0.98,
+      0.98
+     ],
+     "gamma": 1.2,
+     "contrast": 0.72,
+     "saturation": 1.0
+    },
+    {
+     "type": "bloom",
+     "amount": 0.3,
+     "threshold": 0.6
+    }
+   ]
+  },
+  {
+   "id": "sepia",
+   "name": "Sepia print",
+   "description": "A brown photograph from a drawer.",
+   "category": "Looks",
+   "tags": [
+    "colour grade",
+    "color",
+    "filter",
+    "sepia",
+    "brown",
+    "vintage",
+    "old photo",
+    "retro",
+    "monochrome"
+   ],
+   "params": [
+    {
+     "name": "grain",
+     "min": 0.0,
+     "max": 0.4,
+     "default": 0.08,
+     "step": 0.01
+    },
+    {
+     "name": "vignette",
+     "min": 0.0,
+     "max": 1.0,
+     "default": 0.4,
+     "step": 0.05
+    }
+   ],
+   "layers": [
+    {
+     "type": "color",
+     "settings": {
+      "monochrome": true
+     }
+    },
+    {
+     "type": "look",
+     "shadows": [
+      0.14,
+      0.05,
+      -0.03
+     ],
+     "highlights": [
+      1.1,
+      0.93,
+      0.7
+     ],
+     "gamma": 1.08,
+     "contrast": 0.98,
+     "saturation": 1.0
+    },
+    {
+     "type": "grain",
+     "amount": 0.08,
+     "size": 1.5
+    },
+    {
+     "type": "vignette",
+     "amount": 0.4,
+     "radius": 0.45
+    }
+   ]
+  },
+  {
+   "id": "blue-tone",
+   "name": "Blue print",
+   "description": "Black and white washed in blue.",
+   "category": "Looks",
+   "tags": [
+    "colour grade",
+    "color",
+    "filter",
+    "blue",
+    "monochrome",
+    "duotone",
+    "cyanotype",
+    "art",
+    "retro"
+   ],
+   "layers": [
+    {
+     "type": "color",
+     "settings": {
+      "monochrome": true
+     }
+    },
+    {
+     "type": "look",
+     "shadows": [
+      0.0,
+      0.08,
+      0.3
+     ],
+     "highlights": [
+      0.72,
+      0.92,
+      1.08
+     ],
+     "gamma": 1.05,
+     "contrast": 1.1,
+     "saturation": 1.0
+    }
+   ]
+  },
+  {
+   "id": "blockbuster",
+   "name": "Teal and orange",
+   "description": "The big-screen split: teal shade, orange skin.",
+   "category": "Looks",
+   "tags": [
+    "colour grade",
+    "color",
+    "filter",
+    "cinema",
+    "teal",
+    "orange",
+    "movie",
+    "contrast",
+    "bold",
+    "action"
+   ],
+   "params": [
+    {
+     "name": "saturation",
+     "min": 0.0,
+     "max": 2.0,
+     "default": 1.18,
+     "step": 0.05
+    },
+    {
+     "name": "contrast",
+     "min": 0.6,
+     "max": 1.6,
+     "default": 1.22,
+     "step": 0.05
+    },
+    {
+     "name": "vignette",
+     "min": 0.0,
+     "max": 1.0,
+     "default": 0.35,
+     "step": 0.05
+    }
+   ],
+   "layers": [
+    {
+     "type": "look",
+     "shadows": [
+      -0.1,
+      0.07,
+      0.14
+     ],
+     "highlights": [
+      1.24,
+      0.98,
+      0.72
+     ],
+     "gamma": 1.0,
+     "contrast": 1.22,
+     "saturation": 1.18
+    },
+    {
+     "type": "vignette",
+     "amount": 0.35,
+     "radius": 0.45
+    }
+   ]
+  },
+  {
+   "id": "sugar-pastel",
+   "name": "Sugar pastel",
+   "description": "Pale candy colours and lifted shade.",
+   "category": "Looks",
+   "tags": [
+    "colour grade",
+    "color",
+    "filter",
+    "pastel",
+    "pale",
+    "pink",
+    "soft",
+    "cute",
+    "spring",
+    "airy"
+   ],
+   "params": [
+    {
+     "name": "saturation",
+     "min": 0.0,
+     "max": 2.0,
+     "default": 0.82,
+     "step": 0.05
+    },
+    {
+     "name": "contrast",
+     "min": 0.6,
+     "max": 1.6,
+     "default": 0.84,
+     "step": 0.05
+    }
+   ],
+   "layers": [
+    {
+     "type": "look",
+     "shadows": [
+      0.17,
+      0.11,
+      0.18
+     ],
+     "highlights": [
+      1.02,
+      1.0,
+      1.0
+     ],
+     "gamma": 1.25,
+     "contrast": 0.84,
+     "saturation": 0.82
+    }
+   ]
+  },
+  {
+   "id": "neon-sign",
+   "name": "Neon sign",
+   "description": "Magenta shade and cyan light.",
+   "category": "Looks",
+   "tags": [
+    "colour grade",
+    "color",
+    "filter",
+    "neon",
+    "cyberpunk",
+    "magenta",
+    "cyan",
+    "night",
+    "gaming",
+    "stream",
+    "vivid"
+   ],
+   "params": [
+    {
+     "name": "saturation",
+     "min": 0.0,
+     "max": 2.0,
+     "default": 1.5,
+     "step": 0.05
+    },
+    {
+     "name": "contrast",
+     "min": 0.6,
+     "max": 1.6,
+     "default": 1.22,
+     "step": 0.05
+    },
+    {
+     "name": "bloom",
+     "min": 0.0,
+     "max": 2.0,
+     "default": 0.9,
+     "step": 0.05
+    }
+   ],
+   "layers": [
+    {
+     "type": "bloom",
+     "amount": 0.9,
+     "threshold": 0.5
+    },
+    {
+     "type": "look",
+     "shadows": [
+      0.16,
+      -0.06,
+      0.24
+     ],
+     "highlights": [
+      0.82,
+      1.04,
+      1.18
+     ],
+     "gamma": 0.94,
+     "contrast": 1.22,
+     "saturation": 1.5
+    }
+   ]
+  },
+  {
+   "id": "faded-print",
+   "name": "Faded print",
+   "description": "Washed out, with milky blacks.",
+   "category": "Looks",
+   "tags": [
+    "colour grade",
+    "color",
+    "filter",
+    "faded",
+    "vintage",
+    "retro",
+    "matte",
+    "washed",
+    "nostalgic"
+   ],
+   "params": [
+    {
+     "name": "saturation",
+     "min": 0.0,
+     "max": 2.0,
+     "default": 0.62,
+     "step": 0.05
+    },
+    {
+     "name": "contrast",
+     "min": 0.6,
+     "max": 1.6,
+     "default": 0.88,
+     "step": 0.05
+    },
+    {
+     "name": "grain",
+     "min": 0.0,
+     "max": 0.4,
+     "default": 0.07,
+     "step": 0.01
+    }
+   ],
+   "layers": [
+    {
+     "type": "look",
+     "shadows": [
+      0.16,
+      0.17,
+      0.13
+     ],
+     "highlights": [
+      0.94,
+      0.93,
+      0.86
+     ],
+     "gamma": 1.0,
+     "contrast": 0.88,
+     "saturation": 0.62
+    },
+    {
+     "type": "grain",
+     "amount": 0.07,
+     "size": 1.5
+    }
+   ]
+  },
+  {
+   "id": "bleach",
+   "name": "Bleach bypass",
+   "description": "Silvery, stark and nearly colourless.",
+   "category": "Looks",
+   "tags": [
+    "colour grade",
+    "color",
+    "filter",
+    "gritty",
+    "contrast",
+    "silver",
+    "desaturated",
+    "war",
+    "movie",
+    "harsh"
+   ],
+   "params": [
+    {
+     "name": "saturation",
+     "min": 0.0,
+     "max": 2.0,
+     "default": 0.3,
+     "step": 0.05
+    },
+    {
+     "name": "contrast",
+     "min": 0.6,
+     "max": 1.6,
+     "default": 1.5,
+     "step": 0.05
+    },
+    {
+     "name": "grain",
+     "min": 0.0,
+     "max": 0.4,
+     "default": 0.1,
+     "step": 0.01
+    }
+   ],
+   "layers": [
+    {
+     "type": "look",
+     "shadows": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "highlights": [
+      1.05,
+      1.05,
+      1.03
+     ],
+     "gamma": 1.05,
+     "contrast": 1.5,
+     "saturation": 0.3
+    },
+    {
+     "type": "grain",
+     "amount": 0.1,
+     "size": 1.5
+    }
+   ]
+  },
+  {
+   "id": "green-room",
+   "name": "Green screen dream",
+   "description": "Sickly green shade, like a late-night thriller.",
+   "category": "Looks",
+   "tags": [
+    "colour grade",
+    "color",
+    "filter",
+    "green",
+    "thriller",
+    "moody",
+    "hacker",
+    "movie",
+    "dark",
+    "spooky"
+   ],
+   "params": [
+    {
+     "name": "saturation",
+     "min": 0.0,
+     "max": 2.0,
+     "default": 0.7,
+     "step": 0.05
+    },
+    {
+     "name": "contrast",
+     "min": 0.6,
+     "max": 1.6,
+     "default": 1.18,
+     "step": 0.05
+    },
+    {
+     "name": "vignette",
+     "min": 0.0,
+     "max": 1.0,
+     "default": 0.5,
+     "step": 0.05
+    }
+   ],
+   "layers": [
+    {
+     "type": "look",
+     "shadows": [
+      -0.03,
+      0.09,
+      -0.02
+     ],
+     "highlights": [
+      0.82,
+      1.06,
+      0.8
+     ],
+     "gamma": 0.93,
+     "contrast": 1.18,
+     "saturation": 0.7
+    },
+    {
+     "type": "vignette",
+     "amount": 0.5,
+     "radius": 0.45
+    }
+   ]
+  },
+  {
+   "id": "cross-process",
+   "name": "Cross process",
+   "description": "Yellow lights, blue shadows, loud colour.",
+   "category": "Looks",
+   "tags": [
+    "colour grade",
+    "color",
+    "filter",
+    "yellow",
+    "blue",
+    "retro",
+    "vivid",
+    "fashion",
+    "film"
+   ],
+   "params": [
+    {
+     "name": "saturation",
+     "min": 0.0,
+     "max": 2.0,
+     "default": 1.3,
+     "step": 0.05
+    },
+    {
+     "name": "contrast",
+     "min": 0.6,
+     "max": 1.6,
+     "default": 1.2,
+     "step": 0.05
+    }
+   ],
+   "layers": [
+    {
+     "type": "look",
+     "shadows": [
+      -0.08,
+      -0.02,
+      0.22
+     ],
+     "highlights": [
+      1.14,
+      1.1,
+      0.66
+     ],
+     "gamma": 1.0,
+     "contrast": 1.2,
+     "saturation": 1.3
+    }
+   ]
+  },
+  {
+   "id": "rose-tint",
+   "name": "Rose tint",
+   "description": "Everything a little pink.",
+   "category": "Looks",
+   "tags": [
+    "colour grade",
+    "color",
+    "filter",
+    "rose",
+    "pink",
+    "romantic",
+    "soft",
+    "valentine",
+    "warm",
+    "dreamy"
+   ],
+   "params": [
+    {
+     "name": "saturation",
+     "min": 0.0,
+     "max": 2.0,
+     "default": 0.95,
+     "step": 0.05
+    },
+    {
+     "name": "contrast",
+     "min": 0.6,
+     "max": 1.6,
+     "default": 0.96,
+     "step": 0.05
+    },
+    {
+     "name": "bloom",
+     "min": 0.0,
+     "max": 2.0,
+     "default": 0.25,
+     "step": 0.05
+    }
+   ],
+   "layers": [
+    {
+     "type": "look",
+     "shadows": [
+      0.2,
+      0.0,
+      0.1
+     ],
+     "highlights": [
+      1.1,
+      0.84,
+      0.97
+     ],
+     "gamma": 1.08,
+     "contrast": 0.96,
+     "saturation": 0.95
+    },
+    {
+     "type": "bloom",
+     "amount": 0.25,
+     "threshold": 0.6
+    }
+   ]
+  },
+  {
+   "id": "lavender-dusk",
+   "name": "Lavender dusk",
+   "description": "Violet evening air.",
+   "category": "Looks",
+   "tags": [
+    "colour grade",
+    "color",
+    "filter",
+    "purple",
+    "violet",
+    "dusk",
+    "evening",
+    "dreamy",
+    "twilight"
+   ],
+   "params": [
+    {
+     "name": "saturation",
+     "min": 0.0,
+     "max": 2.0,
+     "default": 0.85,
+     "step": 0.05
+    },
+    {
+     "name": "contrast",
+     "min": 0.6,
+     "max": 1.6,
+     "default": 0.98,
+     "step": 0.05
+    },
+    {
+     "name": "vignette",
+     "min": 0.0,
+     "max": 1.0,
+     "default": 0.3,
+     "step": 0.05
+    }
+   ],
+   "layers": [
+    {
+     "type": "look",
+     "shadows": [
+      0.1,
+      0.03,
+      0.2
+     ],
+     "highlights": [
+      0.96,
+      0.88,
+      1.08
+     ],
+     "gamma": 1.0,
+     "contrast": 0.98,
+     "saturation": 0.85
+    },
+    {
+     "type": "vignette",
+     "amount": 0.3,
+     "radius": 0.45
+    }
+   ]
+  },
+  {
+   "id": "olive-grove",
+   "name": "Olive grove",
+   "description": "Muted earth greens and soft yellow.",
+   "category": "Looks",
+   "tags": [
+    "colour grade",
+    "color",
+    "filter",
+    "olive",
+    "green",
+    "earthy",
+    "muted",
+    "autumn",
+    "film",
+    "calm"
+   ],
+   "params": [
+    {
+     "name": "saturation",
+     "min": 0.0,
+     "max": 2.0,
+     "default": 0.45,
+     "step": 0.05
+    },
+    {
+     "name": "contrast",
+     "min": 0.6,
+     "max": 1.6,
+     "default": 1.04,
+     "step": 0.05
+    }
+   ],
+   "layers": [
+    {
+     "type": "look",
+     "shadows": [
+      0.05,
+      0.09,
+      -0.07
+     ],
+     "highlights": [
+      1.04,
+      1.02,
+      0.68
+     ],
+     "gamma": 1.0,
+     "contrast": 1.04,
+     "saturation": 0.45
+    }
+   ]
+  },
+  {
+   "id": "pop",
+   "name": "Pop",
+   "description": "Saturated and punchy.",
+   "category": "Looks",
+   "tags": [
+    "colour grade",
+    "color",
+    "filter",
+    "vivid",
+    "saturated",
+    "bright",
+    "colourful",
+    "punchy",
+    "stream",
+    "fun"
+   ],
+   "params": [
+    {
+     "name": "saturation",
+     "min": 0.0,
+     "max": 2.0,
+     "default": 1.65,
+     "step": 0.05
+    },
+    {
+     "name": "contrast",
+     "min": 0.6,
+     "max": 1.6,
+     "default": 1.18,
+     "step": 0.05
+    }
+   ],
+   "layers": [
+    {
+     "type": "look",
+     "shadows": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "highlights": [
+      1.03,
+      1.03,
+      1.03
+     ],
+     "gamma": 1.06,
+     "contrast": 1.18,
+     "saturation": 1.65
+    }
+   ]
+  },
+  {
+   "id": "seventies",
+   "name": "Seventies sun",
+   "description": "Mustard haze with a warm lift.",
+   "category": "Looks",
+   "tags": [
+    "colour grade",
+    "color",
+    "filter",
+    "seventies",
+    "mustard",
+    "yellow",
+    "retro",
+    "vintage",
+    "warm",
+    "haze"
+   ],
+   "params": [
+    {
+     "name": "saturation",
+     "min": 0.0,
+     "max": 2.0,
+     "default": 0.85,
+     "step": 0.05
+    },
+    {
+     "name": "contrast",
+     "min": 0.6,
+     "max": 1.6,
+     "default": 0.86,
+     "step": 0.05
+    },
+    {
+     "name": "grain",
+     "min": 0.0,
+     "max": 0.4,
+     "default": 0.1,
+     "step": 0.01
+    }
+   ],
+   "layers": [
+    {
+     "type": "look",
+     "shadows": [
+      0.16,
+      0.09,
+      -0.04
+     ],
+     "highlights": [
+      1.08,
+      0.98,
+      0.66
+     ],
+     "gamma": 1.08,
+     "contrast": 0.86,
+     "saturation": 0.85
+    },
+    {
+     "type": "grain",
+     "amount": 0.1,
+     "size": 1.5
+    }
+   ]
+  },
+  {
+   "id": "tiny-eyes",
+   "name": "Beady eyes",
+   "description": "Both eyes shrink.",
+   "category": "Shape",
+   "tags": [
+    "face shape",
+    "warp",
+    "eyes",
+    "tiny",
+    "small",
+    "funny"
+   ],
+   "params": [
+    {
+     "name": "amount",
+     "min": -0.6,
+     "max": 0.0,
+     "default": -0.5,
+     "step": 0.05
+    },
+    {
+     "name": "radius",
+     "min": 0.5,
+     "max": 1.5,
+     "default": 1.0,
+     "step": 0.05
+    }
+   ],
+   "layers": [
+    {
+     "type": "warp",
+     "kind": "big_eyes",
+     "amount": -0.5,
+     "radius": 1.0
+    }
+   ]
+  },
+  {
+   "id": "pinched-nose",
+   "name": "Button nose",
+   "description": "A smaller, neater nose.",
+   "category": "Shape",
+   "tags": [
+    "face shape",
+    "warp",
+    "nose",
+    "small",
+    "slim",
+    "beauty"
+   ],
+   "params": [
+    {
+     "name": "amount",
+     "min": -0.8,
+     "max": 0.0,
+     "default": -0.32,
+     "step": 0.05
+    },
+    {
+     "name": "radius",
+     "min": 0.5,
+     "max": 1.5,
+     "default": 0.7,
+     "step": 0.05
+    }
+   ],
+   "layers": [
+    {
+     "type": "warp",
+     "kind": "bulge",
+     "amount": -0.32,
+     "radius": 0.7
+    }
+   ]
+  },
+  {
+   "id": "big-face",
+   "name": "Moon face",
+   "description": "The face fills the whole head.",
+   "category": "Shape",
+   "tags": [
+    "face shape",
+    "warp",
+    "big",
+    "face",
+    "round",
+    "chubby",
+    "funny"
+   ],
+   "params": [
+    {
+     "name": "amount",
+     "min": -0.5,
+     "max": 0.0,
+     "default": -0.45,
+     "step": 0.05
+    },
+    {
+     "name": "radius",
+     "min": 0.5,
+     "max": 1.5,
+     "default": 1.0,
+     "step": 0.05
+    }
+   ],
+   "layers": [
+    {
+     "type": "warp",
+     "kind": "small_face",
+     "amount": -0.45,
+     "radius": 1.0
+    }
+   ]
+  },
+  {
+   "id": "tiny-mouth",
+   "name": "Tiny mouth",
+   "description": "The mouth draws in small.",
+   "category": "Shape",
+   "tags": [
+    "face shape",
+    "warp",
+    "mouth",
+    "lips",
+    "small",
+    "shy",
+    "funny"
+   ],
+   "params": [
+    {
+     "name": "amount",
+     "min": -0.6,
+     "max": 0.0,
+     "default": -0.55,
+     "step": 0.05
+    },
+    {
+     "name": "radius",
+     "min": 0.5,
+     "max": 1.5,
+     "default": 1.0,
+     "step": 0.05
+    }
+   ],
+   "layers": [
+    {
+     "type": "warp",
+     "kind": "wide_mouth",
+     "amount": -0.55,
+     "radius": 1.0
+    }
+   ]
+  },
+  {
+   "id": "toon-face",
+   "name": "Toon face",
+   "description": "Big eyes, small mouth, small chin.",
+   "category": "Shape",
+   "tags": [
+    "face shape",
+    "warp",
+    "cartoon",
+    "anime",
+    "doll",
+    "big eyes",
+    "cute"
+   ],
+   "params": [
+    {
+     "name": "radius",
+     "min": 0.5,
+     "max": 1.5,
+     "default": 1.0,
+     "step": 0.05
+    }
+   ],
+   "layers": [
+    {
+     "type": "warp",
+     "kind": "small_face",
+     "amount": 0.08,
+     "radius": 1.0
+    },
+    {
+     "type": "warp",
+     "kind": "big_eyes",
+     "amount": 0.3,
+     "radius": 1.0
+    },
+    {
+     "type": "warp",
+     "kind": "wide_mouth",
+     "amount": -0.35,
+     "radius": 1.0
+    }
+   ]
+  },
+  {
+   "id": "starship-guest",
+   "name": "Visitor",
+   "description": "Huge eyes and hardly a mouth.",
+   "category": "Shape",
+   "tags": [
+    "face shape",
+    "warp",
+    "alien",
+    "space",
+    "eyes",
+    "strange",
+    "sci-fi"
+   ],
+   "params": [
+    {
+     "name": "radius",
+     "min": 0.5,
+     "max": 1.5,
+     "default": 1.0,
+     "step": 0.05
+    }
+   ],
+   "layers": [
+    {
+     "type": "warp",
+     "kind": "small_face",
+     "amount": 0.05,
+     "radius": 1.0
+    },
+    {
+     "type": "warp",
+     "kind": "big_eyes",
+     "amount": 0.48,
+     "radius": 1.0
+    },
+    {
+     "type": "warp",
+     "kind": "wide_mouth",
+     "amount": -0.6,
+     "radius": 1.0
+    }
+   ]
+  },
+  {
+   "id": "red-lips",
+   "name": "Red lips",
+   "description": "A classic glossy red.",
+   "category": "Paint",
+   "tags": [
+    "makeup",
+    "lipstick",
+    "red",
+    "lips",
+    "beauty",
+    "glamour",
+    "date"
+   ],
+   "params": [
+    {
+     "name": "opacity",
+     "min": 0.0,
+     "max": 1.0,
+     "default": 1.0,
+     "step": 0.05
+    }
+   ],
+   "layers": [
+    {
+     "type": "paint",
+     "art": "red-lips.svg",
+     "opacity": 1.0
+    }
+   ]
+  },
+  {
+   "id": "nude-lips",
+   "name": "Nude lips",
+   "description": "A warm brown nude with a lined edge.",
+   "category": "Paint",
+   "tags": [
+    "makeup",
+    "lipstick",
+    "nude",
+    "lips",
+    "natural",
+    "everyday",
+    "call"
+   ],
+   "params": [
+    {
+     "name": "opacity",
+     "min": 0.0,
+     "max": 1.0,
+     "default": 1.0,
+     "step": 0.05
+    }
+   ],
+   "layers": [
+    {
+     "type": "paint",
+     "art": "nude-lips.svg",
+     "opacity": 1.0,
+     "blend": "multiply"
+    }
+   ]
+  },
+  {
+   "id": "winged-liner",
+   "name": "Winged eyeliner",
+   "description": "A sharp black flick.",
+   "category": "Paint",
+   "tags": [
+    "makeup",
+    "eyeliner",
+    "eyes",
+    "cat eye",
+    "black",
+    "beauty",
+    "retro"
+   ],
+   "params": [
+    {
+     "name": "opacity",
+     "min": 0.0,
+     "max": 1.0,
+     "default": 1.0,
+     "step": 0.05
+    }
+   ],
+   "layers": [
+    {
+     "type": "paint",
+     "art": "winged-liner.svg",
+     "opacity": 1.0
+    }
+   ]
+  },
+  {
+   "id": "smoky-eyes",
+   "name": "Smoky eyes",
+   "description": "Dark smudged shadow and liner.",
+   "category": "Paint",
+   "tags": [
+    "makeup",
+    "eyeshadow",
+    "eyes",
+    "dark",
+    "evening",
+    "dramatic",
+    "glamour"
+   ],
+   "params": [
+    {
+     "name": "opacity",
+     "min": 0.0,
+     "max": 1.0,
+     "default": 0.95,
+     "step": 0.05
+    }
+   ],
+   "layers": [
+    {
+     "type": "paint",
+     "art": "smoky-eyes.svg",
+     "opacity": 0.95,
+     "blend": "multiply"
+    }
+   ]
+  },
+  {
+   "id": "rosy-blush",
+   "name": "Rosy blush",
+   "description": "A flush across the cheeks and nose.",
+   "category": "Paint",
+   "tags": [
+    "makeup",
+    "blush",
+    "cheeks",
+    "pink",
+    "rosy",
+    "cute",
+    "fresh",
+    "call"
+   ],
+   "params": [
+    {
+     "name": "opacity",
+     "min": 0.0,
+     "max": 1.0,
+     "default": 1.0,
+     "step": 0.05
+    }
+   ],
+   "layers": [
+    {
+     "type": "paint",
+     "art": "rosy-blush.svg",
+     "opacity": 1.0
+    }
+   ]
+  },
+  {
+   "id": "contour",
+   "name": "Contour",
+   "description": "Soft shading under the cheekbones.",
+   "category": "Paint",
+   "tags": [
+    "makeup",
+    "shading",
+    "cheekbones",
+    "sculpt",
+    "beauty",
+    "subtle"
+   ],
+   "params": [
+    {
+     "name": "opacity",
+     "min": 0.0,
+     "max": 1.0,
+     "default": 0.9,
+     "step": 0.05
+    }
+   ],
+   "layers": [
+    {
+     "type": "paint",
+     "art": "contour.svg",
+     "opacity": 0.9,
+     "blend": "multiply"
+    }
+   ]
+  },
+  {
+   "id": "glitter-eyes",
+   "name": "Glitter eyes",
+   "description": "Shimmering lids.",
+   "category": "Paint",
+   "tags": [
+    "makeup",
+    "glitter",
+    "eyes",
+    "sparkle",
+    "party",
+    "disco",
+    "festival"
+   ],
+   "params": [
+    {
+     "name": "opacity",
+     "min": 0.0,
+     "max": 1.0,
+     "default": 1.0,
+     "step": 0.05
+    }
+   ],
+   "layers": [
+    {
+     "type": "paint",
+     "art": "glitter-eyes.svg",
+     "opacity": 1.0
+    }
+   ]
+  },
+  {
+   "id": "festival-paint",
+   "name": "Festival gems",
+   "description": "Rainbow dots, gems and hearts.",
+   "category": "Paint",
+   "tags": [
+    "face paint",
+    "festival",
+    "gems",
+    "rainbow",
+    "dots",
+    "party",
+    "music",
+    "colourful"
+   ],
+   "params": [
+    {
+     "name": "opacity",
+     "min": 0.0,
+     "max": 1.0,
+     "default": 1.0,
+     "step": 0.05
+    }
+   ],
+   "layers": [
+    {
+     "type": "paint",
+     "art": "festival-paint.svg",
+     "opacity": 1.0
+    }
+   ]
+  },
+  {
+   "id": "face-stripes",
+   "name": "Team stripes",
+   "description": "Purple and gold bars on the cheeks.",
+   "category": "Paint",
+   "tags": [
+    "face paint",
+    "stripes",
+    "sport",
+    "team",
+    "fan",
+    "match",
+    "football",
+    "purple"
+   ],
+   "params": [
+    {
+     "name": "opacity",
+     "min": 0.0,
+     "max": 1.0,
+     "default": 1.0,
+     "step": 0.05
+    }
+   ],
+   "layers": [
+    {
+     "type": "paint",
+     "art": "face-stripes.svg",
+     "opacity": 1.0
+    }
+   ]
+  },
+  {
+   "id": "under-eye",
+   "name": "Bright under-eyes",
+   "description": "A light touch under tired eyes.",
+   "category": "Paint",
+   "tags": [
+    "makeup",
+    "concealer",
+    "eyes",
+    "tired",
+    "fresh",
+    "natural",
+    "call",
+    "meeting"
+   ],
+   "params": [
+    {
+     "name": "opacity",
+     "min": 0.0,
+     "max": 1.0,
+     "default": 1.0,
+     "step": 0.05
+    }
+   ],
+   "layers": [
+    {
+     "type": "paint",
+     "art": "under-eye.svg",
+     "opacity": 1.0,
+     "blend": "soft_light"
+    }
+   ]
+  },
+  {
+   "id": "baseball-cap",
+   "name": "Baseball cap",
+   "description": "A blue cap with a star.",
+   "category": "Wear",
+   "tags": [
+    "hat",
+    "cap",
+    "sport",
+    "blue",
+    "casual",
+    "headwear",
+    "weekend"
+   ],
+   "params": [
+    {
+     "name": "size",
+     "min": 0.6,
+     "max": 1.6,
+     "default": 1.0,
+     "step": 0.05
+    },
+    {
+     "name": "height",
+     "min": -0.4,
+     "max": 0.4,
+     "default": 0.0,
+     "step": 0.01
+    }
+   ],
+   "layers": [
+    {
+     "type": "sprite",
+     "art": "baseball-cap.svg",
+     "landmark": 10,
+     "offset": [
+      0.0,
+      0.198,
+      -0.1
+     ],
+     "size": [
+      1.68,
+      1.034
+     ],
+     "bend": 55
+    }
+   ]
+  },
+  {
+   "id": "cowboy-hat",
+   "name": "Cowboy hat",
+   "description": "A wide brown brim.",
+   "category": "Wear",
+   "tags": [
+    "hat",
+    "cowboy",
+    "western",
+    "ranch",
+    "brown",
+    "headwear",
+    "country"
+   ],
+   "params": [
+    {
+     "name": "size",
+     "min": 0.6,
+     "max": 1.6,
+     "default": 1.0,
+     "step": 0.05
+    },
+    {
+     "name": "height",
+     "min": -0.4,
+     "max": 0.4,
+     "default": 0.0,
+     "step": 0.01
+    }
+   ],
+   "layers": [
+    {
+     "type": "sprite",
+     "art": "cowboy-hat.svg",
+     "landmark": 10,
+     "offset": [
+      0.0,
+      0.197,
+      -0.1
+     ],
+     "size": [
+      2.25,
+      1.125
+     ],
+     "bend": 35
+    }
+   ]
+  },
+  {
+   "id": "chef-hat",
+   "name": "Chef hat",
+   "description": "Tall, white and puffed.",
+   "category": "Wear",
+   "tags": [
+    "hat",
+    "chef",
+    "cook",
+    "kitchen",
+    "baking",
+    "white",
+    "food",
+    "headwear"
+   ],
+   "params": [
+    {
+     "name": "size",
+     "min": 0.6,
+     "max": 1.6,
+     "default": 1.0,
+     "step": 0.05
+    },
+    {
+     "name": "height",
+     "min": -0.4,
+     "max": 0.4,
+     "default": 0.0,
+     "step": 0.01
+    }
+   ],
+   "layers": [
+    {
+     "type": "sprite",
+     "art": "chef-hat.svg",
+     "landmark": 10,
+     "offset": [
+      0.0,
+      0.527,
+      -0.1
+     ],
+     "size": [
+      1.48,
+      1.48
+     ],
+     "bend": 60
+    }
+   ]
+  },
+  {
+   "id": "pirate-hat",
+   "name": "Pirate hat",
+   "description": "A black tricorn with a skull.",
+   "category": "Wear",
+   "tags": [
+    "hat",
+    "pirate",
+    "captain",
+    "sea",
+    "costume",
+    "party",
+    "black",
+    "headwear"
+   ],
+   "params": [
+    {
+     "name": "size",
+     "min": 0.6,
+     "max": 1.6,
+     "default": 1.0,
+     "step": 0.05
+    },
+    {
+     "name": "height",
+     "min": -0.4,
+     "max": 0.4,
+     "default": 0.0,
+     "step": 0.01
+    }
+   ],
+   "layers": [
+    {
+     "type": "sprite",
+     "art": "pirate-hat.svg",
+     "landmark": 10,
+     "offset": [
+      0.0,
+      0.245,
+      -0.1
+     ],
+     "size": [
+      2.05,
+      1.089
+     ],
+     "bend": 35
+    }
+   ]
+  },
+  {
+   "id": "santa-hat",
+   "name": "Santa hat",
+   "description": "Red with a white trim and bobble.",
+   "category": "Wear",
+   "tags": [
+    "hat",
+    "santa",
+    "christmas",
+    "holiday",
+    "winter",
+    "red",
+    "festive",
+    "headwear"
+   ],
+   "params": [
+    {
+     "name": "size",
+     "min": 0.6,
+     "max": 1.6,
+     "default": 1.0,
+     "step": 0.05
+    },
+    {
+     "name": "height",
+     "min": -0.4,
+     "max": 0.4,
+     "default": 0.0,
+     "step": 0.01
+    }
+   ],
+   "layers": [
+    {
+     "type": "sprite",
+     "art": "santa-hat.svg",
+     "landmark": 10,
+     "offset": [
+      0.07,
+      0.349,
+      -0.1
+     ],
+     "size": [
+      1.85,
+      1.321
+     ],
+     "bend": 60
+    }
+   ]
+  },
+  {
+   "id": "grad-cap",
+   "name": "Graduation cap",
+   "description": "A mortarboard with a gold tassel.",
+   "category": "Wear",
+   "tags": [
+    "hat",
+    "graduation",
+    "mortarboard",
+    "school",
+    "university",
+    "success",
+    "headwear"
+   ],
+   "params": [
+    {
+     "name": "size",
+     "min": 0.6,
+     "max": 1.6,
+     "default": 1.0,
+     "step": 0.05
+    },
+    {
+     "name": "height",
+     "min": -0.4,
+     "max": 0.4,
+     "default": 0.0,
+     "step": 0.01
+    }
+   ],
+   "layers": [
+    {
+     "type": "sprite",
+     "art": "grad-cap.svg",
+     "landmark": 10,
+     "offset": [
+      0.0,
+      0.266,
+      -0.1
+     ],
+     "size": [
+      1.85,
+      0.987
+     ],
+     "bend": 25
+    }
+   ]
+  },
+  {
+   "id": "bow",
+   "name": "Hair bow",
+   "description": "A big pink ribbon on one side.",
+   "category": "Wear",
+   "tags": [
+    "bow",
+    "ribbon",
+    "pink",
+    "hair",
+    "cute",
+    "girly",
+    "party",
+    "accessory"
+   ],
+   "params": [
+    {
+     "name": "size",
+     "min": 0.6,
+     "max": 1.6,
+     "default": 1.0,
+     "step": 0.05
+    },
+    {
+     "name": "height",
+     "min": -0.4,
+     "max": 0.4,
+     "default": 0.0,
+     "step": 0.01
+    }
+   ],
+   "layers": [
+    {
+     "type": "sprite",
+     "art": "bow.svg",
+     "landmark": 10,
+     "offset": [
+      0.42,
+      0.047,
+      0.0
+     ],
+     "size": [
+      0.8,
+      0.56
+     ],
+     "bend": 30
+    }
+   ]
+  },
+  {
+   "id": "bandana",
+   "name": "Red bandana",
+   "description": "Knotted over the forehead.",
+   "category": "Wear",
+   "tags": [
+    "bandana",
+    "scarf",
+    "red",
+    "biker",
+    "casual",
+    "headwear",
+    "summer"
+   ],
+   "params": [
+    {
+     "name": "size",
+     "min": 0.6,
+     "max": 1.6,
+     "default": 1.0,
+     "step": 0.05
+    },
+    {
+     "name": "height",
+     "min": -0.4,
+     "max": 0.4,
+     "default": 0.0,
+     "step": 0.01
+    }
+   ],
+   "layers": [
+    {
+     "type": "sprite",
+     "art": "bandana.svg",
+     "landmark": 10,
+     "offset": [
+      0.03,
+      -0.048,
+      -0.04
+     ],
+     "size": [
+      1.62,
+      0.717
+     ],
+     "bend": 85
+    }
+   ]
+  },
+  {
+   "id": "star-crown",
+   "name": "Crown of stars",
+   "description": "Golden stars round the head.",
+   "category": "Wear",
+   "tags": [
+    "stars",
+    "crown",
+    "gold",
+    "magic",
+    "shine",
+    "winner",
+    "birthday",
+    "dream"
+   ],
+   "params": [
+    {
+     "name": "size",
+     "min": 0.6,
+     "max": 1.6,
+     "default": 1.0,
+     "step": 0.05
+    },
+    {
+     "name": "height",
+     "min": -0.4,
+     "max": 0.4,
+     "default": 0.0,
+     "step": 0.01
+    }
+   ],
+   "layers": [
+    {
+     "type": "sprite",
+     "art": "star-crown.svg",
+     "landmark": 10,
+     "offset": [
+      0.0,
+      0.212,
+      -0.1
+     ],
+     "size": [
+      1.7,
+      0.793
+     ],
+     "bend": 70
+    }
+   ]
+  },
+  {
+   "id": "frog-hat",
+   "name": "Frog hat",
+   "description": "A green cap that looks back.",
+   "category": "Wear",
+   "tags": [
+    "hat",
+    "frog",
+    "animal",
+    "green",
+    "cute",
+    "funny",
+    "beanie",
+    "headwear"
+   ],
+   "params": [
+    {
+     "name": "size",
+     "min": 0.6,
+     "max": 1.6,
+     "default": 1.0,
+     "step": 0.05
+    },
+    {
+     "name": "height",
+     "min": -0.4,
+     "max": 0.4,
+     "default": 0.0,
+     "step": 0.01
+    }
+   ],
+   "layers": [
+    {
+     "type": "sprite",
+     "art": "frog-hat.svg",
+     "landmark": 10,
+     "offset": [
+      0.0,
+      0.216,
+      -0.05
+     ],
+     "size": [
+      1.7,
+      1.112
+     ],
+     "bend": 80
+    }
+   ]
+  },
+  {
+   "id": "dino-hood",
+   "name": "Dinosaur hood",
+   "description": "A green hood with plates and teeth.",
+   "category": "Wear",
+   "tags": [
+    "dinosaur",
+    "hood",
+    "costume",
+    "green",
+    "kids",
+    "funny",
+    "animal"
+   ],
+   "params": [
+    {
+     "name": "size",
+     "min": 0.6,
+     "max": 1.6,
+     "default": 1.0,
+     "step": 0.05
+    },
+    {
+     "name": "height",
+     "min": -0.4,
+     "max": 0.4,
+     "default": 0.0,
+     "step": 0.01
+    }
+   ],
+   "layers": [
+    {
+     "type": "sprite",
+     "art": "dino-hood.svg",
+     "landmark": 10,
+     "offset": [
+      0,
+      -0.49,
+      0.0
+     ],
+     "size": [
+      2.18,
+      2.32
+     ],
+     "bend": 40
+    }
+   ]
+  },
+  {
+   "id": "monocle",
+   "name": "Monocle",
+   "description": "One gold-rimmed lens on a chain.",
+   "category": "Wear",
+   "tags": [
+    "monocle",
+    "glasses",
+    "eyewear",
+    "gentleman",
+    "gold",
+    "old time",
+    "detective"
+   ],
+   "params": [
+    {
+     "name": "size",
+     "min": 0.6,
+     "max": 1.6,
+     "default": 1.0,
+     "step": 0.05
+    },
+    {
+     "name": "height",
+     "min": -0.4,
+     "max": 0.4,
+     "default": 0.0,
+     "step": 0.01
+    }
+   ],
+   "layers": [
+    {
+     "type": "sprite",
+     "art": "monocle.svg",
+     "landmark": 168,
+     "offset": [
+      0.21,
+      -0.2,
+      0.1
+     ],
+     "size": [
+      0.36,
+      0.66
+     ],
+     "bend": 10
+    }
+   ]
+  },
+  {
+   "id": "kitchen",
+   "name": "Kitchen",
+   "description": "Green cupboards, jars and pans.",
+   "category": "Background",
+   "tags": [
+    "background",
+    "kitchen",
+    "home",
+    "cooking",
+    "food",
+    "cosy",
+    "call",
+    "green"
+   ],
+   "layers": [
+    {
+     "type": "background_image",
+     "art": "room-kitchen.svg"
+    }
+   ]
+  },
+  {
+   "id": "cafe",
+   "name": "Cafe",
+   "description": "Warm lamps and a counter.",
+   "category": "Background",
+   "tags": [
+    "background",
+    "cafe",
+    "coffee",
+    "shop",
+    "bar",
+    "warm",
+    "remote work",
+    "bokeh"
+   ],
+   "layers": [
+    {
+     "type": "background_image",
+     "art": "room-cafe.svg"
+    }
+   ]
+  },
+  {
+   "id": "night-library",
+   "name": "Library at night",
+   "description": "Tall shelves and a moonlit window.",
+   "category": "Background",
+   "tags": [
+    "background",
+    "library",
+    "books",
+    "night",
+    "moon",
+    "study",
+    "dark",
+    "quiet",
+    "lamp"
+   ],
+   "layers": [
+    {
+     "type": "background_image",
+     "art": "room-night-library.svg"
+    }
+   ]
+  },
+  {
+   "id": "beach-day",
+   "name": "Beach by day",
+   "description": "Blue sea, white sand and an umbrella.",
+   "category": "Background",
+   "tags": [
+    "background",
+    "beach",
+    "sea",
+    "sand",
+    "holiday",
+    "summer",
+    "sunny",
+    "blue",
+    "travel"
+   ],
+   "layers": [
+    {
+     "type": "background_image",
+     "art": "room-beach.svg"
+    }
+   ]
+  },
+  {
+   "id": "snow-cabin",
+   "name": "Snow cabin",
+   "description": "Log walls, a fire and snow outside.",
+   "category": "Background",
+   "tags": [
+    "background",
+    "cabin",
+    "snow",
+    "fireplace",
+    "winter",
+    "cosy",
+    "christmas",
+    "wood"
+   ],
+   "layers": [
+    {
+     "type": "background_image",
+     "art": "room-cabin.svg"
+    }
+   ]
+  },
+  {
+   "id": "aquarium",
+   "name": "Aquarium",
+   "description": "Fish, weed and bubbles.",
+   "category": "Background",
+   "tags": [
+    "background",
+    "aquarium",
+    "fish",
+    "underwater",
+    "ocean",
+    "blue",
+    "sea",
+    "calm"
+   ],
+   "layers": [
+    {
+     "type": "background_image",
+     "art": "room-aquarium.svg"
+    }
+   ]
+  },
+  {
+   "id": "space-station",
+   "name": "Space station",
+   "description": "A porthole with the Earth below.",
+   "category": "Background",
+   "tags": [
+    "background",
+    "space",
+    "station",
+    "astronaut",
+    "earth",
+    "sci-fi",
+    "ship",
+    "future"
+   ],
+   "layers": [
+    {
+     "type": "background_image",
+     "art": "room-station.svg"
+    }
+   ]
+  },
+  {
+   "id": "grey-studio",
+   "name": "Grey studio",
+   "description": "A plain grey backdrop.",
+   "category": "Background",
+   "tags": [
+    "background",
+    "studio",
+    "plain",
+    "grey",
+    "neutral",
+    "interview",
+    "professional",
+    "meeting"
+   ],
+   "layers": [
+    {
+     "type": "background_image",
+     "art": "room-grey.svg"
+    }
+   ]
+  },
+  {
+   "id": "darkroom-red",
+   "name": "Darkroom red",
+   "description": "Everything under a red safelight.",
+   "category": "Looks",
+   "tags": [
+    "colour grade",
+    "color",
+    "filter",
+    "red",
+    "darkroom",
+    "photo",
+    "monochrome",
+    "night",
+    "horror",
+    "film"
+   ],
+   "layers": [
+    {
+     "type": "color",
+     "settings": {
+      "monochrome": true
+     }
+    },
+    {
+     "type": "look",
+     "shadows": [
+      0.06,
+      -0.03,
+      -0.03
+     ],
+     "highlights": [
+      1.1,
+      0.22,
+      0.18
+     ],
+     "gamma": 1.05,
+     "contrast": 1.15,
+     "saturation": 1.0
+    }
+   ]
+  },
+  {
+   "id": "deep-sea",
+   "name": "Deep sea",
+   "description": "One cold blue-green ink.",
+   "category": "Looks",
+   "tags": [
+    "colour grade",
+    "color",
+    "filter",
+    "blue",
+    "ocean",
+    "monochrome",
+    "underwater",
+    "cold",
+    "cyan",
+    "deep"
+   ],
+   "layers": [
+    {
+     "type": "color",
+     "settings": {
+      "monochrome": true
+     }
+    },
+    {
+     "type": "look",
+     "shadows": [
+      -0.02,
+      0.05,
+      0.2
+     ],
+     "highlights": [
+      0.2,
+      0.65,
+      0.85
+     ],
+     "gamma": 0.9,
+     "contrast": 1.2,
+     "saturation": 1.0
+    }
+   ]
+  },
+  {
+   "id": "citrus",
+   "name": "Citrus",
+   "description": "Sharp lemon and lime.",
+   "category": "Looks",
+   "tags": [
+    "colour grade",
+    "color",
+    "filter",
+    "yellow",
+    "lemon",
+    "lime",
+    "bright",
+    "acid",
+    "zesty",
+    "summer",
+    "vivid"
+   ],
+   "params": [
+    {
+     "name": "saturation",
+     "min": 0.0,
+     "max": 2.0,
+     "default": 1.6,
+     "step": 0.05
+    },
+    {
+     "name": "contrast",
+     "min": 0.6,
+     "max": 1.6,
+     "default": 1.1,
+     "step": 0.05
+    }
+   ],
+   "layers": [
+    {
+     "type": "look",
+     "shadows": [
+      -0.04,
+      0.05,
+      -0.1
+     ],
+     "highlights": [
+      1.18,
+      1.2,
+      0.45
+     ],
+     "gamma": 1.1,
+     "contrast": 1.1,
+     "saturation": 1.6
+    }
+   ]
+  },
+  {
+   "id": "magenta-pop",
+   "name": "Magenta pop",
+   "description": "Loud pink and purple.",
+   "category": "Looks",
+   "tags": [
+    "colour grade",
+    "color",
+    "filter",
+    "magenta",
+    "pink",
+    "purple",
+    "vivid",
+    "fashion",
+    "club",
+    "bold"
+   ],
+   "params": [
+    {
+     "name": "saturation",
+     "min": 0.0,
+     "max": 2.0,
+     "default": 1.4,
+     "step": 0.05
+    },
+    {
+     "name": "contrast",
+     "min": 0.6,
+     "max": 1.6,
+     "default": 1.15,
+     "step": 0.05
+    }
+   ],
+   "layers": [
+    {
+     "type": "look",
+     "shadows": [
+      0.08,
+      -0.08,
+      0.08
+     ],
+     "highlights": [
+      1.2,
+      0.72,
+      1.15
+     ],
+     "gamma": 1.0,
+     "contrast": 1.15,
+     "saturation": 1.4
+    }
+   ]
+  },
+  {
+   "id": "emerald",
+   "name": "Emerald",
+   "description": "A green monochrome.",
+   "category": "Looks",
+   "tags": [
+    "colour grade",
+    "color",
+    "filter",
+    "green",
+    "monochrome",
+    "emerald",
+    "forest",
+    "matrix",
+    "hacker",
+    "terminal"
+   ],
+   "layers": [
+    {
+     "type": "color",
+     "settings": {
+      "monochrome": true
+     }
+    },
+    {
+     "type": "look",
+     "shadows": [
+      -0.02,
+      0.09,
+      0.03
+     ],
+     "highlights": [
+      0.45,
+      1.1,
+      0.7
+     ],
+     "gamma": 1.05,
+     "contrast": 1.1,
+     "saturation": 1.0
+    }
+   ]
+  },
+  {
+   "id": "gold-leaf",
+   "name": "Gold leaf",
+   "description": "Cast in bright gold.",
+   "category": "Looks",
+   "tags": [
+    "colour grade",
+    "color",
+    "filter",
+    "gold",
+    "yellow",
+    "monochrome",
+    "metal",
+    "luxury",
+    "shiny",
+    "statue"
+   ],
+   "layers": [
+    {
+     "type": "color",
+     "settings": {
+      "monochrome": true
+     }
+    },
+    {
+     "type": "look",
+     "shadows": [
+      0.1,
+      0.04,
+      -0.08
+     ],
+     "highlights": [
+      1.25,
+      1.02,
+      0.35
+     ],
+     "gamma": 1.1,
+     "contrast": 1.1,
+     "saturation": 1.0
+    }
+   ]
+  },
+  {
+   "id": "ruby-shade",
+   "name": "Ruby shade",
+   "description": "Deep reds pooling in the shadows.",
+   "category": "Looks",
+   "tags": [
+    "colour grade",
+    "color",
+    "filter",
+    "red",
+    "ruby",
+    "shadow",
+    "moody",
+    "dramatic",
+    "valentine",
+    "cinema"
+   ],
+   "params": [
+    {
+     "name": "saturation",
+     "min": 0.0,
+     "max": 2.0,
+     "default": 1.1,
+     "step": 0.05
+    },
+    {
+     "name": "contrast",
+     "min": 0.6,
+     "max": 1.6,
+     "default": 1.15,
+     "step": 0.05
+    }
+   ],
+   "layers": [
+    {
+     "type": "look",
+     "shadows": [
+      0.26,
+      -0.04,
+      0.0
+     ],
+     "highlights": [
+      1.05,
+      0.95,
+      0.92
+     ],
+     "gamma": 0.92,
+     "contrast": 1.15,
+     "saturation": 1.1
+    }
+   ]
+  },
+  {
+   "id": "ink",
+   "name": "Ink",
+   "description": "Almost only black and white.",
+   "category": "Looks",
+   "tags": [
+    "colour grade",
+    "color",
+    "filter",
+    "black and white",
+    "ink",
+    "graphic",
+    "contrast",
+    "poster",
+    "comic",
+    "stark"
+   ],
+   "layers": [
+    {
+     "type": "color",
+     "settings": {
+      "monochrome": true
+     }
+    },
+    {
+     "type": "look",
+     "shadows": [
+      0,
+      0,
+      0
+     ],
+     "highlights": [
+      1,
+      1,
+      1
+     ],
+     "gamma": 1.1,
+     "contrast": 2.7,
+     "saturation": 1.0
+    }
+   ]
+  },
+  {
+   "id": "violet-ink",
+   "name": "Violet ink",
+   "description": "A purple monochrome.",
+   "category": "Looks",
+   "tags": [
+    "colour grade",
+    "color",
+    "filter",
+    "purple",
+    "violet",
+    "monochrome",
+    "ink",
+    "dreamy",
+    "art",
+    "night"
+   ],
+   "layers": [
+    {
+     "type": "color",
+     "settings": {
+      "monochrome": true
+     }
+    },
+    {
+     "type": "look",
+     "shadows": [
+      0.12,
+      0.0,
+      0.24
+     ],
+     "highlights": [
+      1.02,
+      0.78,
+      1.12
+     ],
+     "gamma": 0.95,
+     "contrast": 1.15,
+     "saturation": 1.0
+    }
+   ]
+  },
+  {
+   "id": "aqua-wash",
+   "name": "Aqua wash",
+   "description": "Lifted turquoise shadows.",
+   "category": "Looks",
+   "tags": [
+    "colour grade",
+    "color",
+    "filter",
+    "aqua",
+    "turquoise",
+    "teal",
+    "faded",
+    "pool",
+    "cold",
+    "fresh"
+   ],
+   "params": [
+    {
+     "name": "saturation",
+     "min": 0.0,
+     "max": 2.0,
+     "default": 0.9,
+     "step": 0.05
+    },
+    {
+     "name": "contrast",
+     "min": 0.6,
+     "max": 1.6,
+     "default": 0.9,
+     "step": 0.05
+    }
+   ],
+   "layers": [
+    {
+     "type": "look",
+     "shadows": [
+      -0.02,
+      0.2,
+      0.2
+     ],
+     "highlights": [
+      0.62,
+      1.08,
+      1.06
+     ],
+     "gamma": 1.1,
+     "contrast": 0.9,
+     "saturation": 0.9
+    }
+   ]
+  },
+  {
+   "id": "ultraviolet",
+   "name": "Ultraviolet",
+   "description": "Blue-violet shade under a black light.",
+   "category": "Looks",
+   "tags": [
+    "colour grade",
+    "color",
+    "filter",
+    "violet",
+    "purple",
+    "blue",
+    "club",
+    "neon",
+    "night",
+    "party"
+   ],
+   "params": [
+    {
+     "name": "saturation",
+     "min": 0.0,
+     "max": 2.0,
+     "default": 1.3,
+     "step": 0.05
+    },
+    {
+     "name": "contrast",
+     "min": 0.6,
+     "max": 1.6,
+     "default": 1.25,
+     "step": 0.05
+    }
+   ],
+   "layers": [
+    {
+     "type": "look",
+     "shadows": [
+      0.1,
+      -0.1,
+      0.4
+     ],
+     "highlights": [
+      0.85,
+      0.55,
+      1.25
+     ],
+     "gamma": 0.9,
+     "contrast": 1.25,
+     "saturation": 1.3
+    }
+   ]
+  },
+  {
+   "id": "overexposed",
+   "name": "Blown out",
+   "description": "Very bright, almost washed away.",
+   "category": "Looks",
+   "tags": [
+    "colour grade",
+    "color",
+    "filter",
+    "bright",
+    "white",
+    "high key",
+    "overexposed",
+    "clean",
+    "summer"
+   ],
+   "params": [
+    {
+     "name": "saturation",
+     "min": 0.0,
+     "max": 2.0,
+     "default": 0.85,
+     "step": 0.05
+    },
+    {
+     "name": "contrast",
+     "min": 0.6,
+     "max": 1.6,
+     "default": 1.05,
+     "step": 0.05
+    }
+   ],
+   "layers": [
+    {
+     "type": "look",
+     "shadows": [
+      0.05,
+      0.05,
+      0.05
+     ],
+     "highlights": [
+      1.1,
+      1.08,
+      1.05
+     ],
+     "gamma": 1.9,
+     "contrast": 1.05,
+     "saturation": 0.85
+    }
+   ]
+  },
+  {
+   "id": "sunburnt",
+   "name": "Sunburnt",
+   "description": "Hot, red-brown and saturated.",
+   "category": "Looks",
+   "tags": [
+    "colour grade",
+    "color",
+    "filter",
+    "red",
+    "hot",
+    "summer",
+    "desert",
+    "saturated",
+    "bold"
+   ],
+   "params": [
+    {
+     "name": "saturation",
+     "min": 0.0,
+     "max": 2.0,
+     "default": 1.7,
+     "step": 0.05
+    },
+    {
+     "name": "contrast",
+     "min": 0.6,
+     "max": 1.6,
+     "default": 1.3,
+     "step": 0.05
+    }
+   ],
+   "layers": [
+    {
+     "type": "look",
+     "shadows": [
+      0.1,
+      -0.02,
+      -0.1
+     ],
+     "highlights": [
+      1.25,
+      0.9,
+      0.7
+     ],
+     "gamma": 1.0,
+     "contrast": 1.3,
+     "saturation": 1.7
+    }
+   ]
+  },
+  {
+   "id": "swamp",
+   "name": "Swamp",
+   "description": "Murky yellow-green and dull.",
+   "category": "Looks",
+   "tags": [
+    "colour grade",
+    "color",
+    "filter",
+    "green",
+    "murky",
+    "dull",
+    "horror",
+    "moody",
+    "earthy"
+   ],
+   "params": [
+    {
+     "name": "saturation",
+     "min": 0.0,
+     "max": 2.0,
+     "default": 0.35,
+     "step": 0.05
+    },
+    {
+     "name": "contrast",
+     "min": 0.6,
+     "max": 1.6,
+     "default": 1.0,
+     "step": 0.05
+    }
+   ],
+   "layers": [
+    {
+     "type": "look",
+     "shadows": [
+      0.06,
+      0.08,
+      -0.1
+     ],
+     "highlights": [
+      0.78,
+      0.82,
+      0.45
+     ],
+     "gamma": 0.85,
+     "contrast": 1.0,
+     "saturation": 0.35
+    }
+   ]
+  },
+  {
+   "id": "deep-teal",
+   "name": "Deep teal",
+   "description": "Dark water colours with teal shade.",
+   "category": "Looks",
+   "tags": [
+    "colour grade",
+    "color",
+    "filter",
+    "teal",
+    "dark",
+    "cinema",
+    "cold",
+    "moody",
+    "underwater"
+   ],
+   "params": [
+    {
+     "name": "saturation",
+     "min": 0.0,
+     "max": 2.0,
+     "default": 0.9,
+     "step": 0.05
+    },
+    {
+     "name": "contrast",
+     "min": 0.6,
+     "max": 1.6,
+     "default": 1.25,
+     "step": 0.05
+    }
+   ],
+   "layers": [
+    {
+     "type": "look",
+     "shadows": [
+      -0.05,
+      0.12,
+      0.14
+     ],
+     "highlights": [
+      0.55,
+      0.95,
+      0.9
+     ],
+     "gamma": 0.75,
+     "contrast": 1.25,
+     "saturation": 0.9
+    }
+   ]
+  },
+  {
+   "id": "blood-orange",
+   "name": "Blood orange",
+   "description": "Black and white washed in burning orange.",
+   "category": "Looks",
+   "tags": [
+    "colour grade",
+    "color",
+    "filter",
+    "orange",
+    "red",
+    "duotone",
+    "monochrome",
+    "poster",
+    "dramatic"
+   ],
+   "layers": [
+    {
+     "type": "color",
+     "settings": {
+      "monochrome": true
+     }
+    },
+    {
+     "type": "look",
+     "shadows": [
+      0.18,
+      -0.04,
+      -0.08
+     ],
+     "highlights": [
+      1.3,
+      0.55,
+      0.15
+     ],
+     "gamma": 1.0,
+     "contrast": 1.2,
+     "saturation": 1.0
+    }
+   ]
+  },
+  {
+   "id": "lemon-fizz",
+   "name": "Lemon fizz",
+   "description": "Pale, sunny and lemon yellow.",
+   "category": "Looks",
+   "tags": [
+    "colour grade",
+    "color",
+    "filter",
+    "yellow",
+    "lemon",
+    "pastel",
+    "sunny",
+    "fresh",
+    "pale"
+   ],
+   "params": [
+    {
+     "name": "saturation",
+     "min": 0.0,
+     "max": 2.0,
+     "default": 1.2,
+     "step": 0.05
+    },
+    {
+     "name": "contrast",
+     "min": 0.6,
+     "max": 1.6,
+     "default": 0.85,
+     "step": 0.05
+    }
+   ],
+   "layers": [
+    {
+     "type": "look",
+     "shadows": [
+      0.16,
+      0.18,
+      -0.02
+     ],
+     "highlights": [
+      1.12,
+      1.12,
+      0.75
+     ],
+     "gamma": 1.35,
+     "contrast": 0.85,
+     "saturation": 1.2
+    }
+   ]
+  },
+  {
+   "id": "plum",
+   "name": "Plum",
+   "description": "Deep purple-red evening.",
+   "category": "Looks",
+   "tags": [
+    "colour grade",
+    "color",
+    "filter",
+    "plum",
+    "purple",
+    "magenta",
+    "wine",
+    "evening",
+    "moody"
+   ],
+   "params": [
+    {
+     "name": "saturation",
+     "min": 0.0,
+     "max": 2.0,
+     "default": 0.8,
+     "step": 0.05
+    },
+    {
+     "name": "contrast",
+     "min": 0.6,
+     "max": 1.6,
+     "default": 1.1,
+     "step": 0.05
+    }
+   ],
+   "layers": [
+    {
+     "type": "look",
+     "shadows": [
+      0.14,
+      -0.06,
+      0.14
+     ],
+     "highlights": [
+      0.9,
+      0.6,
+      0.95
+     ],
+     "gamma": 0.85,
+     "contrast": 1.1,
+     "saturation": 0.8
+    }
+   ]
+  },
+  {
+   "id": "smile-rainbow",
+   "name": "Smile rainbow",
+   "description": "Smile and a big rainbow stands over your head.",
+   "category": "Triggered",
+   "tags": [
+    "animated",
+    "smile",
+    "rainbow",
+    "colourful",
+    "happy",
+    "weather",
+    "pride",
+    "joy",
+    "particles",
+    "trigger"
+   ],
+   "params": [
+    {
+     "name": "size",
+     "min": 0.5,
+     "max": 2.0,
+     "default": 1.0,
+     "step": 0.05
+    },
+    {
+     "name": "count",
+     "min": 1,
+     "max": 3,
+     "default": 1,
+     "step": 1
+    }
+   ],
+   "layers": [
+    {
+     "type": "particles",
+     "art": "p-rainbow.svg",
+     "trigger": "smile",
+     "count": 1,
+     "size": 0.75,
+     "fall": -0.34,
+     "spread": 0.0,
+     "life": 2.6,
+     "origin": "head_top",
+     "upright": true
+    }
+   ]
+  },
+  {
+   "id": "smile-hearts",
+   "name": "Smile hearts",
+   "description": "Smile and hearts fly out to both sides.",
+   "category": "Triggered",
+   "tags": [
+    "animated",
+    "smile",
+    "hearts",
+    "love",
+    "pink",
+    "purple",
+    "valentine",
+    "sweet",
+    "particles",
+    "trigger"
+   ],
+   "params": [
+    {
+     "name": "size",
+     "min": 0.5,
+     "max": 2.0,
+     "default": 1.0,
+     "step": 0.05
+    },
+    {
+     "name": "count",
+     "min": 4,
+     "max": 80,
+     "default": 8,
+     "step": 1
+    }
+   ],
+   "layers": [
+    {
+     "type": "particles",
+     "art": "p-duo-hearts.svg",
+     "trigger": "smile",
+     "count": 8,
+     "size": 0.34,
+     "fall": -0.2,
+     "spread": 3.6,
+     "life": 1.6,
+     "origin": "eyes",
+     "behind": true
+    },
+    {
+     "type": "particles",
+     "art": "p-duo-hearts.svg",
+     "trigger": "smile",
+     "count": 8,
+     "size": 0.34,
+     "fall": 0.25,
+     "spread": 4.0,
+     "life": 1.8,
+     "origin": "eyes",
+     "behind": true
+    }
+   ]
+  },
+  {
+   "id": "smile-stars",
+   "name": "Smile stars",
+   "description": "Smile and stars burst from behind your head.",
+   "category": "Triggered",
+   "tags": [
+    "animated",
+    "smile",
+    "stars",
+    "gold",
+    "winner",
+    "shine",
+    "praise",
+    "party",
+    "particles",
+    "trigger"
+   ],
+   "params": [
+    {
+     "name": "size",
+     "min": 0.5,
+     "max": 2.0,
+     "default": 1.0,
+     "step": 0.05
+    },
+    {
+     "name": "count",
+     "min": 4,
+     "max": 80,
+     "default": 9,
+     "step": 1
+    }
+   ],
+   "layers": [
+    {
+     "type": "particles",
+     "art": "p-gold-star.svg",
+     "trigger": "smile",
+     "count": 9,
+     "size": 0.22,
+     "fall": -1.5,
+     "spread": 3.2,
+     "life": 1.2,
+     "origin": "eyes",
+     "behind": true
+    },
+    {
+     "type": "particles",
+     "art": "p-gold-star.svg",
+     "trigger": "smile",
+     "count": 9,
+     "size": 0.22,
+     "fall": -0.45,
+     "spread": 3.6,
+     "life": 1.35,
+     "origin": "eyes",
+     "behind": true
+    },
+    {
+     "type": "particles",
+     "art": "p-gold-star.svg",
+     "trigger": "smile",
+     "count": 9,
+     "size": 0.22,
+     "fall": 0.7,
+     "spread": 3.2,
+     "life": 1.5,
+     "origin": "eyes",
+     "behind": true
+    }
+   ]
+  },
+  {
+   "id": "smile-sunshine",
+   "name": "Smile sunrise",
+   "description": "Smile and a sun rises behind your head.",
+   "category": "Triggered",
+   "tags": [
+    "animated",
+    "smile",
+    "sun",
+    "sunshine",
+    "summer",
+    "warm",
+    "morning",
+    "happy",
+    "particles",
+    "trigger"
+   ],
+   "params": [
+    {
+     "name": "size",
+     "min": 0.5,
+     "max": 2.0,
+     "default": 1.0,
+     "step": 0.05
+    },
+    {
+     "name": "count",
+     "min": 1,
+     "max": 3,
+     "default": 1,
+     "step": 1
+    }
+   ],
+   "layers": [
+    {
+     "type": "particles",
+     "art": "p-sun.svg",
+     "trigger": "smile",
+     "count": 1,
+     "size": 0.926,
+     "fall": -0.6,
+     "spread": 0.0,
+     "life": 2.0,
+     "origin": "head_top",
+     "behind": true,
+     "upright": true
+    }
+   ]
+  },
+  {
+   "id": "smile-flowers",
+   "name": "Smile daisies",
+   "description": "Smile and daisies pile up along the bottom.",
+   "category": "Triggered",
+   "tags": [
+    "animated",
+    "smile",
+    "flowers",
+    "daisy",
+    "spring",
+    "garden",
+    "bloom",
+    "fresh",
+    "particles",
+    "trigger"
+   ],
+   "params": [
+    {
+     "name": "size",
+     "min": 0.5,
+     "max": 2.0,
+     "default": 1.0,
+     "step": 0.05
+    },
+    {
+     "name": "count",
+     "min": 4,
+     "max": 80,
+     "default": 26,
+     "step": 1
+    }
+   ],
+   "layers": [
+    {
+     "type": "particles",
+     "art": "p-daisy.svg",
+     "trigger": "smile",
+     "count": 26,
+     "size": 0.3,
+     "fall": -0.36,
+     "spread": 0.15,
+     "life": 2.4,
+     "origin": "frame_bottom"
+    }
+   ]
+  },
+  {
+   "id": "smile-balloons",
+   "name": "Smile balloons",
+   "description": "Smile and balloons come up behind you.",
+   "category": "Triggered",
+   "tags": [
+    "animated",
+    "smile",
+    "balloons",
+    "birthday",
+    "party",
+    "celebration",
+    "red",
+    "blue",
+    "particles",
+    "trigger"
+   ],
+   "params": [
+    {
+     "name": "size",
+     "min": 0.5,
+     "max": 2.0,
+     "default": 1.0,
+     "step": 0.05
+    },
+    {
+     "name": "count",
+     "min": 4,
+     "max": 80,
+     "default": 6,
+     "step": 1
+    }
+   ],
+   "layers": [
+    {
+     "type": "particles",
+     "art": "p-balloon-red.svg",
+     "trigger": "smile",
+     "count": 6,
+     "size": 0.5,
+     "fall": -1.7,
+     "spread": 0.6,
+     "life": 2.1,
+     "origin": "frame_bottom",
+     "behind": true
+    },
+    {
+     "type": "particles",
+     "art": "p-balloon-blue.svg",
+     "trigger": "smile",
+     "count": 6,
+     "size": 0.5,
+     "fall": -1.7,
+     "spread": 0.6,
+     "life": 2.46,
+     "origin": "frame_bottom",
+     "behind": true
+    }
+   ]
+  },
+  {
+   "id": "smile-clover",
+   "name": "Smile for luck",
+   "description": "Smile and clovers spring from the top of your head.",
+   "category": "Triggered",
+   "tags": [
+    "animated",
+    "smile",
+    "clover",
+    "luck",
+    "lucky",
+    "green",
+    "nature",
+    "charm",
+    "particles",
+    "trigger"
+   ],
+   "params": [
+    {
+     "name": "size",
+     "min": 0.5,
+     "max": 2.0,
+     "default": 1.0,
+     "step": 0.05
+    },
+    {
+     "name": "count",
+     "min": 4,
+     "max": 80,
+     "default": 9,
+     "step": 1
+    }
+   ],
+   "layers": [
+    {
+     "type": "particles",
+     "art": "p-clover.svg",
+     "trigger": "smile",
+     "count": 9,
+     "size": 0.24,
+     "fall": -1.4,
+     "spread": 1.4,
+     "life": 0.9,
+     "origin": "head_top"
+    },
+    {
+     "type": "particles",
+     "art": "p-clover.svg",
+     "trigger": "smile",
+     "count": 9,
+     "size": 0.24,
+     "fall": -0.8,
+     "spread": 2.2,
+     "life": 1.0,
+     "origin": "head_top"
+    }
+   ]
+  },
+  {
+   "id": "smile-fireflies",
+   "name": "Smile fireflies",
+   "description": "Smile and fireflies gather behind you.",
+   "category": "Triggered",
+   "tags": [
+    "animated",
+    "smile",
+    "fireflies",
+    "glow",
+    "night",
+    "summer",
+    "calm",
+    "magic",
+    "particles",
+    "trigger"
+   ],
+   "params": [
+    {
+     "name": "size",
+     "min": 0.5,
+     "max": 2.0,
+     "default": 1.0,
+     "step": 0.05
+    },
+    {
+     "name": "count",
+     "min": 4,
+     "max": 80,
+     "default": 34,
+     "step": 1
+    }
+   ],
+   "layers": [
+    {
+     "type": "particles",
+     "art": "p-firefly.svg",
+     "trigger": "smile",
+     "count": 34,
+     "size": 0.24,
+     "fall": -0.12,
+     "spread": 0.25,
+     "life": 2.6,
+     "origin": "frame",
+     "behind": true
+    }
+   ]
+  },
+  {
+   "id": "smile-gems",
+   "name": "Smile gems",
+   "description": "Smile and it rains blue gems.",
+   "category": "Triggered",
+   "tags": [
+    "animated",
+    "smile",
+    "gems",
+    "diamonds",
+    "jewels",
+    "bling",
+    "treasure",
+    "rich",
+    "particles",
+    "trigger"
+   ],
+   "params": [
+    {
+     "name": "size",
+     "min": 0.5,
+     "max": 2.0,
+     "default": 1.0,
+     "step": 0.05
+    },
+    {
+     "name": "count",
+     "min": 4,
+     "max": 80,
+     "default": 24,
+     "step": 1
+    }
+   ],
+   "layers": [
+    {
+     "type": "particles",
+     "art": "p-gem.svg",
+     "trigger": "smile",
+     "count": 24,
+     "size": 0.2,
+     "fall": 1.5,
+     "spread": 0.1,
+     "life": 2.4,
+     "origin": "frame_top"
+    }
+   ]
+  },
+  {
+   "id": "brow-questions",
+   "name": "Brows: questions",
+   "description": "Raise your brows for a big question mark.",
+   "category": "Triggered",
+   "tags": [
+    "animated",
+    "raise your brows",
+    "question",
+    "confused",
+    "what",
+    "ask",
+    "curious",
+    "meeting",
+    "particles",
+    "trigger"
+   ],
+   "params": [
+    {
+     "name": "size",
+     "min": 0.5,
+     "max": 2.0,
+     "default": 1.0,
+     "step": 0.05
+    },
+    {
+     "name": "count",
+     "min": 1,
+     "max": 3,
+     "default": 1,
+     "step": 1
+    }
+   ],
+   "layers": [
+    {
+     "type": "particles",
+     "art": "p-question.svg",
+     "trigger": "brows_up",
+     "count": 1,
+     "size": 0.662,
+     "fall": -0.34,
+     "spread": 0.0,
+     "life": 2.6,
+     "origin": "head_top",
+     "upright": true
+    }
+   ]
+  },
+  {
+   "id": "brow-exclaims",
+   "name": "Brows: surprise!",
+   "description": "Raise your brows and marks burst out behind you.",
+   "category": "Triggered",
+   "tags": [
+    "animated",
+    "raise your brows",
+    "exclamation",
+    "wow",
+    "surprised",
+    "alert",
+    "shock",
+    "react",
+    "particles",
+    "trigger"
+   ],
+   "params": [
+    {
+     "name": "size",
+     "min": 0.5,
+     "max": 2.0,
+     "default": 1.0,
+     "step": 0.05
+    },
+    {
+     "name": "count",
+     "min": 4,
+     "max": 80,
+     "default": 4,
+     "step": 1
+    }
+   ],
+   "layers": [
+    {
+     "type": "particles",
+     "art": "p-exclaim.svg",
+     "trigger": "brows_up",
+     "count": 4,
+     "size": 0.38,
+     "fall": -1.5,
+     "spread": 3.2,
+     "life": 1.2,
+     "origin": "eyes",
+     "behind": true
+    },
+    {
+     "type": "particles",
+     "art": "p-exclaim.svg",
+     "trigger": "brows_up",
+     "count": 4,
+     "size": 0.38,
+     "fall": -0.45,
+     "spread": 3.6,
+     "life": 1.35,
+     "origin": "eyes",
+     "behind": true
+    },
+    {
+     "type": "particles",
+     "art": "p-exclaim.svg",
+     "trigger": "brows_up",
+     "count": 4,
+     "size": 0.38,
+     "fall": 0.7,
+     "spread": 3.2,
+     "life": 1.5,
+     "origin": "eyes",
+     "behind": true
+    }
+   ]
+  },
+  {
+   "id": "brow-idea",
+   "name": "Brows: bright idea",
+   "description": "Raise your brows and a light bulb rises.",
+   "category": "Triggered",
+   "tags": [
+    "animated",
+    "raise your brows",
+    "idea",
+    "light bulb",
+    "smart",
+    "eureka",
+    "work",
+    "think",
+    "particles",
+    "trigger"
+   ],
+   "params": [
+    {
+     "name": "size",
+     "min": 0.5,
+     "max": 2.0,
+     "default": 1.0,
+     "step": 0.05
+    },
+    {
+     "name": "count",
+     "min": 1,
+     "max": 3,
+     "default": 1,
+     "step": 1
+    }
+   ],
+   "layers": [
+    {
+     "type": "particles",
+     "art": "p-bulb.svg",
+     "trigger": "brows_up",
+     "count": 1,
+     "size": 0.882,
+     "fall": -0.6,
+     "spread": 0.0,
+     "life": 2.0,
+     "origin": "head_top",
+     "behind": true,
+     "upright": true
+    }
+   ]
+  },
+  {
+   "id": "brow-lines",
+   "name": "Brows: whoa lines",
+   "description": "Raise your brows for lines shooting to the sides.",
+   "category": "Triggered",
+   "tags": [
+    "animated",
+    "raise your brows",
+    "surprise",
+    "lines",
+    "comic",
+    "whoa",
+    "cartoon",
+    "react",
+    "particles",
+    "trigger"
+   ],
+   "params": [
+    {
+     "name": "size",
+     "min": 0.5,
+     "max": 2.0,
+     "default": 1.0,
+     "step": 0.05
+    },
+    {
+     "name": "count",
+     "min": 4,
+     "max": 80,
+     "default": 5,
+     "step": 1
+    }
+   ],
+   "layers": [
+    {
+     "type": "particles",
+     "art": "p-surprise.svg",
+     "trigger": "brows_up",
+     "count": 5,
+     "size": 0.46,
+     "fall": -0.2,
+     "spread": 3.6,
+     "life": 1.6,
+     "origin": "eyes",
+     "behind": true
+    },
+    {
+     "type": "particles",
+     "art": "p-surprise.svg",
+     "trigger": "brows_up",
+     "count": 5,
+     "size": 0.46,
+     "fall": 0.25,
+     "spread": 4.0,
+     "life": 1.8,
+     "origin": "eyes",
+     "behind": true
+    }
+   ]
+  },
+  {
+   "id": "brow-popcorn",
+   "name": "Brows: popcorn",
+   "description": "Raise your brows and corn pops off your head.",
+   "category": "Triggered",
+   "tags": [
+    "animated",
+    "raise your brows",
+    "popcorn",
+    "snack",
+    "cinema",
+    "drama",
+    "food",
+    "pop",
+    "particles",
+    "trigger"
+   ],
+   "params": [
+    {
+     "name": "size",
+     "min": 0.5,
+     "max": 2.0,
+     "default": 1.0,
+     "step": 0.05
+    },
+    {
+     "name": "count",
+     "min": 4,
+     "max": 80,
+     "default": 16,
+     "step": 1
+    }
+   ],
+   "layers": [
+    {
+     "type": "particles",
+     "art": "p-popcorn.svg",
+     "trigger": "brows_up",
+     "count": 16,
+     "size": 0.18,
+     "fall": -1.4,
+     "spread": 1.4,
+     "life": 0.9,
+     "origin": "head_top"
+    },
+    {
+     "type": "particles",
+     "art": "p-popcorn.svg",
+     "trigger": "brows_up",
+     "count": 16,
+     "size": 0.18,
+     "fall": -0.8,
+     "spread": 2.2,
+     "life": 1.0,
+     "origin": "head_top"
+    }
+   ]
+  },
+  {
+   "id": "tilt-dizzy",
+   "name": "Tilt: dizzy",
+   "description": "Tip your head and spirals wheel out from behind it.",
+   "category": "Triggered",
+   "tags": [
+    "animated",
+    "tilt your head",
+    "dizzy",
+    "spiral",
+    "swirl",
+    "confused",
+    "cartoon",
+    "woozy",
+    "particles",
+    "trigger"
+   ],
+   "params": [
+    {
+     "name": "size",
+     "min": 0.5,
+     "max": 2.0,
+     "default": 1.0,
+     "step": 0.05
+    },
+    {
+     "name": "count",
+     "min": 4,
+     "max": 80,
+     "default": 8,
+     "step": 1
+    }
+   ],
+   "layers": [
+    {
+     "type": "particles",
+     "art": "p-dizzy.svg",
+     "trigger": "tilt",
+     "count": 8,
+     "size": 0.4,
+     "fall": -0.2,
+     "spread": 3.6,
+     "life": 1.6,
+     "origin": "eyes",
+     "behind": true
+    },
+    {
+     "type": "particles",
+     "art": "p-dizzy.svg",
+     "trigger": "tilt",
+     "count": 8,
+     "size": 0.4,
+     "fall": 0.25,
+     "spread": 4.0,
+     "life": 1.8,
+     "origin": "eyes",
+     "behind": true
+    }
+   ]
+  },
+  {
+   "id": "tilt-snow",
+   "name": "Tilt: snow flurry",
+   "description": "Tip your head and big flakes come down.",
+   "category": "Triggered",
+   "tags": [
+    "animated",
+    "tilt your head",
+    "snow",
+    "winter",
+    "flakes",
+    "cold",
+    "christmas",
+    "weather",
+    "particles",
+    "trigger"
+   ],
+   "params": [
+    {
+     "name": "size",
+     "min": 0.5,
+     "max": 2.0,
+     "default": 1.0,
+     "step": 0.05
+    },
+    {
+     "name": "count",
+     "min": 4,
+     "max": 80,
+     "default": 34,
+     "step": 1
+    }
+   ],
+   "layers": [
+    {
+     "type": "particles",
+     "art": "p-snowflake.svg",
+     "trigger": "tilt",
+     "count": 34,
+     "size": 0.17,
+     "fall": 1.5,
+     "spread": 0.1,
+     "life": 2.4,
+     "origin": "frame_top"
+    }
+   ]
+  },
+  {
+   "id": "tilt-leaves",
+   "name": "Tilt: leaf pile",
+   "description": "Tip your head and leaves heap up below.",
+   "category": "Triggered",
+   "tags": [
+    "animated",
+    "tilt your head",
+    "leaves",
+    "autumn",
+    "fall",
+    "orange",
+    "nature",
+    "season",
+    "particles",
+    "trigger"
+   ],
+   "params": [
+    {
+     "name": "size",
+     "min": 0.5,
+     "max": 2.0,
+     "default": 1.0,
+     "step": 0.05
+    },
+    {
+     "name": "count",
+     "min": 4,
+     "max": 80,
+     "default": 24,
+     "step": 1
+    }
+   ],
+   "layers": [
+    {
+     "type": "particles",
+     "art": "p-leaf.svg",
+     "trigger": "tilt",
+     "count": 24,
+     "size": 0.34,
+     "fall": -0.36,
+     "spread": 0.15,
+     "life": 2.4,
+     "origin": "frame_bottom"
+    }
+   ]
+  },
+  {
+   "id": "tilt-rain",
+   "name": "Tilt: downpour",
+   "description": "Tip your head and it pours.",
+   "category": "Triggered",
+   "tags": [
+    "animated",
+    "tilt your head",
+    "rain",
+    "drops",
+    "water",
+    "weather",
+    "sad",
+    "storm",
+    "particles",
+    "trigger"
+   ],
+   "params": [
+    {
+     "name": "size",
+     "min": 0.5,
+     "max": 2.0,
+     "default": 1.0,
+     "step": 0.05
+    },
+    {
+     "name": "count",
+     "min": 4,
+     "max": 80,
+     "default": 70,
+     "step": 1
+    }
+   ],
+   "layers": [
+    {
+     "type": "particles",
+     "art": "p-raindrop.svg",
+     "trigger": "tilt",
+     "count": 70,
+     "size": 0.11,
+     "fall": 1.5,
+     "spread": 0.1,
+     "life": 2.4,
+     "origin": "frame_top"
+    }
+   ]
+  },
+  {
+   "id": "tilt-feathers",
+   "name": "Tilt: feathers",
+   "description": "Tip your head and feathers float behind you.",
+   "category": "Triggered",
+   "tags": [
+    "animated",
+    "tilt your head",
+    "feathers",
+    "light",
+    "soft",
+    "dream",
+    "bird",
+    "float",
+    "particles",
+    "trigger"
+   ],
+   "params": [
+    {
+     "name": "size",
+     "min": 0.5,
+     "max": 2.0,
+     "default": 1.0,
+     "step": 0.05
+    },
+    {
+     "name": "count",
+     "min": 4,
+     "max": 80,
+     "default": 20,
+     "step": 1
+    }
+   ],
+   "layers": [
+    {
+     "type": "particles",
+     "art": "p-feather.svg",
+     "trigger": "tilt",
+     "count": 20,
+     "size": 0.36,
+     "fall": -0.12,
+     "spread": 0.25,
+     "life": 2.6,
+     "origin": "frame",
+     "behind": true
+    }
+   ]
+  },
+  {
+   "id": "tilt-planes",
+   "name": "Tilt: paper planes",
+   "description": "Tip your head and paper planes streak past.",
+   "category": "Triggered",
+   "tags": [
+    "animated",
+    "tilt your head",
+    "paper plane",
+    "fly",
+    "send",
+    "message",
+    "office",
+    "travel",
+    "particles",
+    "trigger"
+   ],
+   "params": [
+    {
+     "name": "size",
+     "min": 0.5,
+     "max": 2.0,
+     "default": 1.0,
+     "step": 0.05
+    },
+    {
+     "name": "count",
+     "min": 4,
+     "max": 80,
+     "default": 7,
+     "step": 1
+    }
+   ],
+   "layers": [
+    {
+     "type": "particles",
+     "art": "p-plane.svg",
+     "trigger": "tilt",
+     "count": 7,
+     "size": 0.42,
+     "fall": 1.0,
+     "spread": 5.0,
+     "life": 1.0,
+     "origin": "frame_top"
+    }
+   ]
+  },
+  {
+   "id": "mouth-butterflies",
+   "name": "Say ah: butterflies",
+   "description": "Open your mouth and butterflies flutter out behind you.",
+   "category": "Triggered",
+   "tags": [
+    "animated",
+    "open your mouth",
+    "butterflies",
+    "insects",
+    "spring",
+    "garden",
+    "flutter",
+    "magic",
+    "particles",
+    "trigger"
+   ],
+   "params": [
+    {
+     "name": "size",
+     "min": 0.5,
+     "max": 2.0,
+     "default": 1.0,
+     "step": 0.05
+    },
+    {
+     "name": "count",
+     "min": 4,
+     "max": 80,
+     "default": 8,
+     "step": 1
+    }
+   ],
+   "layers": [
+    {
+     "type": "particles",
+     "art": "p-butterfly.svg",
+     "trigger": "mouth_open",
+     "count": 8,
+     "size": 0.4,
+     "fall": -0.2,
+     "spread": 3.6,
+     "life": 1.6,
+     "origin": "eyes",
+     "behind": true
+    },
+    {
+     "type": "particles",
+     "art": "p-butterfly.svg",
+     "trigger": "mouth_open",
+     "count": 8,
+     "size": 0.4,
+     "fall": 0.25,
+     "spread": 4.0,
+     "life": 1.8,
+     "origin": "eyes",
+     "behind": true
+    }
+   ]
+  },
+  {
+   "id": "mouth-frost",
+   "name": "Say ah: frost breath",
+   "description": "Open your mouth and breathe frost.",
+   "category": "Triggered",
+   "tags": [
+    "animated",
+    "open your mouth",
+    "frost",
+    "snow",
+    "ice",
+    "cold",
+    "winter",
+    "breath",
+    "particles",
+    "trigger"
+   ],
+   "params": [
+    {
+     "name": "size",
+     "min": 0.5,
+     "max": 2.0,
+     "default": 1.0,
+     "step": 0.05
+    },
+    {
+     "name": "count",
+     "min": 4,
+     "max": 80,
+     "default": 18,
+     "step": 1
+    }
+   ],
+   "layers": [
+    {
+     "type": "particles",
+     "art": "p-frost.svg",
+     "trigger": "mouth_open",
+     "count": 18,
+     "size": 0.3,
+     "fall": 0.95,
+     "spread": 0.9,
+     "life": 1.1,
+     "origin": "mouth"
+    }
+   ]
+  },
+  {
+   "id": "mouth-steam",
+   "name": "Say ah: steam",
+   "description": "Open your mouth and steam rises behind you.",
+   "category": "Triggered",
+   "tags": [
+    "animated",
+    "open your mouth",
+    "steam",
+    "hot",
+    "vapour",
+    "tea",
+    "spicy",
+    "breath",
+    "particles",
+    "trigger"
+   ],
+   "params": [
+    {
+     "name": "size",
+     "min": 0.5,
+     "max": 2.0,
+     "default": 1.0,
+     "step": 0.05
+    },
+    {
+     "name": "count",
+     "min": 4,
+     "max": 80,
+     "default": 24,
+     "step": 1
+    }
+   ],
+   "layers": [
+    {
+     "type": "particles",
+     "art": "p-steam.svg",
+     "trigger": "mouth_open",
+     "count": 24,
+     "size": 0.7,
+     "fall": -1.7,
+     "spread": 0.6,
+     "life": 2.1,
+     "origin": "frame_bottom",
+     "behind": true
+    }
+   ]
+  },
+  {
+   "id": "mouth-donuts",
+   "name": "Say ah: donuts",
+   "description": "Open your mouth and it rains donuts.",
+   "category": "Triggered",
+   "tags": [
+    "animated",
+    "open your mouth",
+    "donuts",
+    "sweets",
+    "food",
+    "hungry",
+    "dessert",
+    "pink",
+    "particles",
+    "trigger"
+   ],
+   "params": [
+    {
+     "name": "size",
+     "min": 0.5,
+     "max": 2.0,
+     "default": 1.0,
+     "step": 0.05
+    },
+    {
+     "name": "count",
+     "min": 4,
+     "max": 80,
+     "default": 14,
+     "step": 1
+    }
+   ],
+   "layers": [
+    {
+     "type": "particles",
+     "art": "p-donut.svg",
+     "trigger": "mouth_open",
+     "count": 14,
+     "size": 0.3,
+     "fall": 1.5,
+     "spread": 0.1,
+     "life": 2.4,
+     "origin": "frame_top"
+    }
+   ]
+  },
+  {
+   "id": "mouth-bolts",
+   "name": "Say ah: power shout",
+   "description": "Open your mouth and lightning bursts out behind you.",
+   "category": "Triggered",
+   "tags": [
+    "animated",
+    "open your mouth",
+    "lightning",
+    "power",
+    "energy",
+    "shout",
+    "electric",
+    "gaming",
+    "particles",
+    "trigger"
+   ],
+   "params": [
+    {
+     "name": "size",
+     "min": 0.5,
+     "max": 2.0,
+     "default": 1.0,
+     "step": 0.05
+    },
+    {
+     "name": "count",
+     "min": 4,
+     "max": 80,
+     "default": 7,
+     "step": 1
+    }
+   ],
+   "layers": [
+    {
+     "type": "particles",
+     "art": "p-bolt.svg",
+     "trigger": "mouth_open",
+     "count": 7,
+     "size": 0.34,
+     "fall": -1.5,
+     "spread": 3.2,
+     "life": 1.2,
+     "origin": "eyes",
+     "behind": true
+    },
+    {
+     "type": "particles",
+     "art": "p-bolt.svg",
+     "trigger": "mouth_open",
+     "count": 7,
+     "size": 0.34,
+     "fall": -0.45,
+     "spread": 3.6,
+     "life": 1.35,
+     "origin": "eyes",
+     "behind": true
+    },
+    {
+     "type": "particles",
+     "art": "p-bolt.svg",
+     "trigger": "mouth_open",
+     "count": 7,
+     "size": 0.34,
+     "fall": 0.7,
+     "spread": 3.2,
+     "life": 1.5,
+     "origin": "eyes",
+     "behind": true
+    }
+   ]
+  },
+  {
+   "id": "mouth-chatter",
+   "name": "Say ah: chatter",
+   "description": "Open your mouth for a big speech bubble overhead.",
+   "category": "Triggered",
+   "tags": [
+    "animated",
+    "open your mouth",
+    "speech",
+    "talk",
+    "chat",
+    "message",
+    "stream",
+    "meeting",
+    "particles",
+    "trigger"
+   ],
+   "params": [
+    {
+     "name": "size",
+     "min": 0.5,
+     "max": 2.0,
+     "default": 1.0,
+     "step": 0.05
+    },
+    {
+     "name": "count",
+     "min": 1,
+     "max": 3,
+     "default": 1,
+     "step": 1
+    }
+   ],
+   "layers": [
+    {
+     "type": "particles",
+     "art": "p-chat.svg",
+     "trigger": "mouth_open",
+     "count": 1,
+     "size": 0.662,
+     "fall": -0.34,
+     "spread": 0.0,
+     "life": 2.6,
+     "origin": "head_top",
+     "upright": true
+    }
+   ]
+  },
+  {
+   "id": "mouth-fish",
+   "name": "Say ah: little fish",
+   "description": "Open your mouth and fish swim out and down.",
+   "category": "Triggered",
+   "tags": [
+    "animated",
+    "open your mouth",
+    "fish",
+    "ocean",
+    "sea",
+    "aquarium",
+    "swim",
+    "funny",
+    "particles",
+    "trigger"
+   ],
+   "params": [
+    {
+     "name": "size",
+     "min": 0.5,
+     "max": 2.0,
+     "default": 1.0,
+     "step": 0.05
+    },
+    {
+     "name": "count",
+     "min": 4,
+     "max": 80,
+     "default": 12,
+     "step": 1
+    }
+   ],
+   "layers": [
+    {
+     "type": "particles",
+     "art": "p-fish.svg",
+     "trigger": "mouth_open",
+     "count": 12,
+     "size": 0.24,
+     "fall": 0.95,
+     "spread": 0.9,
+     "life": 1.1,
+     "origin": "mouth"
+    }
+   ]
+  },
+  {
+   "id": "blink-shooting",
+   "name": "Blink: shooting stars",
+   "description": "Blink and stars streak across the top.",
+   "category": "Triggered",
+   "tags": [
+    "animated",
+    "blink",
+    "shooting star",
+    "comet",
+    "wish",
+    "night",
+    "space",
+    "magic",
+    "particles",
+    "trigger"
+   ],
+   "params": [
+    {
+     "name": "size",
+     "min": 0.5,
+     "max": 2.0,
+     "default": 1.0,
+     "step": 0.05
+    },
+    {
+     "name": "count",
+     "min": 4,
+     "max": 80,
+     "default": 8,
+     "step": 1
+    }
+   ],
+   "layers": [
+    {
+     "type": "particles",
+     "art": "p-shooting-star.svg",
+     "trigger": "blink",
+     "count": 8,
+     "size": 0.34,
+     "fall": 1.0,
+     "spread": 5.0,
+     "life": 1.0,
+     "origin": "frame_top"
+    }
+   ]
+  },
+  {
+   "id": "blink-moons",
+   "name": "Blink: sleepy moons",
+   "description": "Blink and crescent moons slide out to both sides.",
+   "category": "Triggered",
+   "tags": [
+    "animated",
+    "blink",
+    "moon",
+    "night",
+    "sleepy",
+    "tired",
+    "dream",
+    "bedtime",
+    "particles",
+    "trigger"
+   ],
+   "params": [
+    {
+     "name": "size",
+     "min": 0.5,
+     "max": 2.0,
+     "default": 1.0,
+     "step": 0.05
+    },
+    {
+     "name": "count",
+     "min": 4,
+     "max": 80,
+     "default": 9,
+     "step": 1
+    }
+   ],
+   "layers": [
+    {
+     "type": "particles",
+     "art": "p-moon.svg",
+     "trigger": "blink",
+     "count": 9,
+     "size": 0.36,
+     "fall": -0.2,
+     "spread": 3.6,
+     "life": 1.6,
+     "origin": "eyes",
+     "behind": true
+    },
+    {
+     "type": "particles",
+     "art": "p-moon.svg",
+     "trigger": "blink",
+     "count": 9,
+     "size": 0.36,
+     "fall": 0.25,
+     "spread": 4.0,
+     "life": 1.8,
+     "origin": "eyes",
+     "behind": true
+    }
+   ]
+  },
+  {
+   "id": "blink-rings",
+   "name": "Blink: flash rings",
+   "description": "Blink and rings of light burst behind your head.",
+   "category": "Triggered",
+   "tags": [
+    "animated",
+    "blink",
+    "rings",
+    "flash",
+    "light",
+    "neon",
+    "camera",
+    "pulse",
+    "particles",
+    "trigger"
+   ],
+   "params": [
+    {
+     "name": "size",
+     "min": 0.5,
+     "max": 2.0,
+     "default": 1.0,
+     "step": 0.05
+    },
+    {
+     "name": "count",
+     "min": 3,
+     "max": 80,
+     "default": 3,
+     "step": 1
+    }
+   ],
+   "layers": [
+    {
+     "type": "particles",
+     "art": "p-rings.svg",
+     "trigger": "blink",
+     "count": 3,
+     "size": 0.5,
+     "fall": -1.5,
+     "spread": 3.2,
+     "life": 1.2,
+     "origin": "eyes",
+     "behind": true
+    },
+    {
+     "type": "particles",
+     "art": "p-rings.svg",
+     "trigger": "blink",
+     "count": 3,
+     "size": 0.5,
+     "fall": -0.45,
+     "spread": 3.6,
+     "life": 1.35,
+     "origin": "eyes",
+     "behind": true
+    },
+    {
+     "type": "particles",
+     "art": "p-rings.svg",
+     "trigger": "blink",
+     "count": 3,
+     "size": 0.5,
+     "fall": 0.7,
+     "spread": 3.2,
+     "life": 1.5,
+     "origin": "eyes",
+     "behind": true
+    }
+   ]
+  },
+  {
+   "id": "evening-room",
+   "name": "Evening living room",
+   "description": "A lamp, a sofa and dusk in the window.",
+   "category": "Background",
+   "tags": [
+    "background",
+    "living room",
+    "lamp",
+    "sofa",
+    "home",
+    "evening",
+    "cosy"
+   ],
+   "layers": [
+    {
+     "type": "background_image",
+     "art": "room-evening.svg"
+    }
+   ]
+  },
+  {
+   "id": "rooftop-dusk",
+   "name": "Rooftop at dusk",
+   "description": "String lights over the city at sunset.",
+   "category": "Background",
+   "tags": [
+    "background",
+    "rooftop",
+    "city",
+    "sunset",
+    "lights",
+    "outdoor",
+    "party"
+   ],
+   "layers": [
+    {
+     "type": "background_image",
+     "art": "room-rooftop.svg"
+    }
+   ]
+  },
+  {
+   "id": "plant-corner",
+   "name": "Plant corner",
+   "description": "Shelves and pots of green leaves.",
+   "category": "Background",
+   "tags": [
+    "background",
+    "plants",
+    "green",
+    "leaves",
+    "bright",
+    "home",
+    "calm"
+   ],
+   "layers": [
+    {
+     "type": "background_image",
+     "art": "room-plants.svg"
+    }
+   ]
+  },
+  {
+   "id": "music-studio",
+   "name": "Music studio",
+   "description": "Foam walls, guitars, records and keys.",
+   "category": "Background",
+   "tags": [
+    "background",
+    "music",
+    "guitar",
+    "studio",
+    "recording",
+    "podcast",
+    "singer"
+   ],
+   "layers": [
+    {
+     "type": "background_image",
+     "art": "room-music.svg"
+    }
+   ]
+  },
+  {
+   "id": "game-room",
+   "name": "Game room",
+   "description": "Screens and coloured light strips.",
+   "category": "Background",
+   "tags": [
+    "background",
+    "gaming",
+    "neon",
+    "screens",
+    "stream",
+    "purple",
+    "desk"
+   ],
+   "layers": [
+    {
+     "type": "background_image",
+     "art": "room-games.svg"
+    }
+   ]
+  },
+  {
+   "id": "autumn-park",
+   "name": "Autumn park",
+   "description": "A path under orange trees.",
+   "category": "Background",
+   "tags": [
+    "background",
+    "park",
+    "autumn",
+    "trees",
+    "leaves",
+    "outdoor",
+    "orange"
+   ],
+   "layers": [
+    {
+     "type": "background_image",
+     "art": "room-park.svg"
+    }
+   ]
+  },
+  {
+   "id": "tone-dim",
+   "name": "Dim the room",
+   "description": "Darkens what is behind you.",
+   "category": "Tone",
+   "tags": [
+    "background",
+    "behind",
+    "tone",
+    "room",
+    "dark",
+    "dim",
+    "focus",
+    "spotlight"
+   ],
+   "params": [
+    {
+     "name": "dim",
+     "min": 0.0,
+     "max": 1.0,
+     "default": 0.6,
+     "step": 0.05
+    },
+    {
+     "name": "back-saturation",
+     "min": 0.0,
+     "max": 2.0,
+     "default": 1.0,
+     "step": 0.05
+    }
+   ],
+   "layers": [
+    {
+     "type": "background_tone",
+     "dim": 0.6,
+     "saturation": 1.0,
+     "tint": [
+      0,
+      0,
+      0
+     ],
+     "amount": 0.0
+    }
+   ]
+  },
+  {
+   "id": "tone-grey",
+   "name": "Grey room",
+   "description": "You stay in colour, the room turns grey.",
+   "category": "Tone",
+   "tags": [
+    "background",
+    "behind",
+    "tone",
+    "room",
+    "grey",
+    "black and white",
+    "colour pop",
+    "focus"
+   ],
+   "params": [
+    {
+     "name": "dim",
+     "min": 0.0,
+     "max": 1.0,
+     "default": 0.0,
+     "step": 0.05
+    },
+    {
+     "name": "back-saturation",
+     "min": 0.0,
+     "max": 2.0,
+     "default": 0.0,
+     "step": 0.05
+    }
+   ],
+   "layers": [
+    {
+     "type": "background_tone",
+     "dim": 0.0,
+     "saturation": 0.0,
+     "tint": [
+      0,
+      0,
+      0
+     ],
+     "amount": 0.0
+    }
+   ]
+  },
+  {
+   "id": "tone-warm",
+   "name": "Warm room",
+   "description": "Washes the room behind you in orange.",
+   "category": "Tone",
+   "tags": [
+    "background",
+    "behind",
+    "tone",
+    "room",
+    "orange",
+    "warm",
+    "cosy",
+    "sunset"
+   ],
+   "params": [
+    {
+     "name": "dim",
+     "min": 0.0,
+     "max": 1.0,
+     "default": 0.05,
+     "step": 0.05
+    },
+    {
+     "name": "back-saturation",
+     "min": 0.0,
+     "max": 2.0,
+     "default": 1.0,
+     "step": 0.05
+    },
+    {
+     "name": "tint-amount",
+     "min": 0.0,
+     "max": 1.0,
+     "default": 0.4,
+     "step": 0.05
+    }
+   ],
+   "layers": [
+    {
+     "type": "background_tone",
+     "dim": 0.05,
+     "saturation": 1.0,
+     "tint": [
+      255,
+      140,
+      40
+     ],
+     "amount": 0.4
+    }
+   ]
+  },
+  {
+   "id": "tone-cool",
+   "name": "Cool room",
+   "description": "Washes the room behind you in blue.",
+   "category": "Tone",
+   "tags": [
+    "background",
+    "behind",
+    "tone",
+    "room",
+    "blue",
+    "chilly",
+    "calm",
+    "teal"
+   ],
+   "params": [
+    {
+     "name": "dim",
+     "min": 0.0,
+     "max": 1.0,
+     "default": 0.1,
+     "step": 0.05
+    },
+    {
+     "name": "back-saturation",
+     "min": 0.0,
+     "max": 2.0,
+     "default": 0.7,
+     "step": 0.05
+    },
+    {
+     "name": "tint-amount",
+     "min": 0.0,
+     "max": 1.0,
+     "default": 0.45,
+     "step": 0.05
+    }
+   ],
+   "layers": [
+    {
+     "type": "background_tone",
+     "dim": 0.1,
+     "saturation": 0.7,
+     "tint": [
+      30,
+      120,
+      255
+     ],
+     "amount": 0.45
+    }
+   ]
+  },
+  {
+   "id": "tone-night",
+   "name": "Night behind you",
+   "description": "A deep blue night where the room was.",
+   "category": "Tone",
+   "tags": [
+    "background",
+    "behind",
+    "tone",
+    "room",
+    "night",
+    "navy",
+    "evening",
+    "moody"
+   ],
+   "params": [
+    {
+     "name": "dim",
+     "min": 0.0,
+     "max": 1.0,
+     "default": 0.55,
+     "step": 0.05
+    },
+    {
+     "name": "back-saturation",
+     "min": 0.0,
+     "max": 2.0,
+     "default": 0.35,
+     "step": 0.05
+    },
+    {
+     "name": "tint-amount",
+     "min": 0.0,
+     "max": 1.0,
+     "default": 0.5,
+     "step": 0.05
+    }
+   ],
+   "layers": [
+    {
+     "type": "background_tone",
+     "dim": 0.55,
+     "saturation": 0.35,
+     "tint": [
+      20,
+      30,
+      120
+     ],
+     "amount": 0.5
+    }
+   ]
+  },
+  {
+   "id": "tone-vivid",
+   "name": "Vivid room",
+   "description": "Stronger colours behind you.",
+   "category": "Tone",
+   "tags": [
+    "background",
+    "behind",
+    "tone",
+    "room",
+    "vivid",
+    "colourful",
+    "saturated",
+    "bright"
+   ],
+   "params": [
+    {
+     "name": "dim",
+     "min": 0.0,
+     "max": 1.0,
+     "default": 0.0,
+     "step": 0.05
+    },
+    {
+     "name": "back-saturation",
+     "min": 0.0,
+     "max": 2.0,
+     "default": 2.0,
+     "step": 0.05
+    }
+   ],
+   "layers": [
+    {
+     "type": "background_tone",
+     "dim": 0.0,
+     "saturation": 2.0,
+     "tint": [
+      0,
+      0,
+      0
+     ],
+     "amount": 0.0
+    }
+   ]
+  },
+  {
+   "id": "light-soft",
+   "name": "Soft face light",
+   "description": "A gentle light on your face.",
+   "category": "Light",
+   "tags": [
+    "light",
+    "face light",
+    "studio",
+    "call",
+    "soft",
+    "natural",
+    "fill",
+    "even"
+   ],
+   "params": [
+    {
+     "name": "light",
+     "min": 0.0,
+     "max": 1.0,
+     "default": 0.45,
+     "step": 0.05
+    },
+    {
+     "name": "warmth",
+     "min": -1.0,
+     "max": 1.0,
+     "default": 0.0,
+     "step": 0.05
+    },
+    {
+     "name": "side",
+     "min": -1.0,
+     "max": 1.0,
+     "default": 0.0,
+     "step": 0.05
+    }
+   ],
+   "layers": [
+    {
+     "type": "face_light",
+     "strength": 0.45,
+     "warmth": 0.0,
+     "side": 0.0
+    }
+   ]
+  },
+  {
+   "id": "light-bright",
+   "name": "Bright face light",
+   "description": "A strong front light for a dim room.",
+   "category": "Light",
+   "tags": [
+    "light",
+    "face light",
+    "studio",
+    "call",
+    "bright",
+    "ring light",
+    "dim room",
+    "strong"
+   ],
+   "params": [
+    {
+     "name": "light",
+     "min": 0.0,
+     "max": 1.0,
+     "default": 1.0,
+     "step": 0.05
+    },
+    {
+     "name": "warmth",
+     "min": -1.0,
+     "max": 1.0,
+     "default": 0.0,
+     "step": 0.05
+    },
+    {
+     "name": "side",
+     "min": -1.0,
+     "max": 1.0,
+     "default": 0.0,
+     "step": 0.05
+    }
+   ],
+   "layers": [
+    {
+     "type": "face_light",
+     "strength": 1.0,
+     "warmth": 0.0,
+     "side": 0.0
+    }
+   ]
+  },
+  {
+   "id": "light-warm",
+   "name": "Golden evening light",
+   "description": "Golden light on you, a warm dim room behind.",
+   "category": "Light",
+   "tags": [
+    "light",
+    "face light",
+    "studio",
+    "call",
+    "warm",
+    "golden",
+    "sunset",
+    "cosy"
+   ],
+   "params": [
+    {
+     "name": "light",
+     "min": 0.0,
+     "max": 1.0,
+     "default": 1.0,
+     "step": 0.05
+    },
+    {
+     "name": "warmth",
+     "min": -1.0,
+     "max": 1.0,
+     "default": 1.0,
+     "step": 0.05
+    },
+    {
+     "name": "side",
+     "min": -1.0,
+     "max": 1.0,
+     "default": 0.5,
+     "step": 0.05
+    }
+   ],
+   "layers": [
+    {
+     "type": "background_tone",
+     "dim": 0.35,
+     "saturation": 0.8,
+     "tint": [
+      255,
+      130,
+      30
+     ],
+     "amount": 0.3
+    },
+    {
+     "type": "face_light",
+     "strength": 1.0,
+     "warmth": 1.0,
+     "side": 0.5
+    }
+   ]
+  },
+  {
+   "id": "light-cool",
+   "name": "Blue night light",
+   "description": "Bluish light on you, a cold dim room behind.",
+   "category": "Light",
+   "tags": [
+    "light",
+    "face light",
+    "studio",
+    "call",
+    "chilly",
+    "blue",
+    "night",
+    "screen glow"
+   ],
+   "params": [
+    {
+     "name": "light",
+     "min": 0.0,
+     "max": 1.0,
+     "default": 0.8,
+     "step": 0.05
+    },
+    {
+     "name": "warmth",
+     "min": -1.0,
+     "max": 1.0,
+     "default": -1.0,
+     "step": 0.05
+    },
+    {
+     "name": "side",
+     "min": -1.0,
+     "max": 1.0,
+     "default": -0.5,
+     "step": 0.05
+    }
+   ],
+   "layers": [
+    {
+     "type": "background_tone",
+     "dim": 0.35,
+     "saturation": 0.8,
+     "tint": [
+      30,
+      90,
+      255
+     ],
+     "amount": 0.3
+    },
+    {
+     "type": "face_light",
+     "strength": 0.8,
+     "warmth": -1.0,
+     "side": -0.5
+    }
+   ]
+  },
+  {
+   "id": "light-left",
+   "name": "Light from the left",
+   "description": "Lights the left side of your face.",
+   "category": "Light",
+   "tags": [
+    "light",
+    "face light",
+    "studio",
+    "call",
+    "left",
+    "side",
+    "dramatic",
+    "window"
+   ],
+   "params": [
+    {
+     "name": "light",
+     "min": 0.0,
+     "max": 1.0,
+     "default": 1.0,
+     "step": 0.05
+    },
+    {
+     "name": "warmth",
+     "min": -1.0,
+     "max": 1.0,
+     "default": 0.1,
+     "step": 0.05
+    },
+    {
+     "name": "side",
+     "min": -1.0,
+     "max": 1.0,
+     "default": -1.0,
+     "step": 0.05
+    }
+   ],
+   "layers": [
+    {
+     "type": "face_light",
+     "strength": 1.0,
+     "warmth": 0.1,
+     "side": -1.0
+    }
+   ]
+  },
+  {
+   "id": "light-right",
+   "name": "Light from the right",
+   "description": "Lights the right side of your face.",
+   "category": "Light",
+   "tags": [
+    "light",
+    "face light",
+    "studio",
+    "call",
+    "right",
+    "side",
+    "dramatic",
+    "window"
+   ],
+   "params": [
+    {
+     "name": "light",
+     "min": 0.0,
+     "max": 1.0,
+     "default": 1.0,
+     "step": 0.05
+    },
+    {
+     "name": "warmth",
+     "min": -1.0,
+     "max": 1.0,
+     "default": -0.1,
+     "step": 0.05
+    },
+    {
+     "name": "side",
+     "min": -1.0,
+     "max": 1.0,
+     "default": 1.0,
+     "step": 0.05
+    }
+   ],
+   "layers": [
+    {
+     "type": "face_light",
+     "strength": 1.0,
+     "warmth": -0.1,
+     "side": 1.0
+    }
+   ]
+  },
+  {
+   "id": "snowfall",
+   "name": "Snowfall",
+   "description": "Soft snow falls behind you.",
+   "category": "Calm",
+   "tags": [
+    "animated",
+    "always",
+    "calm",
+    "particles",
+    "snow",
+    "winter",
+    "christmas",
+    "weather",
+    "white"
+   ],
+   "params": [
+    {
+     "name": "size",
+     "min": 0.5,
+     "max": 2.0,
+     "default": 1.0,
+     "step": 0.05
+    },
+    {
+     "name": "count",
+     "min": 4,
+     "max": 200,
+     "default": 140,
+     "step": 1
+    }
+   ],
+   "layers": [
+    {
+     "type": "particles",
+     "art": "c-flake.svg",
+     "trigger": "always",
+     "count": 140,
+     "size": 0.07,
+     "fall": 0.38,
+     "spread": 0.03,
+     "life": 9.0,
+     "origin": "frame_top",
+     "behind": true
+    }
+   ]
+  },
+  {
+   "id": "light-rain",
+   "name": "Light rain",
+   "description": "Thin rain falls behind you.",
+   "category": "Calm",
+   "tags": [
+    "animated",
+    "always",
+    "calm",
+    "particles",
+    "rain",
+    "weather",
+    "grey",
+    "cosy",
+    "drizzle"
+   ],
+   "params": [
+    {
+     "name": "size",
+     "min": 0.5,
+     "max": 2.0,
+     "default": 1.0,
+     "step": 0.05
+    },
+    {
+     "name": "count",
+     "min": 4,
+     "max": 200,
+     "default": 130,
+     "step": 1
+    }
+   ],
+   "layers": [
+    {
+     "type": "particles",
+     "art": "c-streak.svg",
+     "trigger": "always",
+     "count": 130,
+     "size": 0.3,
+     "fall": 4.6,
+     "spread": 0.0,
+     "life": 0.8,
+     "origin": "frame_top",
+     "behind": true,
+     "upright": true
+    }
+   ]
+  },
+  {
+   "id": "autumn-leaves",
+   "name": "Falling leaves",
+   "description": "Autumn leaves drift down behind you.",
+   "category": "Calm",
+   "tags": [
+    "animated",
+    "always",
+    "calm",
+    "particles",
+    "leaves",
+    "autumn",
+    "fall",
+    "orange",
+    "season"
+   ],
+   "params": [
+    {
+     "name": "size",
+     "min": 0.5,
+     "max": 2.0,
+     "default": 1.0,
+     "step": 0.05
+    },
+    {
+     "name": "count",
+     "min": 4,
+     "max": 200,
+     "default": 26,
+     "step": 1
+    }
+   ],
+   "layers": [
+    {
+     "type": "particles",
+     "art": "c-leaf.svg",
+     "trigger": "always",
+     "count": 26,
+     "size": 0.32,
+     "fall": 0.4,
+     "spread": 0.1,
+     "life": 9.0,
+     "origin": "frame_top",
+     "behind": true
+    }
+   ]
+  },
+  {
+   "id": "fireflies",
+   "name": "Fireflies",
+   "description": "Little lights wander behind you.",
+   "category": "Calm",
+   "tags": [
+    "animated",
+    "always",
+    "calm",
+    "particles",
+    "fireflies",
+    "glow",
+    "night",
+    "magic",
+    "summer"
+   ],
+   "params": [
+    {
+     "name": "size",
+     "min": 0.5,
+     "max": 2.0,
+     "default": 1.0,
+     "step": 0.05
+    },
+    {
+     "name": "count",
+     "min": 4,
+     "max": 200,
+     "default": 34,
+     "step": 1
+    }
+   ],
+   "layers": [
+    {
+     "type": "particles",
+     "art": "c-mote.svg",
+     "trigger": "always",
+     "count": 34,
+     "size": 0.22,
+     "fall": -0.04,
+     "spread": 0.12,
+     "life": 5.0,
+     "origin": "frame",
+     "behind": true
+    }
+   ]
+  },
+  {
+   "id": "dust-in-light",
+   "name": "Dust in the light",
+   "description": "Fine golden dust floats in the air.",
+   "category": "Calm",
+   "tags": [
+    "animated",
+    "always",
+    "calm",
+    "particles",
+    "dust",
+    "sunlight",
+    "golden",
+    "dreamy",
+    "motes"
+   ],
+   "params": [
+    {
+     "name": "size",
+     "min": 0.5,
+     "max": 2.0,
+     "default": 1.0,
+     "step": 0.05
+    },
+    {
+     "name": "count",
+     "min": 4,
+     "max": 200,
+     "default": 150,
+     "step": 1
+    }
+   ],
+   "layers": [
+    {
+     "type": "particles",
+     "art": "c-mote.svg",
+     "trigger": "always",
+     "count": 150,
+     "size": 0.065,
+     "fall": -0.025,
+     "spread": 0.04,
+     "life": 8.0,
+     "origin": "frame",
+     "upright": true
+    }
+   ]
+  },
+  {
+   "id": "slow-bubbles",
+   "name": "Slow bubbles",
+   "description": "Bubbles rise slowly behind you.",
+   "category": "Calm",
+   "tags": [
+    "animated",
+    "always",
+    "calm",
+    "particles",
+    "bubbles",
+    "soap",
+    "water",
+    "playful",
+    "float"
+   ],
+   "params": [
+    {
+     "name": "size",
+     "min": 0.5,
+     "max": 2.0,
+     "default": 1.0,
+     "step": 0.05
+    },
+    {
+     "name": "count",
+     "min": 4,
+     "max": 200,
+     "default": 26,
+     "step": 1
+    }
+   ],
+   "layers": [
+    {
+     "type": "particles",
+     "art": "c-soap.svg",
+     "trigger": "always",
+     "count": 26,
+     "size": 0.24,
+     "fall": -0.36,
+     "spread": 0.05,
+     "life": 11.0,
+     "origin": "frame_bottom",
+     "behind": true,
+     "upright": true
+    }
+   ]
+  },
+  {
+   "id": "night-stars",
+   "name": "Drifting stars",
+   "description": "The room darkens and stars drift.",
+   "category": "Calm",
+   "tags": [
+    "animated",
+    "always",
+    "calm",
+    "particles",
+    "stars",
+    "night",
+    "space",
+    "sky",
+    "dream"
+   ],
+   "params": [
+    {
+     "name": "size",
+     "min": 0.5,
+     "max": 2.0,
+     "default": 1.0,
+     "step": 0.05
+    },
+    {
+     "name": "count",
+     "min": 4,
+     "max": 200,
+     "default": 90,
+     "step": 1
+    }
+   ],
+   "layers": [
+    {
+     "type": "background_tone",
+     "dim": 0.55,
+     "saturation": 0.5,
+     "tint": [
+      20,
+      30,
+      110
+     ],
+     "amount": 0.45
+    },
+    {
+     "type": "particles",
+     "art": "c-twinkle.svg",
+     "trigger": "always",
+     "count": 90,
+     "size": 0.09,
+     "fall": -0.01,
+     "spread": 0.03,
+     "life": 7.0,
+     "origin": "frame",
+     "behind": true,
+     "upright": true
+    }
+   ]
+  },
+  {
+   "id": "falling-petals",
+   "name": "Falling petals",
+   "description": "Pink petals float down behind you.",
+   "category": "Calm",
+   "tags": [
+    "animated",
+    "always",
+    "calm",
+    "particles",
+    "petals",
+    "blossom",
+    "spring",
+    "pink",
+    "wedding"
+   ],
+   "params": [
+    {
+     "name": "size",
+     "min": 0.5,
+     "max": 2.0,
+     "default": 1.0,
+     "step": 0.05
+    },
+    {
+     "name": "count",
+     "min": 4,
+     "max": 200,
+     "default": 45,
+     "step": 1
+    }
+   ],
+   "layers": [
+    {
+     "type": "particles",
+     "art": "c-petal.svg",
+     "trigger": "always",
+     "count": 45,
+     "size": 0.2,
+     "fall": 0.3,
+     "spread": 0.14,
+     "life": 11.0,
+     "origin": "frame_top",
+     "behind": true
+    }
+   ]
+  }
+ ]
+}

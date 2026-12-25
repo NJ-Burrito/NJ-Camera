@@ -1,0 +1,722 @@
+{
+ "format_version": 2,
+ "id": "open-camera-style",
+ "name": "Open Camera styles",
+ "author": "Open Camera",
+ "effects": [
+  {
+   "id": "style-pixelate",
+   "name": "Blocky",
+   "description": "Big square blocks, like a very small screen.",
+   "category": "Style",
+   "tags": [
+    "pixels",
+    "mosaic",
+    "retro",
+    "8-bit",
+    "game",
+    "privacy",
+    "censor",
+    "stream"
+   ],
+   "params": [
+    {
+     "name": "amount",
+     "min": 0.0,
+     "max": 1.0,
+     "default": 1.0,
+     "step": 0.05
+    },
+    {
+     "name": "size",
+     "min": 4,
+     "max": 48,
+     "default": 14,
+     "step": 1.0
+    }
+   ],
+   "layers": [
+    {
+     "type": "style",
+     "kind": "pixelate",
+     "amount": 1.0,
+     "size": 14
+    }
+   ]
+  },
+  {
+   "id": "style-posterize",
+   "name": "Poster paint",
+   "description": "Flat areas of a few strong colours.",
+   "category": "Style",
+   "tags": [
+    "poster",
+    "flat colours",
+    "paint",
+    "pop art",
+    "bright",
+    "bold",
+    "fun"
+   ],
+   "params": [
+    {
+     "name": "amount",
+     "min": 0.0,
+     "max": 1.0,
+     "default": 1.0,
+     "step": 0.05
+    },
+    {
+     "name": "size",
+     "min": 1,
+     "max": 20,
+     "default": 6,
+     "step": 1.0
+    }
+   ],
+   "layers": [
+    {
+     "type": "style",
+     "kind": "posterize",
+     "amount": 1.0,
+     "size": 6
+    }
+   ]
+  },
+  {
+   "id": "style-duotone-dusk",
+   "name": "Dusk two-tone",
+   "description": "Deep blue shadows and warm cream light.",
+   "category": "Style",
+   "tags": [
+    "two colour",
+    "blue",
+    "cream",
+    "warm",
+    "evening",
+    "calm",
+    "poster",
+    "call"
+   ],
+   "params": [
+    {
+     "name": "amount",
+     "min": 0.0,
+     "max": 1.0,
+     "default": 1.0,
+     "step": 0.05
+    }
+   ],
+   "layers": [
+    {
+     "type": "style",
+     "kind": "duotone",
+     "amount": 1.0,
+     "dark": [
+      30,
+      28,
+      92
+     ],
+     "light": [
+      255,
+      222,
+      176
+     ]
+    }
+   ]
+  },
+  {
+   "id": "style-duotone-punch",
+   "name": "Magenta two-tone",
+   "description": "Plum shadows and pink light.",
+   "category": "Style",
+   "tags": [
+    "two colour",
+    "pink",
+    "purple",
+    "magenta",
+    "party",
+    "music",
+    "bold",
+    "stream"
+   ],
+   "params": [
+    {
+     "name": "amount",
+     "min": 0.0,
+     "max": 1.0,
+     "default": 1.0,
+     "step": 0.05
+    }
+   ],
+   "layers": [
+    {
+     "type": "style",
+     "kind": "duotone",
+     "amount": 1.0,
+     "dark": [
+      62,
+      10,
+      80
+     ],
+     "light": [
+      255,
+      160,
+      190
+     ]
+    }
+   ]
+  },
+  {
+   "id": "style-blueprint",
+   "name": "Drafting blue",
+   "description": "White pencil on a blue drawing sheet.",
+   "category": "Style",
+   "tags": [
+    "blueprint",
+    "drawing",
+    "plan",
+    "architect",
+    "engineer",
+    "blue",
+    "lines",
+    "work"
+   ],
+   "params": [
+    {
+     "name": "amount",
+     "min": 0.0,
+     "max": 1.0,
+     "default": 1.0,
+     "step": 0.05
+    },
+    {
+     "name": "size",
+     "min": 3,
+     "max": 20,
+     "default": 8,
+     "step": 1.0
+    }
+   ],
+   "layers": [
+    {
+     "type": "style",
+     "kind": "sketch",
+     "amount": 1.0,
+     "size": 8,
+     "dark": [
+      232,
+      244,
+      255
+     ],
+     "light": [
+      24,
+      62,
+      132
+     ]
+    }
+   ]
+  },
+  {
+   "id": "style-halftone",
+   "name": "Newsprint",
+   "description": "Black ink dots on off-white paper.",
+   "category": "Style",
+   "tags": [
+    "newspaper",
+    "dots",
+    "print",
+    "black and white",
+    "vintage",
+    "retro",
+    "magazine"
+   ],
+   "params": [
+    {
+     "name": "amount",
+     "min": 0.0,
+     "max": 1.0,
+     "default": 1.0,
+     "step": 0.05
+    },
+    {
+     "name": "size",
+     "min": 5,
+     "max": 24,
+     "default": 9,
+     "step": 1.0
+    }
+   ],
+   "layers": [
+    {
+     "type": "style",
+     "kind": "halftone",
+     "amount": 1.0,
+     "size": 9,
+     "dark": [
+      24,
+      22,
+      28
+     ],
+     "light": [
+      240,
+      234,
+      220
+     ]
+    }
+   ]
+  },
+  {
+   "id": "style-sketch",
+   "name": "Pencil drawing",
+   "description": "Drawn in pencil with hatched shadows.",
+   "category": "Style",
+   "tags": [
+    "pencil",
+    "drawing",
+    "hand drawn",
+    "art",
+    "black and white",
+    "paper",
+    "artist"
+   ],
+   "params": [
+    {
+     "name": "amount",
+     "min": 0.0,
+     "max": 1.0,
+     "default": 1.0,
+     "step": 0.05
+    },
+    {
+     "name": "size",
+     "min": 3,
+     "max": 20,
+     "default": 7,
+     "step": 1.0
+    }
+   ],
+   "layers": [
+    {
+     "type": "style",
+     "kind": "sketch",
+     "amount": 1.0,
+     "size": 7,
+     "dark": [
+      44,
+      42,
+      52
+     ],
+     "light": [
+      246,
+      242,
+      232
+     ]
+    }
+   ]
+  },
+  {
+   "id": "style-comic",
+   "name": "Ink comic",
+   "description": "Bright flat colour, black outlines and dotted shadows.",
+   "category": "Style",
+   "tags": [
+    "cartoon",
+    "comic book",
+    "hero",
+    "outline",
+    "dots",
+    "pop art",
+    "fun",
+    "stream"
+   ],
+   "params": [
+    {
+     "name": "amount",
+     "min": 0.0,
+     "max": 1.0,
+     "default": 1.0,
+     "step": 0.05
+    },
+    {
+     "name": "size",
+     "min": 3,
+     "max": 20,
+     "default": 7,
+     "step": 1.0
+    }
+   ],
+   "layers": [
+    {
+     "type": "style",
+     "kind": "comic",
+     "amount": 1.0,
+     "size": 7
+    }
+   ]
+  },
+  {
+   "id": "style-glitch",
+   "name": "Signal trouble",
+   "description": "Slices slip and colours part, as on a bad cable.",
+   "category": "Style",
+   "tags": [
+    "glitch",
+    "digital",
+    "error",
+    "cyber",
+    "hacker",
+    "gaming",
+    "stream",
+    "distortion"
+   ],
+   "params": [
+    {
+     "name": "amount",
+     "min": 0.0,
+     "max": 1.0,
+     "default": 1.0,
+     "step": 0.05
+    },
+    {
+     "name": "size",
+     "min": 2,
+     "max": 24,
+     "default": 8,
+     "step": 1.0
+    }
+   ],
+   "layers": [
+    {
+     "type": "style",
+     "kind": "glitch",
+     "amount": 1.0,
+     "size": 8
+    }
+   ]
+  },
+  {
+   "id": "style-rgb-split",
+   "name": "Colour fringe",
+   "description": "Red and blue drift apart at the sides.",
+   "category": "Style",
+   "tags": [
+    "rgb",
+    "chromatic",
+    "3d glasses",
+    "lens",
+    "music",
+    "party",
+    "retro",
+    "trippy"
+   ],
+   "params": [
+    {
+     "name": "amount",
+     "min": 0.0,
+     "max": 1.0,
+     "default": 1.0,
+     "step": 0.05
+    },
+    {
+     "name": "size",
+     "min": 1,
+     "max": 20,
+     "default": 5,
+     "step": 1.0
+    }
+   ],
+   "layers": [
+    {
+     "type": "style",
+     "kind": "rgb_split",
+     "amount": 1.0,
+     "size": 5
+    }
+   ]
+  },
+  {
+   "id": "style-scanlines",
+   "name": "Old tube",
+   "description": "The lines and dark corners of an old television.",
+   "category": "Style",
+   "tags": [
+    "crt",
+    "television",
+    "scan lines",
+    "retro",
+    "80s",
+    "vhs",
+    "monitor",
+    "gaming"
+   ],
+   "params": [
+    {
+     "name": "amount",
+     "min": 0.0,
+     "max": 1.0,
+     "default": 1.0,
+     "step": 0.05
+    },
+    {
+     "name": "size",
+     "min": 3,
+     "max": 14,
+     "default": 5,
+     "step": 1.0
+    }
+   ],
+   "layers": [
+    {
+     "type": "style",
+     "kind": "scanlines",
+     "amount": 1.0,
+     "size": 5
+    }
+   ]
+  },
+  {
+   "id": "style-thermal",
+   "name": "Heat map",
+   "description": "Light shown as heat, from violet to white.",
+   "category": "Style",
+   "tags": [
+    "heat",
+    "infrared",
+    "camera",
+    "science",
+    "spy",
+    "colourful",
+    "predator view"
+   ],
+   "params": [
+    {
+     "name": "amount",
+     "min": 0.0,
+     "max": 1.0,
+     "default": 1.0,
+     "step": 0.05
+    },
+    {
+     "name": "size",
+     "min": 1,
+     "max": 24,
+     "default": 6,
+     "step": 1.0
+    }
+   ],
+   "layers": [
+    {
+     "type": "style",
+     "kind": "thermal",
+     "amount": 1.0,
+     "size": 6
+    }
+   ]
+  },
+  {
+   "id": "style-night-vision",
+   "name": "Night watch",
+   "description": "Green night sight with grain and a round view.",
+   "category": "Style",
+   "tags": [
+    "night vision",
+    "green",
+    "army",
+    "spy",
+    "dark",
+    "mission",
+    "gaming",
+    "goggles"
+   ],
+   "params": [
+    {
+     "name": "amount",
+     "min": 0.0,
+     "max": 1.0,
+     "default": 1.0,
+     "step": 0.05
+    },
+    {
+     "name": "size",
+     "min": 2,
+     "max": 16,
+     "default": 6,
+     "step": 1.0
+    }
+   ],
+   "layers": [
+    {
+     "type": "style",
+     "kind": "night_vision",
+     "amount": 1.0,
+     "size": 6
+    }
+   ]
+  },
+  {
+   "id": "style-mirror",
+   "name": "Twin halves",
+   "description": "The left half, mirrored onto the right.",
+   "category": "Style",
+   "tags": [
+    "mirror",
+    "symmetry",
+    "twin",
+    "clone",
+    "double",
+    "funny face",
+    "reflection"
+   ],
+   "params": [
+    {
+     "name": "amount",
+     "min": 0.0,
+     "max": 1.0,
+     "default": 1.0,
+     "step": 0.05
+    }
+   ],
+   "layers": [
+    {
+     "type": "style",
+     "kind": "mirror",
+     "amount": 1.0
+    }
+   ]
+  },
+  {
+   "id": "style-kaleidoscope",
+   "name": "Prism wheel",
+   "description": "Six mirrored slices around the middle.",
+   "category": "Style",
+   "tags": [
+    "kaleidoscope",
+    "pattern",
+    "mandala",
+    "trippy",
+    "party",
+    "music",
+    "reflection"
+   ],
+   "params": [
+    {
+     "name": "amount",
+     "min": 0.0,
+     "max": 1.0,
+     "default": 1.0,
+     "step": 0.05
+    }
+   ],
+   "layers": [
+    {
+     "type": "style",
+     "kind": "kaleidoscope",
+     "amount": 1.0
+    }
+   ]
+  },
+  {
+   "id": "style-hue-shift",
+   "name": "Colour turn",
+   "description": "Turns every colour round the wheel.",
+   "category": "Style",
+   "tags": [
+    "hue",
+    "recolour",
+    "alien",
+    "colourful",
+    "party",
+    "strange",
+    "purple skin"
+   ],
+   "params": [
+    {
+     "name": "amount",
+     "min": 0.0,
+     "max": 1.0,
+     "default": 0.6,
+     "step": 0.05
+    }
+   ],
+   "layers": [
+    {
+     "type": "style",
+     "kind": "hue_shift",
+     "amount": 0.6
+    }
+   ]
+  },
+  {
+   "id": "style-neon",
+   "name": "Neon outline",
+   "description": "Glowing outlines on a dark picture.",
+   "category": "Style",
+   "tags": [
+    "neon",
+    "glow",
+    "outline",
+    "night",
+    "club",
+    "cyber",
+    "music",
+    "lights"
+   ],
+   "params": [
+    {
+     "name": "amount",
+     "min": 0.0,
+     "max": 1.0,
+     "default": 1.0,
+     "step": 0.05
+    },
+    {
+     "name": "size",
+     "min": 2,
+     "max": 20,
+     "default": 6,
+     "step": 1.0
+    }
+   ],
+   "layers": [
+    {
+     "type": "style",
+     "kind": "neon_edges",
+     "amount": 1.0,
+     "size": 6
+    }
+   ]
+  },
+  {
+   "id": "style-negative",
+   "name": "Negative",
+   "description": "Every colour turned into its opposite, like film.",
+   "category": "Style",
+   "tags": [
+    "invert",
+    "film",
+    "x-ray",
+    "opposite",
+    "ghost",
+    "spooky",
+    "halloween"
+   ],
+   "params": [
+    {
+     "name": "amount",
+     "min": 0.0,
+     "max": 1.0,
+     "default": 1.0,
+     "step": 0.05
+    }
+   ],
+   "layers": [
+    {
+     "type": "style",
+     "kind": "invert",
+     "amount": 1.0
+    }
+   ]
+  }
+ ]
+}

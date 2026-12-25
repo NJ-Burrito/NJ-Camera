@@ -1,0 +1,100 @@
+{
+  "version": 2,
+  "stack": [
+    {
+      "effect": "sunset-shore",
+      "strength": 1.0,
+      "on": true,
+      "params": {}
+    },
+    {
+      "effect": "top-hat",
+      "strength": 1.0,
+      "on": true,
+      "params": {}
+    },
+    {
+      "effect": "round-glasses",
+      "strength": 1.0,
+      "on": true,
+      "params": {}
+    },
+    {
+      "effect": "golden-hour",
+      "strength": 0.2,
+      "on": true,
+      "params": {}
+    }
+  ],
+  "picture": [
+    {
+      "auto": true,
+      "value": 0.0
+    },
+    {
+      "auto": true,
+      "value": 0.0
+    },
+    {
+      "auto": true,
+      "value": 0.0
+    },
+    {
+      "auto": false,
+      "value": 0.15
+    },
+    {
+      "auto": true,
+      "value": 0.0
+    },
+    {
+      "auto": true,
+      "value": 0.0
+    },
+    {
+      "auto": false,
+      "value": 0.1
+    },
+    {
+      "auto": false,
+      "value": 0.18
+    },
+    {
+      "auto": true,
+      "value": 0.0
+    }
+  ],
+  "framing": {
+    "shape": [
+      16,
+      9
+    ],
+    "zoom": 1.0,
+    "center": [
+      0.5,
+      0.5
+    ],
+    "free": [
+      1.0,
+      1.0
+    ],
+    "turn": 0,
+    "mirror": true,
+    "mirror_output": false,
+    "size": [
+      1280,
+      720
+    ],
+    "fps": 30
+  },
+  "selected_camera": null,
+  "camera_mode": null,
+  "preview_on_launch": true,
+  "share_preview": false,
+  "pack": null,
+  "favorites": [],
+  "history": [],
+  "looks": [],
+  "extra_cameras": [],
+  "fit": "Fill"
+}

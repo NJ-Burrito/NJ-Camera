@@ -1,0 +1,21 @@
+[package]
+name = "open-camera-render"
+version = "0.1.0"
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+
+[dependencies]
+open-camera-effect-core = { path = "../effect-core" }
+open-camera-face = { path = "../face" }
+# The wgpu that eframe 0.38's wgpu backend uses, so the app can share its device.
+wgpu = "30.0"
+pollster = "1.0"
+resvg = { version = "0.51", default-features = false, features = ["raster-images"] }
+
+# The name tag's words: Windows shapes and orders them, Arabic included.
+[target.'cfg(windows)'.dependencies]
+windows-sys = { version = "0.61.2", features = ["Win32_Foundation", "Win32_Graphics_Gdi"] }
+
+[dev-dependencies]
+image = { version = "0.25.10", default-features = false, features = ["png", "jpeg"] }

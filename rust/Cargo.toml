@@ -1,0 +1,13 @@
+[workspace]
+resolver = "3"
+members = ["app", "crates/effect-core", "crates/face", "crates/render", "crates/vcam-source", "crates/vcam-host", "crates/vcam-dshow", "crates/recorder"]
+
+[workspace.package]
+edition = "2024"
+rust-version = "1.95"
+license = "MIT"
+
+[profile.release]
+lto = "thin"
+codegen-units = 1
+strip = "symbols"

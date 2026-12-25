@@ -1,0 +1,15 @@
+/tools/
+/work/temp/
+/release/
+/captures/
+/rust/target/
+/.impeccable/
+
+tools/
+work/temp/
+target/
+rust/target/
+*.otf
+*.ttf
+!/rust/assets/fonts/*.ttf
+/qa/
