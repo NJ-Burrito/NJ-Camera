@@ -18,7 +18,7 @@ use windows::Win32::System::LibraryLoader::{
 use windows_core::{BOOL, GUID, HRESULT, HSTRING, PCWSTR, Result};
 use windows_registry::LOCAL_MACHINE;
 
-const NAME: &str = "Open Camera";
+const NAME: &str = "NJ-Camera";
 
 /// In a 32-bit process Windows redirects this to the 32-bit view by itself.
 fn class_key() -> String {

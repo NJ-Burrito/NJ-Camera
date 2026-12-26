@@ -1,8 +1,8 @@
 {
  "format_version": 2,
- "id": "open-camera-tags",
- "name": "Open Camera screen layers",
- "author": "Open Camera",
+ "id": "nj-camera-tags",
+ "name": "NJ-Camera screen layers",
+ "author": "NJ-Camera",
  "effects": [
   {
    "id": "plain-name-tag",

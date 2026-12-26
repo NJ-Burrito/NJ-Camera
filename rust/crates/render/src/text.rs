@@ -1,6 +1,6 @@
 //! Words drawn by Windows, which joins Arabic letters and runs them right to left by itself.
 
-use open_camera_effect_core::pack2::Anchor;
+use nj_camera_effect_core::pack2::Anchor;
 
 /// Words ready to lay on a picture: premultiplied RGBA.
 pub struct Words {

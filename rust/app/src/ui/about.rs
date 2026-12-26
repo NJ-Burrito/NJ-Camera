@@ -22,7 +22,7 @@ impl App {
     }
 
     pub(super) fn about_sheet(&mut self, ui: &mut Ui) {
-        let title = "About Open Camera";
+        let title = "About NJ-Camera";
         start::sheet(ui, theme::ABOUT_SHEET, title, |ui, rect| {
             let written = self.written(ui);
             let p = ui.painter();
@@ -38,7 +38,7 @@ impl App {
                 p,
                 line(2.0),
                 left,
-                "Open Camera",
+                "NJ-Camera",
                 theme::display(theme::SHEET),
                 INK,
             );

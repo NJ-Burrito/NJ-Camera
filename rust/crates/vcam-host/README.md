@@ -1,6 +1,6 @@
-# vcam-host: installing and feeding "Open Camera"
+# vcam-host: installing and feeding "NJ-Camera"
 
-The default camera is a DirectShow filter (`vcam-dshow`, 64 and 32 bit): one "Open Camera" entry that
+The default camera is a DirectShow filter (`vcam-dshow`, 64 and 32 bit): one "NJ-Camera" entry that
 any number of programs read at once, each in its own size and rate. It needs no service and no Windows 11.
 Read on Windows 11 build 26300 by Chrome, Edge, Opera GX, ffmpeg and 32/64-bit test readers.
 
@@ -17,25 +17,25 @@ vcam status | test-pattern [WxH@FPS ...] [--filter-only] [--fit fill|letterbox] 
 Build: `cargo build --release -p vcam-dshow`, then the same with `--target i686-pc-windows-msvc`.
 The second-process readers are `vcam-dshow --example read_ds` and `vcam-host --example read`.
 
-`--trial` registers the filter as "Open Camera TEST" from `%ProgramFiles%\Open Camera\dshow-trial`.
+`--trial` registers the filter as "NJ-Camera TEST" from `%ProgramFiles%\NJ-Camera\dshow-trial`.
 
 ## What it touches, and how to undo it by hand
 
 `vcam uninstall` does all of this. By hand, in an administrator PowerShell, with camera apps closed:
 
 ```
-.\vcam.exe stop                      # removes the device "Open Camera"
+.\vcam.exe stop                      # removes the device "NJ-Camera"
 net stop FrameServerMonitor; net stop FrameServer   # they hold the DLL; they restart on demand
 Remove-Item 'HKLM:\SOFTWARE\Classes\CLSID\{6F1D3C0A-8B52-4E0E-9A57-2C5B7A41D9E3}' -Recurse
-Remove-Item "$env:ProgramFiles\Open Camera\vcam_source.dll"; Remove-Item "$env:ProgramFiles\Open Camera"
-Remove-Item 'HKCU:\Software\Open Camera' -Recurse
+Remove-Item "$env:ProgramFiles\NJ-Camera\vcam_source.dll"; Remove-Item "$env:ProgramFiles\NJ-Camera"
+Remove-Item 'HKCU:\Software\NJ-Camera' -Recurse
 ```
 
 The filter by hand, in an administrator PowerShell, with camera programs closed:
 
 ```
-regsvr32 /u "$env:ProgramFiles\Open Camera\vcam_dshow64.dll"
-C:\Windows\SysWOW64\regsvr32.exe /u "$env:ProgramFiles\Open Camera\vcam_dshow32.dll"
+regsvr32 /u "$env:ProgramFiles\NJ-Camera\vcam_dshow64.dll"
+C:\Windows\SysWOW64\regsvr32.exe /u "$env:ProgramFiles\NJ-Camera\vcam_dshow32.dll"
 ```
 then delete the two DLLs through the Recycle Bin.
 

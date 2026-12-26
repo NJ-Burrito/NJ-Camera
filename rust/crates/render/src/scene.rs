@@ -1,8 +1,8 @@
 //! The geometry that follows a face, on the processor: warps and head-space meshes.
 //! Canvas coordinates: x right, y down, in pixels; z towards the camera.
 
-use open_camera_effect_core::pack2::{Trigger, WarpKind};
-use open_camera_face::{Face, HeadFrame, head_frame, mesh::CANONICAL};
+use nj_camera_effect_core::pack2::{Trigger, WarpKind};
+use nj_camera_face::{Face, HeadFrame, head_frame, mesh::CANONICAL};
 
 /// A face in canvas pixels.
 #[derive(Clone)]
@@ -490,7 +490,7 @@ pub fn billboard(centre: [f32; 2], side: f32, angle: f32, alpha: f32, out: &mut 
 #[cfg(test)]
 mod tests {
     use super::*;
-    use open_camera_face::Face;
+    use nj_camera_face::Face;
 
     /// The canonical face, turned `yaw` degrees to the picture's right.
     fn head(yaw: f32) -> Head {

@@ -1,8 +1,8 @@
 //! `triggers <folder> [fps]`: what the face in each picture of a folder measures, and when the
 //! triggers go on. With a rate the pictures are one film; without, each stands alone.
-use open_camera_effect_core::pack2::Trigger;
-use open_camera_face::Tracker;
-use open_camera_render::Follow;
+use nj_camera_effect_core::pack2::Trigger;
+use nj_camera_face::Tracker;
+use nj_camera_render::Follow;
 
 fn main() -> Result<(), Box<dyn std::error::Error>> {
     let mut args = std::env::args().skip(1);

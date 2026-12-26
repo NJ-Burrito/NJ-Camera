@@ -8,7 +8,7 @@ use eframe::egui::accesskit::{
     Action as Act, ActionData, ActionRequest, Node, NodeId, Role, Toggled, TreeId,
 };
 use eframe::egui::{Context, Event, PointerButton, Pos2, RawInput, TextureId};
-use open_camera_effect_core::EffectPack;
+use nj_camera_effect_core::EffectPack;
 use std::cell::RefCell;
 use std::rc::Rc;
 
@@ -505,7 +505,7 @@ fn the_menu_switches_starting_with_the_program() {
     w.click(w.rect_of(Id::unique("more")).center());
     w.frame(Vec::new());
     w.frame(Vec::new());
-    let item = Id::unique(("item", "Start camera when Open Camera opens"));
+    let item = Id::unique(("item", "Start camera when NJ-Camera opens"));
     assert!(!w.app.settings.start_on_launch, "off by default");
     w.click(w.rect_of(item).center());
     assert!(w.app.settings.start_on_launch && !w.app.menu);
@@ -518,7 +518,7 @@ fn the_menu_switches_starting_with_the_program() {
 #[test]
 fn without_our_camera_start_asks_to_install_and_never_says_on() {
     for size in [(960.0, 600.0), (1280.0, 800.0)] {
-        // The fallback output: "installed", yet no program can find "Open Camera".
+        // The fallback output: "installed", yet no program can find "NJ-Camera".
         let mut w = Window::with(size.0, size.1, |s| s.needs_filter = true);
         w.click(w.rect_of(Id::unique("air")).center());
         assert!(
@@ -966,7 +966,7 @@ fn the_mini_window_and_the_icon_say_the_state() {
     );
     s.take = taking(65, true);
     let mark: Mark = air::mark(&s);
-    assert_eq!(mark.tip, "Open Camera: Hidden, recording paused 1:05");
+    assert_eq!(mark.tip, "NJ-Camera: Hidden, recording paused 1:05");
     for size in [(440.0, 280.0), (520.0, 340.0)] {
         let mut w = Window::with(size.0, size.1, |s| {
             (s.on_air, s.hidden) = (true, true);
@@ -995,7 +995,7 @@ fn a_photo_is_named_like_a_video_and_its_words_offer_to_show_it() {
     let named = w.sent.borrow().iter().any(|c| {
         matches!(c, Command::Photo(p) if p.file_name().is_some_and(|n| {
             let n = n.to_string_lossy();
-            n.starts_with("Open Camera 2") && n.ends_with(".png")
+            n.starts_with("NJ-Camera 2") && n.ends_with(".png")
         }))
     });
     assert!(named);
@@ -1021,7 +1021,7 @@ fn the_record_bar_lists_earlier_takes() {
         .join("past-ui-test");
     std::fs::create_dir_all(&dir).unwrap();
     for minute in 0..7 {
-        let name = format!("Open Camera 2026-12-24 11.0{minute}.mp4");
+        let name = format!("NJ-Camera 2026-12-24 11.0{minute}.mp4");
         std::fs::write(dir.join(name), b"x").unwrap();
     }
     let mut w = Window::new(1280.0, 800.0);
@@ -1317,7 +1317,7 @@ fn takes(folder: &str, count: u32) -> PathBuf {
     let _ = std::fs::remove_dir_all(&dir); // sabotage-ok: the test's own folder, beside its program
     std::fs::create_dir_all(&dir).unwrap();
     for minute in 0..count {
-        let name = format!("Open Camera 2026-12-24 12.0{minute}.mp4");
+        let name = format!("NJ-Camera 2026-12-24 12.0{minute}.mp4");
         std::fs::write(dir.join(name), b"x").unwrap();
     }
     dir
@@ -1326,7 +1326,7 @@ fn takes(folder: &str, count: u32) -> PathBuf {
 #[test]
 fn a_removed_recording_goes_to_the_bin_only_when_undo_has_passed() {
     let dir = takes("doomed-take", 2);
-    let file = dir.join("Open Camera 2026-12-24 12.00.mp4");
+    let file = dir.join("NJ-Camera 2026-12-24 12.00.mp4");
     let mut w = Window::with(1280.0, 800.0, |_| {});
     w.app.bin = fake_bin;
     w.app.delete_take(&file);
@@ -1344,7 +1344,7 @@ fn a_removed_recording_goes_to_the_bin_only_when_undo_has_passed() {
     }
     assert!(!file.exists() && file.with_extension("binned").exists());
     // Closing the program does not wait out the eight seconds.
-    let file = dir.join("Open Camera 2026-12-24 12.01.mp4");
+    let file = dir.join("NJ-Camera 2026-12-24 12.01.mp4");
     w.app.delete_take(&file);
     drop(w);
     assert!(!file.exists() && file.with_extension("binned").exists());
@@ -1400,7 +1400,7 @@ fn a_slider_set_back_by_a_double_click_can_be_taken_back() {
 fn every_recording_row_is_in_sight_in_the_smallest_window() {
     use crate::engine::record::{MicState, Microphone};
     let dir = takes("rows-in-sight", 6);
-    let saved = dir.join("Open Camera 2026-12-24 12.05.mp4");
+    let saved = dir.join("NJ-Camera 2026-12-24 12.05.mp4");
     for (saved, microphone) in [(None, true), (Some(saved), true), (None, false)] {
         let just = saved.is_some();
         let mut w = Window::with(960.0, 600.0, |s| {
@@ -2180,7 +2180,7 @@ fn a_program_gets_the_still_alone_only_where_that_works() {
 #[test]
 fn with_nobody_reading_it_says_how_to_be_picked() {
     let w = sources(Vec::new());
-    assert!(w.said("No app is using it. In your call or recording app, pick Open Camera."));
+    assert!(w.said("No app is using it. In your call or recording app, pick NJ-Camera."));
 }
 
 #[test]
@@ -2214,9 +2214,9 @@ fn what_the_simulated_users_missed_is_there() {
     // Hidden: the still itself is shown.
     let mut w = Window::with(1280.0, 800.0, |s| (s.on_air, s.hidden) = (true, true));
     w.quiet();
-    assert!(w.said("What others see: a card saying Open Camera is paused"));
+    assert!(w.said("What others see: a card saying NJ-Camera is paused"));
     // Help for when it does not work, and who made it, are in the menu.
-    for (row, open) in [("Not working?", 0), ("About Open Camera", 1)] {
+    for (row, open) in [("Not working?", 0), ("About NJ-Camera", 1)] {
         let mut w = Window::with(1280.0, 800.0, |_| ());
         w.app.menu = true;
         w.quiet();

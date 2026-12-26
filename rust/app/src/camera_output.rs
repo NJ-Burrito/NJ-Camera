@@ -2,7 +2,7 @@
 //! The shared-memory producer is implemented here; OBS supplies the separately
 //! registered capture device used by Windows camera clients.
 
-use open_camera_effect_core::RgbFrame;
+use nj_camera_effect_core::RgbFrame;
 use std::{ffi::OsStr, iter, os::windows::ffi::OsStrExt};
 use windows_sys::Win32::{
     Foundation::{

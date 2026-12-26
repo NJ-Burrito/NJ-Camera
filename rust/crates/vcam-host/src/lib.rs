@@ -1,4 +1,4 @@
-//! Installs and feeds "Open Camera".
+//! Installs and feeds "NJ-Camera".
 //!
 //! By default it is a DirectShow filter (`vcam-dshow`): one entry that any number
 //! of programs read at once, on Windows 10 and 11. The Windows 11 (Media
@@ -53,15 +53,18 @@ use windows::Win32::System::Threading::{
 use windows_core::{GUID, HRESULT, HSTRING, Interface, PCWSTR, PWSTR, Ref, implement, s, w};
 use windows_registry::{CURRENT_USER, LOCAL_MACHINE};
 
-pub const NAME: &str = "Open Camera";
+pub const NAME: &str = "NJ-Camera";
+/// The name until 0.8: an earlier camera may still be on the PC under it.
+pub const OLD_NAME: &str = "Open Camera";
 /// Windows gives each camera to one ordinary app at a time, so several apps need
 /// several cameras. All of them show the same frames.
 pub const MAX_CAMERAS: usize = 3;
 const DLL: &str = "vcam_source.dll";
 /// Where each camera's last applied format is remembered.
-const SETTINGS: &str = r"Software\Open Camera";
+const SETTINGS: &str = r"Software\NJ-Camera";
+const OLD_SETTINGS: &str = r"Software\Open Camera";
 
-/// "Open Camera", "Open Camera 2", ... for `index` 0, 1, ...
+/// "NJ-Camera", "NJ-Camera 2", ... for `index` 0, 1, ...
 pub fn camera_name(index: usize) -> String {
     match index {
         0 => NAME.to_string(),
@@ -81,6 +84,20 @@ fn class_key() -> String {
 fn folder() -> Result<PathBuf, String> {
     let files = std::env::var_os("ProgramW6432").ok_or("ProgramW6432 is not set")?;
     Ok(PathBuf::from(files).join(NAME))
+}
+
+/// Clears the folder an earlier version was installed in, once nothing is registered there.
+/// A file some program still has loaded stays; it does no harm.
+pub fn remove_old_folder() {
+    let _ = CURRENT_USER.remove_tree(OLD_SETTINGS);
+    let Some(files) = std::env::var_os("ProgramW6432") else {
+        return;
+    };
+    let old = PathBuf::from(files).join(OLD_NAME);
+    for file in filter::FILES.iter().chain([&DLL]) {
+        let _ = std::fs::remove_file(old.join(file));
+    }
+    let _ = std::fs::remove_dir(old);
 }
 
 fn context(what: &str) -> impl FnOnce(windows_core::Error) -> String + '_ {
@@ -269,7 +286,7 @@ fn apply(first: usize, formats: &[Format]) -> Result<(), String> {
         return Ok(());
     }
     if !formats.is_empty() && !windows_camera_installed() {
-        return Err("Open Camera is not installed (run `vcam install` as administrator)".into());
+        return Err("NJ-Camera is not installed (run `vcam install` as administrator)".into());
     }
     for index in first..MAX_CAMERAS {
         match formats.get(index - first) {
@@ -280,7 +297,7 @@ fn apply(first: usize, formats: &[Format]) -> Result<(), String> {
     Ok(())
 }
 
-/// Shows exactly one camera per format ("Open Camera", "Open Camera 2", ...),
+/// Shows exactly one camera per format ("NJ-Camera", "NJ-Camera 2", ...),
 /// each offering its format first. They stay until `stop`, also after this
 /// process ends.
 pub fn start(formats: &[Format]) -> Result<(), String> {
@@ -346,7 +363,7 @@ fn program(pid: u32) -> String {
 
 /// "program (pid) on camera" for every app streaming from any camera right now, as
 /// reported by Media Foundation's sensor activity monitor, and "program (pid) reading
-/// Open Camera" for every app taking pictures from the DirectShow filter.
+/// NJ-Camera" for every app taking pictures from the DirectShow filter.
 pub fn cameras_in_use() -> Result<Vec<String>, String> {
     used_by(filter::readers)
 }
@@ -456,7 +473,7 @@ fn unlocked(f: impl Fn() -> std::io::Result<()>) -> std::io::Result<()> {
     })
 }
 
-/// Copies `dll` to %ProgramFiles%\Open Camera and registers it. Needs administrator.
+/// Copies `dll` to %ProgramFiles%\NJ-Camera and registers it. Needs administrator.
 pub fn install(dll: &Path) -> Result<(), String> {
     refuse_if_in_use()?;
     let folder = folder()?;
@@ -495,6 +512,7 @@ pub fn uninstall() -> Result<(), String> {
             .map_err(context("removing the registration"))?;
     }
     let _ = CURRENT_USER.remove_tree(SETTINGS);
+    remove_old_folder();
     let folder = folder()?;
     let target = folder.join(DLL);
     if target.exists() {
@@ -596,7 +614,7 @@ impl Lock {
         let lock = Self(handle);
         // SAFETY: read right after the call above.
         if unsafe { GetLastError() } == ERROR_ALREADY_EXISTS {
-            return Err("another program is already feeding Open Camera".into());
+            return Err("another program is already feeding NJ-Camera".into());
         }
         Ok(lock)
     }
@@ -644,7 +662,7 @@ impl Camera {
             return Err(format!("unsupported format {format:?}"));
         }
         if !is_installed() {
-            return Err("Open Camera is not installed".into());
+            return Err("NJ-Camera is not installed".into());
         }
         let lock = Lock::take(w!("Local\\OpenCameraFilterFeeder"))?;
         Ok(Self {
@@ -658,7 +676,7 @@ impl Camera {
         })
     }
 
-    /// Turns the Windows 11 camera "Open Camera" on or off, for programs that read
+    /// Turns the Windows 11 camera "NJ-Camera" on or off, for programs that read
     /// Media Foundation only. It is a second entry in lists that show both kinds.
     pub fn set_windows_camera(&mut self, on: bool) -> Result<(), String> {
         if on && self.windows.is_none() {
@@ -726,7 +744,7 @@ impl Camera {
         self.windows_section = Section::open(shared::MAPPING_NAME);
     }
 
-    /// The additional cameras the user turned on: "Open Camera 2" and 3, each with
+    /// The additional cameras the user turned on: "NJ-Camera 2" and 3, each with
     /// its own format, all fed by `push_rgba`. An empty slice removes them.
     pub fn set_extra(&mut self, formats: &[Format]) -> Result<(), String> {
         if !formats.is_empty() && self.windows.is_none() {

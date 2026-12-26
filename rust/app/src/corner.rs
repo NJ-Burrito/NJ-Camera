@@ -44,7 +44,7 @@ fn rows(mark: &Mark) -> [(Ask, &'static str); 4] {
     };
     let hide = if mark.hidden { "Show me" } else { "Hide me" };
     [
-        (Ask::Show, "Show Open Camera"),
+        (Ask::Show, "Show NJ-Camera"),
         (Ask::Air, air),
         (Ask::Hide, hide),
         (Ask::Quit, "Quit"),
@@ -302,7 +302,7 @@ mod win {
 
     /// The program's icon with each sign drawn on it; the plain one where that fails.
     fn signed(module: HINSTANCE, plain: HICON) -> [(Badge, HICON); 3] {
-        let picture = image::load_from_memory(include_bytes!("../assets/open-camera.ico"))
+        let picture = image::load_from_memory(include_bytes!("../assets/nj-camera.ico"))
             .ok()
             .map(|i| {
                 let side = SIDE as u32;
@@ -342,7 +342,7 @@ mod win {
                 .find(|(badge, _)| *badge == mark.badge)
                 .map_or(s.icon, |(_, icon)| *icon);
             let tip = if mark.tip.is_empty() {
-                "Open Camera"
+                "NJ-Camera"
             } else {
                 &mark.tip
             };
@@ -409,7 +409,7 @@ mod win {
                 let mut n = describe(window);
                 n.uFlags = NIF_INFO;
                 n.dwInfoFlags = NIIF_INFO;
-                put(&mut n.szInfoTitle, "Open Camera is still here");
+                put(&mut n.szInfoTitle, "NJ-Camera is still here");
                 put(
                     &mut n.szInfo,
                     "Click this icon to open it again. To close it fully, right-click it and choose Quit.",
@@ -464,7 +464,7 @@ mod tests {
         let off = Mark::default();
         assert_eq!(
             words(&off),
-            ["Show Open Camera", "Start camera", "Hide me", "Quit"]
+            ["Show NJ-Camera", "Start camera", "Hide me", "Quit"]
         );
         let hidden = Mark {
             on_air: true,

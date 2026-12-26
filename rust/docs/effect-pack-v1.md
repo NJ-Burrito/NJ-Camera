@@ -1,4 +1,4 @@
-# Open Camera effect pack, version 1
+# NJ-Camera effect pack, version 1
 
 An effect pack is a UTF-8 JSON document. It contains metadata and bounded settings only. It cannot contain executable scripts or opaque model data.
 

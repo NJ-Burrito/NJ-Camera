@@ -1,9 +1,16 @@
-const cam = document.getElementById("cam"), bell = document.getElementById("bell"), still = matchMedia("(prefers-reduced-motion: reduce)").matches;
-// Where each piece sits on the webcam: left, top and width, in per cent of its box.
-const fit = { "top-hat": [25, -35, 50], "wizard-hat": [24, -52, 52], crown: [30, -9, 40], "bunny-ears": [26, -40, 48], "round-glasses": [5, 22, 90], "heart-glasses": [5, 22, 90], "star-glasses": [5, 22, 90], moustache: [34, 58, 32] };
-const put = (kind, name) => { const el = cam.querySelector(`[data-${kind}]`); el.classList.toggle("off", !name); if (!name) return; const [l, t, w] = fit[name]; el.src = `art/${name}.svg`; Object.assign(el.style, { left: l + "%", top: t + "%", width: w + "%" }); el.animate?.([{ translate: "0 -40px", opacity: 0 }, { translate: "0 0", opacity: 1 }], { duration: still ? 0 : 260, easing: "cubic-bezier(.2,1.5,.5,1)" }); };
-document.querySelectorAll("[data-put]").forEach(b => { if (b.ariaPressed === "true") put(b.dataset.put, b.dataset.src);
-  b.addEventListener("click", () => { const on = b.ariaPressed !== "true"; document.querySelectorAll(`[data-put=${b.dataset.put}]`).forEach(o => (o.ariaPressed = "false")); b.ariaPressed = String(on); put(b.dataset.put, on && b.dataset.src); }); });
-// It looks at the mouse.
-if (!still) addEventListener("pointermove", e => { const r = cam.getBoundingClientRect(), x = Math.max(-1, Math.min(1, (e.clientX - r.left - r.width / 2) / 500)), y = Math.max(-1, Math.min(1, (e.clientY - r.top - r.height / 2) / 400)); cam.style.setProperty("--x", x * 17 + "px"); cam.style.setProperty("--y", y * 15 + "px"); }, { passive: true });
+const $ = s => document.querySelector(s), all = s => document.querySelectorAll(s), cam = $("#cam"), bell = $("#bell"), still = matchMedia("(prefers-reduced-motion: reduce)").matches;
+// Each piece is a picture of the whole scene with only that piece on it, so it always lands in its place.
+const drop = el => { if (!still) el.animate([{ translate: "0 -5%", opacity: 0 }, { translate: "0 0", opacity: 1 }], { duration: 320, easing: "cubic-bezier(.2,1.5,.5,1)" }); };
+all("[data-put]").forEach(b => b.addEventListener("click", async () => {
+  const on = b.ariaPressed !== "true", el = cam.querySelector(`[data-${b.dataset.put}]`);
+  all(`[data-put=${b.dataset.put}]`).forEach(o => (o.ariaPressed = "false")); b.ariaPressed = String(on); el.classList.add("off");
+  if (!on) return;
+  el.src = `scene/${b.dataset.src}.webp`; try { await el.decode(); } catch { return; }
+  if (b.ariaPressed === "true") { el.classList.remove("off"); drop(el); }
+}));
+// It looks at the mouse. Its face is at 72% of the picture's width and 63% of its height.
+if (!still) addEventListener("pointermove", e => { const r = cam.getBoundingClientRect(), k = r.width / 1672, d = (at, half) => Math.max(-1, Math.min(1, at / half)); cam.style.setProperty("--x", d(e.clientX - r.left - r.width * .72, 520 * k) * 11 * k + "px"); cam.style.setProperty("--y", d(e.clientY - r.top - r.height * .63, 400 * k) * 9 * k + "px"); }, { passive: true });
 bell.addEventListener("click", () => { const on = bell.ariaPressed !== "true"; bell.ariaPressed = String(on); document.body.classList.toggle("hidden-now", on); bell.lastChild.textContent = on ? "Show me again" : "Ring the bell"; });
+// On a phone the app is wider than the page: it opens on the face.
+const view = $(".screen"), middle = () => (view.scrollLeft = (view.scrollWidth - view.clientWidth) / 2); $("#shot").addEventListener("load", middle); middle();
+all("[data-shot]").forEach(b => b.addEventListener("click", () => { all("[data-shot]").forEach(o => (o.ariaPressed = String(o === b))); $("#shot").src = `shots/${b.dataset.shot}.webp`; $("#shot").alt = b.dataset.alt; }));

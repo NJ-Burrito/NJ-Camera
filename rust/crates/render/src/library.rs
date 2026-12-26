@@ -10,7 +10,7 @@ use std::{
     },
 };
 
-use open_camera_effect_core::{
+use nj_camera_effect_core::{
     PackError,
     cube::{Cube, MAX_CUBE_BYTES},
     pack2::{Effect, Layer, PackV2},

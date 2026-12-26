@@ -1,4 +1,4 @@
-# Open Camera effect pack, version 2
+# NJ-Camera effect pack, version 2
 
 A UTF-8 JSON file, at most 512 KiB, with effects made of layers, their parameters, and saved looks.
 It holds no code. Art is SVG or PNG files next to the pack (at most 4 MiB, 2048 px; an SVG cannot

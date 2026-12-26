@@ -2,7 +2,7 @@
 
 use crate::model::{Control, Framing, Input, Look, Picture, Piece, Source, Stack, current_id};
 use crate::output::Fit;
-use open_camera_effect_core::{EffectPack, EffectSettings};
+use nj_camera_effect_core::{EffectPack, EffectSettings};
 use serde::{Deserialize, Serialize};
 use std::{collections::BTreeMap, fs, path::Path};
 
@@ -27,7 +27,7 @@ pub struct Settings {
     /// Width, height, frames a second.
     pub camera_mode: Option<[u32; 3]>,
     pub preview_on_launch: bool,
-    /// "Start camera when Open Camera opens". The person's picture is never sent without it.
+    /// "Start camera when NJ-Camera opens". The person's picture is never sent without it.
     pub start_on_launch: bool,
     /// The camera was on when the person last had a say.
     pub was_on: bool,
@@ -260,7 +260,7 @@ fn sanitise(mut s: Settings) -> Settings {
             };
             p.params.retain(|_, v| v.is_finite());
             if let Some(words) = &mut p.text {
-                words.0 = open_camera_effect_core::pack2::clean_text(&words.0);
+                words.0 = nj_camera_effect_core::pack2::clean_text(&words.0);
             }
         }
     };
@@ -374,7 +374,7 @@ mod tests {
         assert_eq!(s.looks[0].pieces.0[0].effect, "soft-portrait"); // sabotage-ok: the twin moved with the dropped look
         // Every dropped id has a twin that the starter pack or the program still has.
         let starter = EffectPack::parse(include_str!("../assets/starter-pack.json")).unwrap();
-        let built_in = open_camera_render::Library::builtin();
+        let built_in = nj_camera_render::Library::builtin();
         let known =
             |id: &str| built_in.get(id).is_some() || starter.effects.iter().any(|e| e.id == id);
         for (old, new) in crate::model::TWINS {

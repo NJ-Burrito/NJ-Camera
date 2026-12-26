@@ -17,7 +17,7 @@ fn fitted(width: i32, height: i32) -> (i32, i32) {
 
 #[cfg(windows)]
 mod windows_impl {
-    use open_camera_effect_core::RgbFrame;
+    use nj_camera_effect_core::RgbFrame;
     use windows_sys::Win32::Foundation::{LPARAM, RECT};
     use windows_sys::Win32::Graphics::Gdi::*;
     use windows_sys::core::BOOL;
@@ -123,7 +123,7 @@ pub fn list() -> Vec<String> {
 }
 
 #[cfg(not(windows))]
-pub fn grab(_: &str) -> Result<open_camera_effect_core::RgbFrame, String> {
+pub fn grab(_: &str) -> Result<nj_camera_effect_core::RgbFrame, String> {
     Err("screens need Windows".into())
 }
 

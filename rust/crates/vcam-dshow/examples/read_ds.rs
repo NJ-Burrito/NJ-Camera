@@ -81,7 +81,7 @@ fn main() -> Result<(), Box<dyn std::error::Error>> {
     use windows_core::{Interface, w};
 
     let mut args = std::env::args().skip(1);
-    let (mut name, mut size, mut fps) = ("Open Camera".to_string(), None, 30i64);
+    let (mut name, mut size, mut fps) = ("NJ-Camera".to_string(), None, 30i64);
     let (mut layout, mut seconds, mut dump) = (None, 5u64, None);
     while let Some(a) = args.next() {
         let mut value = || args.next().ok_or("missing value");

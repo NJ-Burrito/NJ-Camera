@@ -30,7 +30,7 @@ at build time; `wgpu` and `pollster` (MIT or Apache-2.0); `resvg`/`usvg` (Apache
 
 Transitive licences outside MIT/Apache/BSD, all permissive: ISC (`libloading`, `hmac-sha256`),
 Zlib (`foldhash`), Unicode-3.0 (`unicode-ident`), CDLA-Permissive-2.0 (`webpki-root-certs`).
-List them again with `cargo tree -p open-camera-render -e normal,build --format "{l} {p}"`.
+List them again with `cargo tree -p nj-camera-render -e normal,build --format "{l} {p}"`.
 
 ## DirectML.dll: named by the program, never loaded
 

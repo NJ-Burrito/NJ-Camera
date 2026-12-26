@@ -2,10 +2,10 @@
 //! camera itself shows when the program is not running, with words under the ring.
 
 #[cfg(windows)]
-use open_camera_render::text_face as face;
+use nj_camera_render::text_face as face;
 use vcam_source::convert;
 
-const WORDS: &str = "Open Camera is paused";
+const WORDS: &str = "NJ-Camera is paused";
 
 /// `width` and `height` are even, as every camera format is.
 pub fn rgba(width: u32, height: u32) -> Vec<u8> {

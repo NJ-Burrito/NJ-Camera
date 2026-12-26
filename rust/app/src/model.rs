@@ -1,7 +1,7 @@
 //! What the person chose: the stack, the picture controls, the framing. No pixels, no UI.
 
 use crate::output::Fit;
-pub use open_camera_effect_core::pack2::Words;
+pub use nj_camera_effect_core::pack2::Words;
 use serde::{Deserialize, Serialize};
 use std::collections::BTreeMap;
 
@@ -129,7 +129,7 @@ impl Control {
     pub fn format(self, v: f32) -> String {
         match self {
             Self::WhiteBalance => {
-                format!("{} K", open_camera_effect_core::picture::kelvin(v))
+                format!("{} K", nj_camera_effect_core::picture::kelvin(v))
             }
             Self::Tint | Self::Highlights | Self::Shadows => signed((v * 100.0).round(), 0),
             Self::Exposure => signed((v * 10.0).round() / 10.0, 1),

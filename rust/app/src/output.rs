@@ -1,8 +1,8 @@
-//! Where the finished picture goes: "Open Camera" (`vcam-host`), one camera that every program
+//! Where the finished picture goes: "NJ-Camera" (`vcam-host`), one camera that every program
 //! reads at once, and OBS's camera for a PC that has not installed it.
 
 use crate::engine::PerApp;
-use open_camera_effect_core::RgbFrame;
+use nj_camera_effect_core::RgbFrame;
 use serde::{Deserialize, Serialize};
 
 /// One camera's size and speed (`vcam_host::Format`).
@@ -71,7 +71,7 @@ pub trait Output: Send {
     fn needs_filter(&self) -> bool {
         false
     }
-    /// Sends into OBS's camera, not one called "Open Camera".
+    /// Sends into OBS's camera, not one called "NJ-Camera".
     fn is_obs(&self) -> bool {
         false
     }
@@ -188,10 +188,11 @@ pub fn install_carried_camera() -> Result<(), String> {
     let result = vcam_host::install_filter(&staged[0], &staged[1]);
     // Windows' own kind of camera is an extra, off until asked for: not being able to put it
     // in (a camera is in use) does not undo the camera every program shares.
-    if result.is_ok()
-        && let Err(e) = vcam_host::install(&staged[2])
-    {
-        eprintln!("The Windows camera was not installed: {e}");
+    if result.is_ok() {
+        match vcam_host::install(&staged[2]) {
+            Ok(()) => vcam_host::remove_old_folder(),
+            Err(e) => eprintln!("The Windows camera was not installed: {e}"),
+        }
     }
     for path in &staged {
         let _ = std::fs::remove_file(path);
@@ -226,7 +227,7 @@ fn install_after_asking() -> Result<(), String> {
     vcam_host::stop()
 }
 
-/// Our own "Open Camera" (`vcam-host`).
+/// Our own "NJ-Camera" (`vcam-host`).
 #[cfg(windows)]
 #[derive(Default)]
 pub struct VcamOutput(Option<vcam_host::Camera>);
@@ -262,12 +263,12 @@ fn ours_loaded() -> Result<Vec<Reader>, String> {
 }
 
 /// The entries are "name.exe (pid N) on camera" from Media Foundation (Windows' own kind of
-/// camera) and "name.exe (pid N) reading Open Camera" for programs taking pictures from the
+/// camera) and "name.exe (pid N) reading NJ-Camera" for programs taking pictures from the
 /// DirectShow filter. Other cameras and this program are left out.
 fn readers_in(entries: &[String], own: u32, takes: fn(u32) -> Option<bool>) -> Vec<Reader> {
     entries
         .iter()
-        .filter(|entry| entry.contains(vcam_host::NAME))
+        .filter(|entry| entry.contains(vcam_host::NAME) || entry.contains(vcam_host::OLD_NAME))
         .filter_map(|entry| {
             let (name, rest) = entry.split_once(" (pid ")?;
             let (pid, how) = rest.split_once(')')?;
@@ -439,11 +440,11 @@ mod tests {
     #[test]
     fn read_by_gives_each_program_once_and_only_ours() {
         let entries = [
-            "Discord.exe (pid 7) with Open Camera loaded",
-            "chrome.exe (pid 8) on Open Camera",
-            "chrome.exe (pid 9) with Open Camera loaded",
+            "Discord.exe (pid 7) with NJ-Camera loaded",
+            "chrome.exe (pid 8) on NJ-Camera",
+            "chrome.exe (pid 9) with NJ-Camera loaded",
             "zoom.exe (pid 10) on Some Other Camera",
-            "Open Camera.exe (pid 1) with Open Camera loaded",
+            "NJ-Camera.exe (pid 1) with NJ-Camera loaded",
         ]
         .map(String::from);
         let readers = readers_in(&entries, 1, |pid| (pid == 7).then_some(true));
@@ -453,11 +454,11 @@ mod tests {
     #[test]
     fn what_can_be_done_with_a_reader_follows_how_it_reads() {
         let entries = [
-            "new.exe (pid 2) reading Open Camera",
-            "old.exe (pid 3) reading Open Camera",
-            "admin.exe (pid 4) reading Open Camera",
-            "shared.exe (pid 5) on Open Camera (Windows Virtual Camera)",
-            "bad.exe (pid x) reading Open Camera",
+            "new.exe (pid 2) reading NJ-Camera",
+            "old.exe (pid 3) reading NJ-Camera",
+            "admin.exe (pid 4) reading NJ-Camera",
+            "shared.exe (pid 5) on NJ-Camera (Windows Virtual Camera)",
+            "bad.exe (pid x) reading NJ-Camera",
         ]
         .map(String::from);
         let takes = |pid| match pid {

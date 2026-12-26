@@ -1,11 +1,11 @@
 //! A person's own files. Each is a folder in the data folder holding a `pack.json` and what it
 //! names, so that they load the same way as any pack. A broken one is skipped and named.
 
-use open_camera_effect_core::{
+use nj_camera_effect_core::{
     cube::{Cube, MAX_CUBE_BYTES},
     pack2::{Effect, Layer, PackV2, ParamSpec},
 };
-use open_camera_render::{Library, picture_size};
+use nj_camera_render::{Library, picture_size};
 use std::{
     fs,
     io::{Cursor, Read},

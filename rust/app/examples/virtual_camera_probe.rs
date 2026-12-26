@@ -2,7 +2,7 @@
 mod camera_output;
 
 use camera_output::CameraOutput;
-use open_camera_effect_core::RgbFrame;
+use nj_camera_effect_core::RgbFrame;
 use std::{thread, time::Duration};
 
 fn main() -> Result<(), String> {

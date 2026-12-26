@@ -6,7 +6,7 @@ use std::{
     thread::{self, JoinHandle},
 };
 
-use open_camera_effect_core::RgbFrame;
+use nj_camera_effect_core::RgbFrame;
 
 pub struct VideoRecorder {
     sender: Option<mpsc::SyncSender<RgbFrame>>,
@@ -248,7 +248,7 @@ mod tests {
     use super::*;
     #[test]
     fn writes_two_frame_mjpeg_avi() {
-        let path = std::env::temp_dir().join("open-camera-video-smoke.avi");
+        let path = std::env::temp_dir().join("nj-camera-video-smoke.avi");
         let mut w = AviWriter::new(path.clone(), 16, 16, 10).unwrap();
         for color in [[220, 40, 40], [30, 60, 220]] {
             let mut pixels = Vec::new();

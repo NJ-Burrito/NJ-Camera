@@ -51,7 +51,7 @@ pub fn past(folder: &Path, most: usize) -> Vec<Past> {
         .flatten()
         .filter_map(|e| {
             let file = e.file_name().to_string_lossy().into_owned();
-            let name = file.strip_prefix("Open Camera ")?.strip_suffix(".mp4")?;
+            let name = crate::engine::record::short(&file)?.strip_suffix(".mp4")?;
             let data = e.metadata().ok().filter(std::fs::Metadata::is_file)?;
             Some((data.modified().ok()?, name.to_owned(), data.len(), e.path()))
         })
@@ -434,7 +434,7 @@ impl App {
             let name = path
                 .file_stem()
                 .map_or_else(String::new, |n| n.to_string_lossy().into_owned());
-            let name = name.strip_prefix("Open Camera ").unwrap_or(&name);
+            let name = crate::engine::record::short(&name).unwrap_or(&name);
             let row = take_row(ui, name, "", 176.0);
             if row_button(ui, row, 176.0, 52.0, "Play", ("Play", 0), name) {
                 said = shell::open(path);
@@ -582,10 +582,10 @@ mod tests {
             .parent()
             .unwrap()
             .join("past-test");
-        std::fs::create_dir_all(dir.join("Open Camera folder.mp4")).unwrap();
+        std::fs::create_dir_all(dir.join("NJ-Camera folder.mp4")).unwrap();
         let start = std::time::SystemTime::UNIX_EPOCH;
         for minute in 0..7u32 {
-            let path = dir.join(format!("Open Camera 2026-12-24 10.0{minute}.mp4"));
+            let path = dir.join(format!("NJ-Camera 2026-12-24 10.0{minute}.mp4"));
             std::fs::write(&path, movie(60 + minute)).unwrap();
             let file = std::fs::File::options().write(true).open(path).unwrap();
             let at = start + Duration::from_secs(u64::from(minute) * 60);

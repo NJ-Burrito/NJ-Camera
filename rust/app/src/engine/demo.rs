@@ -6,7 +6,7 @@
 
 use super::Mode;
 use super::camera::Latest;
-use open_camera_effect_core::RgbFrame;
+use nj_camera_effect_core::RgbFrame;
 use std::borrow::Cow;
 use std::path::{Path, PathBuf};
 use std::sync::{
@@ -211,7 +211,7 @@ mod tests {
 
     #[test]
     fn a_folder_of_pictures_is_played_in_place_of_the_portrait() {
-        let folder = std::env::temp_dir().join("open-camera-feed-test");
+        let folder = std::env::temp_dir().join("nj-camera-feed-test");
         std::fs::create_dir_all(&folder).unwrap();
         for (name, shade) in [("b.png", 200u8), ("a.png", 100)] {
             let picture = image::RgbImage::from_pixel(64, 48, image::Rgb([shade; 3]));

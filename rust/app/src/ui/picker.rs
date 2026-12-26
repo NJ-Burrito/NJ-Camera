@@ -8,7 +8,7 @@ use eframe::egui::{
     self, Align2, Id, Key, Modifiers, Rect, Role, Sense, Stroke, StrokeKind, Ui, WidgetInfo, pos2,
     vec2,
 };
-use open_camera_effect_core::EffectPack;
+use nj_camera_effect_core::EffectPack;
 use serde::{Deserialize, Serialize};
 
 /// The strip of effects used last.
@@ -53,14 +53,14 @@ impl Default for Picker {
 /// A look as a file to give to someone.
 #[derive(Deserialize, Serialize)]
 struct Shared {
-    open_camera_look: u32,
+    nj_camera_look: u32,
     #[serde(flatten)]
     look: Look,
 }
 
 pub fn look_to_json(look: &Look) -> String {
     let shared = Shared {
-        open_camera_look: 1,
+        nj_camera_look: 1,
         look: look.clone(),
     };
     serde_json::to_string_pretty(&shared).unwrap_or_default()
@@ -77,7 +77,7 @@ pub fn import(text: &str) -> Result<Imported, String> {
         return Err("it is larger than 256 KiB".into());
     }
     if let Ok(mut s) = serde_json::from_str::<Shared>(text)
-        && s.open_camera_look == 1
+        && s.nj_camera_look == 1
         && !s.look.name.trim().is_empty()
     {
         s.look.picture.as_mut().map(crate::settings::clean_picture);
@@ -786,7 +786,7 @@ impl App {
 
     pub(super) fn share_look(&mut self, look: &Look) {
         let Some(path) = rfd::FileDialog::new()
-            .add_filter("Open Camera look", &["json"])
+            .add_filter("NJ-Camera look", &["json"])
             .set_file_name(format!("{}.json", look.name))
             .save_file()
         else {

@@ -2,8 +2,8 @@
 
 use super::{EffectInfo, Group};
 use crate::model::{Piece, Stack};
-use open_camera_effect_core::pack2::Layer;
-use open_camera_render::Library;
+use nj_camera_effect_core::pack2::Layer;
+use nj_camera_render::Library;
 
 /// Words that name a colour or its warmth; effects that share one suit each other.
 const COLOURS: [&str; 15] = [

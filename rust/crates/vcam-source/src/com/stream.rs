@@ -173,7 +173,7 @@ pub fn create(source: IMFMediaSource, formats: Vec<Format>) -> Result<Handle> {
         })));
         let worker = shared.clone();
         std::thread::Builder::new()
-            .name("open-camera-frames".into())
+            .name("nj-camera-frames".into())
             .spawn(move || {
                 // A panic ends delivery; it never reaches the frame server.
                 let _ = guard(|| {

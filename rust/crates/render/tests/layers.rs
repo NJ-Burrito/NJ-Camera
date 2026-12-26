@@ -1,12 +1,12 @@
 //! Art and words on the picture, the tone behind the person and the light on a face.
 //! These need a graphics adapter.
 
-use open_camera_effect_core::{
+use nj_camera_effect_core::{
     framing::Framing,
     pack2::{Stack, StackItem, Words},
     picture::PictureSettings,
 };
-use open_camera_render::{Face, Frame, Library, Mask, Renderer, Scene};
+use nj_camera_render::{Face, Frame, Library, Mask, Renderer, Scene};
 
 const W: u32 = 320;
 const H: u32 = 240;
@@ -98,7 +98,7 @@ fn picture() -> Vec<u8> {
 }
 
 fn face() -> Face {
-    let points = open_camera_face::mesh::CANONICAL
+    let points = nj_camera_face::mesh::CANONICAL
         .positions
         .iter()
         .map(|p| [160.0 + p[0] * 5.0, 110.0 - p[1] * 5.0, -p[2] * 5.0])

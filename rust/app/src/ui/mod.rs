@@ -76,7 +76,7 @@ pub struct App {
     camera_list: bool,
     /// The administrator question is being explained before it is asked.
     pub install_sheet: bool,
-    /// "Start camera when Open Camera opens" has yet to act.
+    /// "Start camera when NJ-Camera opens" has yet to act.
     launch: bool,
     /// "Camera off. Nobody sees you." is over the picture.
     pub strip: bool,
@@ -358,7 +358,7 @@ impl App {
         self.save();
         // The icon goes at once, and a new start no longer takes this window for a running one.
         self.corner = None;
-        ctx.send_viewport_cmd(ViewportCommand::Title("Open Camera closing".into()));
+        ctx.send_viewport_cmd(ViewportCommand::Title("NJ-Camera closing".into()));
         // Nothing may stay behind, even when a camera's driver never answers. A take being
         // written gets long enough to be finished.
         let taking = self.engine.status().take.is_some();
@@ -774,7 +774,7 @@ impl App {
         // Over the panels, so it is drawn when they are.
         self.more = Some(more);
         // The name where the buttons leave room for it.
-        let name = "Open Camera";
+        let name = "NJ-Camera";
         let font = theme::bold(theme::BODY);
         if area.left() + 16.0 + theme::text_width(ui, name, font.clone()) < photo.left() - 12.0 {
             let at = pos2(area.left() + 16.0, middle);
@@ -884,7 +884,7 @@ impl App {
             ui,
             place,
             id,
-            "What others see: a card saying Open Camera is paused",
+            "What others see: a card saying NJ-Camera is paused",
         );
         let p = ui.painter();
         let all = Rect::from_min_max(pos2(0.0, 0.0), pos2(1.0, 1.0));

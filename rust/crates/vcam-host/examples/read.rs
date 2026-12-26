@@ -1,5 +1,5 @@
 //! A second program's view of the camera, through a Media Foundation source
-//! reader. Opens "Open Camera" (as Windows lists it) and nothing else.
+//! reader. Opens "NJ-Camera" (as Windows lists it) and nothing else.
 //!
 //! read [--camera 1|2|3] [--seconds N] [--size WxH] [--rgb32] [--bmp file] [--keep]
 //! `--share` opens in Frame Server sharing mode (Windows 11 24H2+): it reads the
@@ -62,8 +62,8 @@ fn main() -> Result<(), Box<dyn std::error::Error>> {
                     &mut length,
                 )?;
                 let wanted = match camera {
-                    1 => "Open Camera (Windows Virtual Camera)".to_string(),
-                    n => format!("Open Camera {n} (Windows Virtual Camera)"),
+                    1 => "NJ-Camera (Windows Virtual Camera)".to_string(),
+                    n => format!("NJ-Camera {n} (Windows Virtual Camera)"),
                 };
                 if text.to_string()? == wanted {
                     ours = Some(device);
@@ -71,7 +71,7 @@ fn main() -> Result<(), Box<dyn std::error::Error>> {
                 CoTaskMemFree(Some(text.0.cast()));
             }
         }
-        let ours = ours.ok_or("Open Camera is not listed")?;
+        let ours = ours.ok_or("NJ-Camera is not listed")?;
         if share {
             ours.SetUINT32(&SHARE_MODE, 1)?;
         }

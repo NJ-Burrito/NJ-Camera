@@ -28,19 +28,19 @@ const TROUBLE: [(&str, &str); 5] = [
         "Here, press Start camera. It then says Camera on.",
     ),
     (
-        "Open Camera not in the list?",
+        "NJ-Camera not in the list?",
         "That app was open before the camera was installed: close it, then open it again.",
     ),
     (
         "Another picture there?",
-        "In that app, choose Open Camera as the camera.",
+        "In that app, choose NJ-Camera as the camera.",
     ),
     (
         "In a browser?",
         "Allow the site to use your camera, then reload the page.",
     ),
     (
-        "Others see \"Open Camera is paused\"?",
+        "Others see \"NJ-Camera is paused\"?",
         "Press Show me. If your webcam stopped, press Try again.",
     ),
 ];
@@ -54,7 +54,7 @@ const HELP: [(&str, [&str; 4]); 4] = [
             "Here, press Start camera.",
             "In OBS, under Sources, press +.",
             "Choose Video Capture Device.",
-            "As the device, pick Open Camera.",
+            "As the device, pick NJ-Camera.",
         ],
     ),
     (
@@ -62,7 +62,7 @@ const HELP: [(&str, [&str; 4]); 4] = [
         [
             "Here, press Start camera.",
             "Open User Settings, Voice & Video.",
-            "As the camera, pick Open Camera.",
+            "As the camera, pick NJ-Camera.",
             "Keep the camera on meanwhile.",
         ],
     ),
@@ -71,7 +71,7 @@ const HELP: [(&str, [&str; 4]); 4] = [
         [
             "Here, press Start camera.",
             "In Teams, open Settings, Devices.",
-            "In the Camera list, pick Open Camera.",
+            "In the Camera list, pick NJ-Camera.",
             "Keep the camera on meanwhile.",
         ],
     ),
@@ -80,7 +80,7 @@ const HELP: [(&str, [&str; 4]); 4] = [
         [
             "Here, press Start camera.",
             "Allow the site to use a camera.",
-            "In the site's list, pick Open Camera.",
+            "In the site's list, pick NJ-Camera.",
             "Not listed? Close it and open it.",
         ],
     ),
@@ -374,7 +374,7 @@ impl App {
                 steps(ui.painter(), at, theme::SHEET_WORDS, lines);
             }
             &[
-                "It is the same Open Camera in every program, all at once.",
+                "It is the same NJ-Camera in every program, all at once.",
                 REFUSE,
             ]
         };

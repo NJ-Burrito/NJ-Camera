@@ -137,7 +137,7 @@ pub struct Status {
     /// Camera picture size before turning.
     pub source: [f32; 2],
     pub on_air: bool,
-    /// Whether "Open Camera" is installed, and whether this Windows can run it.
+    /// Whether "NJ-Camera" is installed, and whether this Windows can run it.
     pub installed: bool,
     /// The camera every program shares is still to be installed, over an earlier one or not.
     pub needs_filter: bool,
@@ -214,7 +214,7 @@ impl Status {
             self.readers.join(", ")
         };
         format!(
-            "Open Camera {}\nWebcam: {webcam}\nSent: {sent}\nPrograms: {programs}\n\
+            "NJ-Camera {}\nWebcam: {webcam}\nSent: {sent}\nPrograms: {programs}\n\
              Dropped pictures: {}\nTime per picture: {:.1} ms\n",
             env!("CARGO_PKG_VERSION"),
             self.dropped,

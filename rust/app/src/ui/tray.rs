@@ -116,7 +116,7 @@ impl App {
             (true, true) => "Others see a paused card",
             (false, _) => "Camera off",
         };
-        theme::named(&r, "About Open Camera");
+        theme::named(&r, "About NJ-Camera");
         theme::detail(ui, r.id, state);
         let p = ui.painter();
         let (at, radius) = (place.center(), place.width() / 2.0 - 3.0);
@@ -146,7 +146,7 @@ impl App {
             Id::unique("signature"),
             Sense::click(),
         );
-        theme::named(&r, "Signature: who made Open Camera");
+        theme::named(&r, "Signature: who made NJ-Camera");
         let written = self.written(ui);
         self.signature.draw(ui.painter(), place, written);
         if r.hovered() {

@@ -9,8 +9,8 @@ use eframe::egui::{self, Align2, Id, Rect, Sense, Ui, pos2, vec2};
 
 /// What the control says: its words, the line under them, and whether it is on.
 pub fn seen(s: &Status) -> (&'static str, String, bool) {
-    // OBS stands in only where no "Open Camera" is installed, and only when chosen. An earlier
-    // Open Camera waiting for its update is not OBS.
+    // OBS stands in only where no "NJ-Camera" is installed, and only when chosen. An earlier
+    // NJ-Camera waiting for its update is not OBS.
     let words = if s.obs {
         "Camera on, through OBS"
     } else {
@@ -66,7 +66,7 @@ pub fn mark(s: &Status) -> Mark {
         on_air: s.on_air,
         hidden: s.hidden,
         badge,
-        tip: format!("Open Camera: {}", state(s)),
+        tip: format!("NJ-Camera: {}", state(s)),
     }
 }
 
@@ -291,10 +291,10 @@ impl App {
             "Install camera"
         };
         let what = if update {
-            "An earlier \"Open Camera\" is on this PC. Updating it lets all your apps see you \
+            "An earlier \"NJ-Camera\" is on this PC. Updating it lets all your apps see you \
              at once."
         } else {
-            "Other programs can only see you once \"Open Camera\" is added to this PC."
+            "Other programs can only see you once \"NJ-Camera\" is added to this PC."
         };
         // What has to be done first stands on its own.
         let body = if newer {

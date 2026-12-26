@@ -1,5 +1,5 @@
 //! Times the CPU path (`RgbFrame::apply`) on synthetic frames. Run with `--release`.
-use open_camera_effect_core::{EffectSettings, RgbFrame};
+use nj_camera_effect_core::{EffectSettings, RgbFrame};
 use std::{hint::black_box, time::Instant};
 
 fn main() {

@@ -63,7 +63,7 @@ pub struct Pipes {
 impl Pipes {
     pub fn new(device: &Device) -> Self {
         let module = device.create_shader_module(ShaderModuleDescriptor {
-            label: Some("open-camera"),
+            label: Some("nj-camera"),
             source: ShaderSource::Wgsl(include_str!("shaders.wgsl").into()),
         });
         let texture = |binding, dimension| BindGroupLayoutEntry {

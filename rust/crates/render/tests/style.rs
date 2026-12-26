@@ -2,17 +2,17 @@
 
 use std::{collections::HashSet, fmt::Write as _, path::PathBuf};
 
-use open_camera_effect_core::{
+use nj_camera_effect_core::{
     framing::Framing,
     pack2::{Stack, StackItem},
     picture::PictureSettings,
 };
-use open_camera_render::{Frame, Library, Renderer, Scene};
+use nj_camera_render::{Frame, Library, Renderer, Scene};
 
 const W: u32 = 1280;
 const H: u32 = 720;
 
-fn styles(library: &Library) -> Vec<&open_camera_effect_core::pack2::Effect> {
+fn styles(library: &Library) -> Vec<&nj_camera_effect_core::pack2::Effect> {
     library
         .effects()
         .iter()
@@ -254,6 +254,6 @@ fn a_broken_table_is_refused_when_loaded() {
     // A PNG that claims to be enormous is refused from its header.
     let mut png = b"\x89PNG\r\n\x1a\n\0\0\0\rIHDR".to_vec();
     png.extend([0, 1, 0, 0, 0, 1, 0, 0, 8, 6, 0, 0, 0]);
-    let error = open_camera_render::picture_size("big.PNG", &png).unwrap_err();
+    let error = nj_camera_render::picture_size("big.PNG", &png).unwrap_err();
     assert!(error.contains("larger than"), "{error}");
 }

@@ -2,14 +2,14 @@
 //! Ids given are timed at 1080p against "nothing worn", and nothing else is.
 use std::time::Instant;
 
-use open_camera_effect_core::{
+use nj_camera_effect_core::{
     EffectSettings, RgbFrame,
     framing::Framing,
     pack2::{Stack, StackItem},
     picture::PictureSettings,
 };
-use open_camera_face::{Face, Segmenter, Tracker};
-use open_camera_render::{Frame, Library, Renderer, Scene};
+use nj_camera_face::{Face, Segmenter, Tracker};
+use nj_camera_render::{Frame, Library, Renderer, Scene};
 
 const FRAMES: usize = 300;
 const WARMUP: usize = 30;

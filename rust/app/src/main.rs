@@ -17,7 +17,7 @@ mod ui;
 use eframe::egui;
 use engine::local::{Gpu, Local, Options};
 use engine::{Command, Engine, Mode};
-use open_camera_effect_core::EffectPack;
+use nj_camera_effect_core::EffectPack;
 use output::{NoOutput, ObsOutput, Output, VcamOutput};
 use std::path::PathBuf;
 use std::sync::Arc;
@@ -29,6 +29,16 @@ fn starter_pack() -> EffectPack {
 
 fn folder(variable: &str, below: &str) -> Option<PathBuf> {
     std::env::var_os(variable).map(|d| PathBuf::from(d).join(below))
+}
+
+/// The person's own folder in `parent`. It was called "Open Camera" until 0.8: one kept under
+/// that name is renamed once, and used where it is when it cannot be.
+fn own_folder(parent: PathBuf) -> PathBuf {
+    let (new, old) = (parent.join("NJ-Camera"), parent.join("Open Camera"));
+    if !new.exists() && old.is_dir() && std::fs::rename(&old, &new).is_err() {
+        return old;
+    }
+    new
 }
 
 fn main() -> eframe::Result {
@@ -45,21 +55,22 @@ fn main() -> eframe::Result {
         std::process::exit(code);
     }
     let dev = dev::Dev::from_args(std::env::args().skip(1));
-    log_crashes(if dev.demo {
-        folder("LOCALAPPDATA", "Open Camera/demo/crash.txt")
-    } else {
-        folder("APPDATA", "Open Camera/crash.txt")
-    });
     // One program at a time: a second start brings the running window forward.
     #[cfg(windows)]
     if !dev.unattended() && !first_instance(dev.demo, dev.away) {
         return Ok(());
     }
+    // Only now: an earlier version still running keeps its settings where it knows them.
+    log_crashes(if dev.demo {
+        folder("LOCALAPPDATA", "NJ-Camera/demo/crash.txt")
+    } else {
+        folder("APPDATA", "").map(|d| own_folder(d).join("crash.txt"))
+    });
     let mut viewport = egui::ViewportBuilder::default()
         .with_title(if dev.demo {
-            "Open Camera (demo)"
+            "NJ-Camera (demo)"
         } else {
-            "Open Camera"
+            "NJ-Camera"
         })
         .with_icon(icon())
         .with_decorations(false)
@@ -94,7 +105,7 @@ fn main() -> eframe::Result {
             // stacked effects) is a few thousand.
             wanted.required_limits.max_non_sampler_bindings = 1 << 16;
             eframe::wgpu::DeviceDescriptor {
-                memory_hints: match std::env::var("OPEN_CAMERA_BLOCKS")
+                memory_hints: match std::env::var("NJ_CAMERA_BLOCKS")
                     .ok()
                     .and_then(|v| v.parse().ok())
                 {
@@ -113,7 +124,7 @@ fn main() -> eframe::Result {
         });
     }
     eframe::run_native(
-        "Open Camera",
+        "NJ-Camera",
         options,
         Box::new(move |creation| Ok(Box::new(Shell::new(creation, dev)))),
     )
@@ -165,7 +176,7 @@ fn choose(demo: bool, camera_output: bool, ours: bool) -> Sends {
 
 /// The NJ icon for the window and the taskbar.
 fn icon() -> egui::IconData {
-    let image = image::load_from_memory(include_bytes!("../assets/open-camera.ico"))
+    let image = image::load_from_memory(include_bytes!("../assets/nj-camera.ico"))
         .expect("the built-in icon decodes")
         .to_rgba8();
     egui::IconData {
@@ -200,9 +211,9 @@ fn first_instance(demo: bool, quiet: bool) -> bool {
     let wide = |s: &str| s.encode_utf16().chain([0]).collect::<Vec<u16>>();
     // The demo counts apart, so it never touches the person's running program.
     let (name, title) = if demo {
-        (wide("Local\\OpenCameraDemo"), wide("Open Camera (demo)"))
+        (wide("Local\\OpenCameraDemo"), wide("NJ-Camera (demo)"))
     } else {
-        (wide("Local\\OpenCameraApp"), wide("Open Camera"))
+        (wide("Local\\OpenCameraApp"), wide("NJ-Camera"))
     };
     let start = std::time::Instant::now();
     loop {
@@ -240,6 +251,25 @@ fn first_instance(demo: bool, quiet: bool) -> bool {
     }
 }
 
+#[cfg(test)]
+mod folder_tests {
+    #[test]
+    fn what_was_kept_under_the_old_name_moves_once() {
+        let dir = std::env::current_exe()
+            .unwrap()
+            .with_file_name(format!("own-folder-{}", std::process::id()));
+        std::fs::create_dir_all(dir.join("Open Camera")).unwrap();
+        std::fs::write(dir.join("Open Camera/settings.json"), "{}").unwrap();
+        assert_eq!(super::own_folder(dir.clone()), dir.join("NJ-Camera"));
+        assert!(dir.join("NJ-Camera/settings.json").is_file());
+        // A later "Open Camera" folder is not ours to take: the new one is there.
+        std::fs::create_dir_all(dir.join("Open Camera")).unwrap();
+        assert_eq!(super::own_folder(dir.clone()), dir.join("NJ-Camera"));
+        assert!(dir.join("Open Camera").is_dir());
+        std::fs::remove_dir_all(&dir).unwrap();
+    }
+}
+
 #[cfg(all(test, windows))]
 mod instance_tests {
     use super::taken;
@@ -272,18 +302,20 @@ impl Shell {
         let demo_folder = dev
             .settings
             .clone()
-            .or_else(|| folder("LOCALAPPDATA", "Open Camera/demo"))
+            .or_else(|| folder("LOCALAPPDATA", "NJ-Camera/demo"))
             .unwrap_or_default();
         let path = if dev.demo {
             // A picture run writes nothing, unless it was given a folder of its own.
             (!dev.unattended() || dev.settings.is_some()).then(|| demo_folder.join("settings.json"))
         } else {
-            folder("APPDATA", "Open Camera/settings.json")
+            folder("APPDATA", "").map(|d| own_folder(d).join("settings.json"))
         };
         let photos = if dev.demo {
             demo_folder.join("photos")
         } else {
-            folder("USERPROFILE", "Pictures/Open Camera").unwrap_or_default()
+            folder("USERPROFILE", "Pictures")
+                .map(own_folder)
+                .unwrap_or_default()
         };
         let fresh = !path.as_ref().is_some_and(|p| p.exists());
         let (mut settings, warning) = path
@@ -295,7 +327,9 @@ impl Shell {
         let videos = if dev.demo {
             demo_folder.join("videos")
         } else {
-            folder("USERPROFILE", "Videos/Open Camera").unwrap_or_default()
+            folder("USERPROFILE", "Videos")
+                .map(own_folder)
+                .unwrap_or_default()
         };
         let pack = settings.pack.clone().unwrap_or_else(starter_pack);
         let ours = VcamOutput::default();
@@ -317,7 +351,7 @@ impl Shell {
         let state = creation
             .wgpu_render_state
             .as_ref()
-            .expect("Open Camera draws with wgpu");
+            .expect("NJ-Camera draws with wgpu");
         let gpu = Gpu {
             device: state.device.clone(),
             queue: state.queue.clone(),
@@ -407,7 +441,7 @@ mod camera_format_tests {
     #[test]
     fn bundled_effect_collection_is_valid_and_categorized() {
         let pack =
-            open_camera_effect_core::EffectPack::parse(include_str!("../assets/starter-pack.json"))
+            nj_camera_effect_core::EffectPack::parse(include_str!("../assets/starter-pack.json"))
                 .expect("bundled effect pack must parse");
         assert_eq!(pack.effects.len(), 23); // sabotage-ok: cycle 1 point 1 drops looks that look alike
         assert_eq!(

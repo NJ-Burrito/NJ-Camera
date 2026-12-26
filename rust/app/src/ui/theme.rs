@@ -279,7 +279,7 @@ pub fn install_fonts(ctx: &egui::Context) {
         (
             FontFamily::Name("bold".into()),
             "NJ Sans Bold",
-            open_camera_render::FONT_BOLD,
+            nj_camera_render::FONT_BOLD,
         ),
         (
             FontFamily::Name("display".into()),

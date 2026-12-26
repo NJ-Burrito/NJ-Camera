@@ -7,7 +7,7 @@ use crate::model::{Control, PRESETS, Piece, SHAPES, Words};
 use crate::output::{Fit, Format};
 use crate::settings::Settings;
 use eframe::egui::{self, Align2, Id, Rect, Role, Sense, Ui, WidgetInfo, pos2, vec2};
-use open_camera_effect_core::pack2::clean_text;
+use nj_camera_effect_core::pack2::clean_text;
 
 const ROW: f32 = 36.0;
 

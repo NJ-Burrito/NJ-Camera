@@ -1,7 +1,7 @@
 //! `probe <image>...`: what is found in each picture and how long it takes.
 use std::time::Instant;
 
-use open_camera_face::{Segmenter, Tracker};
+use nj_camera_face::{Segmenter, Tracker};
 
 fn main() -> Result<(), Box<dyn std::error::Error>> {
     {

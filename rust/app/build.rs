@@ -50,13 +50,13 @@ fn main() {
     }
 
     println!("cargo:rerun-if-changed=build.rs");
-    println!("cargo:rerun-if-changed=assets/open-camera.ico");
+    println!("cargo:rerun-if-changed=assets/nj-camera.ico");
     if std::env::var("CARGO_CFG_TARGET_OS").as_deref() == Ok("windows") {
         winresource::WindowsResource::new()
-            .set_icon("assets/open-camera.ico")
-            .set("ProductName", "Open Camera")
-            .set("FileDescription", "Open Camera")
-            .set("OriginalFilename", "Open Camera.exe")
+            .set_icon("assets/nj-camera.ico")
+            .set("ProductName", "NJ-Camera")
+            .set("FileDescription", "NJ-Camera")
+            .set("OriginalFilename", "NJ-Camera.exe")
             .set("LegalCopyright", "Nader Alzghoul. MIT licence.")
             .compile()
             .expect("the Windows resource compiler runs");

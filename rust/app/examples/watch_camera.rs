@@ -1,4 +1,4 @@
-//! A second program's view of "Open Camera" (and nothing else), for timing: one line for
+//! A second program's view of "NJ-Camera" (and nothing else), for timing: one line for
 //! every picture, saying when it arrived and whether it is the calm still.
 //!
 //! `watch_camera SECONDS FILE`
@@ -47,7 +47,7 @@ fn main() -> Result<(), Box<dyn std::error::Error>> {
                         &mut text,
                         &mut length,
                     )?;
-                    if text.to_string()? == "Open Camera (Windows Virtual Camera)" {
+                    if text.to_string()? == "NJ-Camera (Windows Virtual Camera)" {
                         found = Some(device);
                     }
                     CoTaskMemFree(Some(text.0.cast()));
@@ -58,7 +58,7 @@ fn main() -> Result<(), Box<dyn std::error::Error>> {
                 break found;
             }
             if start.elapsed().as_secs() >= seconds {
-                return Err("Open Camera is not listed".into());
+                return Err("NJ-Camera is not listed".into());
             }
             std::thread::sleep(std::time::Duration::from_millis(200));
         };

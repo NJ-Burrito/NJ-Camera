@@ -1,5 +1,5 @@
 use image::{Rgb, RgbImage};
-use open_camera_effect_core::{EffectSettings, RgbFrame};
+use nj_camera_effect_core::{EffectSettings, RgbFrame};
 use std::{fs, path::PathBuf};
 
 const WIDTH: u32 = 320;

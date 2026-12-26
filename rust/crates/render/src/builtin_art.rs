@@ -1,4 +1,4 @@
-//! The original art drawn for Open Camera, embedded in the program.
+//! The original art drawn for NJ-Camera, embedded in the program.
 
 pub const ART: &[(&str, &str)] = &[
     ("antlers.svg", include_str!("../art/antlers.svg")),

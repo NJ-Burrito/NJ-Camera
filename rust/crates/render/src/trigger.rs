@@ -1,6 +1,6 @@
 //! When a particle layer's trigger is on, one face at a time.
 
-use open_camera_effect_core::pack2::Trigger;
+use nj_camera_effect_core::pack2::Trigger;
 
 #[derive(Clone, Copy, Debug, Default)]
 pub struct Follow {
@@ -82,7 +82,7 @@ impl Follow {
 mod tests {
     use super::*;
     use crate::scene::Head;
-    use open_camera_face::{Face, mesh::CANONICAL};
+    use nj_camera_face::{Face, mesh::CANONICAL};
 
     const DT: f32 = 1.0 / 30.0;
 

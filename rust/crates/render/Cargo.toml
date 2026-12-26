@@ -1,13 +1,13 @@
 [package]
-name = "open-camera-render"
+name = "nj-camera-render"
 version = "0.1.0"
 edition.workspace = true
 rust-version.workspace = true
 license.workspace = true
 
 [dependencies]
-open-camera-effect-core = { path = "../effect-core" }
-open-camera-face = { path = "../face" }
+nj-camera-effect-core = { path = "../effect-core" }
+nj-camera-face = { path = "../face" }
 # The wgpu that eframe 0.38's wgpu backend uses, so the app can share its device.
 wgpu = "30.0"
 pollster = "1.0"

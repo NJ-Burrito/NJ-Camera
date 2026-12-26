@@ -1,7 +1,7 @@
 //! Makes a still face do what an effect waits for. Shared by the gates and the pose sheets.
 
-use open_camera_effect_core::pack2::{Effect, Layer, Trigger};
-use open_camera_face::Face;
+use nj_camera_effect_core::pack2::{Effect, Layer, Trigger};
+use nj_camera_face::Face;
 
 /// The face at rest under an id of its own, so that nothing is remembered of it.
 pub fn rest(face: &Face, id: u32) -> Face {

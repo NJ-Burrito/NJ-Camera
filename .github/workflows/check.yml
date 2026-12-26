@@ -15,8 +15,10 @@ jobs:
       - run: cargo clippy --workspace --all-targets -- -D warnings
       # The drawing tests need a graphics card, which this machine does not have: they are run
       # before a release on a real PC.
-      - run: cargo test -p open-camera-effect-core -p vcam-source -p vcam-dshow
+      - run: cargo test -p nj-camera-effect-core -p vcam-source -p vcam-dshow
       - run: cargo build --release -p vcam-source
       - run: cargo build --release -p vcam-dshow
       - run: cargo build --release -p vcam-dshow --target i686-pc-windows-msvc
       - run: cargo build --release -p camera-workbench
+      - uses: actions/upload-artifact@v4
+        with: { name: NJ-Camera, path: rust/target/release/camera-workbench.exe, retention-days: 14 }

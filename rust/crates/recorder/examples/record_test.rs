@@ -3,7 +3,7 @@
 
 use std::time::{Duration, Instant};
 
-use open_camera_recorder::*;
+use nj_camera_recorder::*;
 use windows::Win32::Foundation::FILETIME;
 use windows::Win32::System::Threading::{
     GetCurrentProcess, GetCurrentThread, GetProcessTimes, GetThreadTimes,

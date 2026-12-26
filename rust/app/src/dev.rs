@@ -59,7 +59,7 @@ pub struct Dev {
     enhance_after_start: bool,
     /// Press Photo late enough for its words to be in the picture.
     photo_late: bool,
-    /// Send the demo to the real "Open Camera", to prove the whole chain.
+    /// Send the demo to the real "NJ-Camera", to prove the whole chain.
     pub camera_output: bool,
     /// Width, height and speed of the demo camera.
     pub mode: Option<[u32; 3]>,

@@ -1,4 +1,4 @@
-//! "Open Camera" as a DirectShow capture filter. It runs inside each program that
+//! "NJ-Camera" as a DirectShow capture filter. It runs inside each program that
 //! reads it, so any number of programs can read at once, each in its own size and
 //! rate. It only reads the frames the app publishes; no service is involved.
 #![cfg(windows)]

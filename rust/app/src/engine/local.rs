@@ -1,5 +1,5 @@
 //! The engine: a worker thread takes the newest scene and camera frame, a second thread finds the
-//! face, and `open_camera_render` draws on the same graphics device as the window. The
+//! face, and `nj_camera_render` draws on the same graphics device as the window. The
 //! interface never waits for any of it.
 
 use super::demo::{self, Demo};
@@ -15,14 +15,14 @@ use crate::output::{Fit, Format, InUse, Output, Reader};
 use crate::own::{self, Own, Wear};
 use eframe::egui::{self, ColorImage, TextureHandle, TextureId, TextureOptions, pos2};
 use eframe::egui_wgpu::{self, wgpu};
-use open_camera_effect_core::{
+use nj_camera_effect_core::{
     EffectPack, RgbFrame,
     framing::{AspectRatio, FitMode, Framing as CoreFraming},
     pack2::{self, Effect, Layer, Trigger},
     picture::{Control as CoreControl, PictureSettings},
 };
-use open_camera_face::{Face, Mask, Segmenter, Tracker};
-use open_camera_render::{Frame, Library, Renderer, Scene as RenderScene, SharedFrame};
+use nj_camera_face::{Face, Mask, Segmenter, Tracker};
+use nj_camera_render::{Frame, Library, Renderer, Scene as RenderScene, SharedFrame};
 use std::collections::{BTreeSet, HashMap, HashSet};
 use std::path::Path;
 use std::sync::{
@@ -410,7 +410,7 @@ impl Canvas {
         };
         renderer
             .render(library, &frame, scene)
-            .map_err(|e| format!("The picture could not be drawn ({e}). Restart Open Camera."))?;
+            .map_err(|e| format!("The picture could not be drawn ({e}). Restart NJ-Camera."))?;
         Ok(renderer)
     }
 
@@ -581,7 +581,7 @@ fn predict(before: Option<&Tracked>, last: &Tracked, seconds: f64) -> Vec<Face> 
 
 /// A model that is loaded when first asked for and dropped when left alone.
 struct Kept<T> {
-    model: Option<Result<T, open_camera_face::Error>>,
+    model: Option<Result<T, nj_camera_face::Error>>,
     used: Instant,
 }
 
@@ -595,8 +595,8 @@ impl<T> Kept<T> {
 
     fn get(
         &mut self,
-        load: fn() -> Result<T, open_camera_face::Error>,
-    ) -> &mut Result<T, open_camera_face::Error> {
+        load: fn() -> Result<T, nj_camera_face::Error>,
+    ) -> &mut Result<T, nj_camera_face::Error> {
         self.used = Instant::now();
         self.model.get_or_insert_with(load)
     }
@@ -3097,7 +3097,7 @@ pub(crate) mod tests {
         let output = Box::<crate::output::NoOutput>::default();
         let mut worker = Worker::new(options(output), &pack(), Arc::default(), Default::default());
         worker.handle(Command::Start);
-        let path = folder.join("Open Camera 2026-12-24 09.07.png");
+        let path = folder.join("NJ-Camera 2026-12-24 09.07.png");
         worker.handle(Command::Photo(path.clone()));
         let end = Instant::now() + Duration::from_secs(10);
         while worker.status.photo.is_none() {
@@ -3108,7 +3108,7 @@ pub(crate) mod tests {
         assert!(path.exists());
         assert_eq!(
             worker.status.note.as_deref(),
-            Some("Photo saved: Open Camera 2026-12-24 09.07.png")
+            Some("Photo saved: NJ-Camera 2026-12-24 09.07.png")
         );
     }
 

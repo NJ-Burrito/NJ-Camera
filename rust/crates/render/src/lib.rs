@@ -1,8 +1,8 @@
-//! GPU rendering of Open Camera's effects: frame, faces and a stack in; a picture out.
+//! GPU rendering of NJ-Camera's effects: frame, faces and a stack in; a picture out.
 //!
 //! ```no_run
-//! # use open_camera_render::*;
-//! # use open_camera_effect_core::{framing::Framing, pack2::{Stack, StackItem}, picture::PictureSettings};
+//! # use nj_camera_render::*;
+//! # use nj_camera_effect_core::{framing::Framing, pack2::{Stack, StackItem}, picture::PictureSettings};
 //! # let rgb = vec![0; 640 * 480 * 3];
 //! let library = Library::builtin();
 //! let mut renderer = Renderer::headless()?;
@@ -50,6 +50,6 @@ pub fn picture_size(name: &str, data: &[u8]) -> Result<(u32, u32), String> {
     }
     Ok((art.width, art.height))
 }
-pub use open_camera_face::{Face, Mask};
+pub use nj_camera_face::{Face, Mask};
 /// The graphics library the textures belong to.
 pub use wgpu;

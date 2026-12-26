@@ -3,13 +3,13 @@
 
 mod acting;
 
-use open_camera_effect_core::{
+use nj_camera_effect_core::{
     framing::Framing,
     pack2::{Layer, Stack, StackItem},
     picture::PictureSettings,
 };
-use open_camera_face::{Segmenter, Tracker};
-use open_camera_render::{Frame, Library, Renderer, Scene};
+use nj_camera_face::{Segmenter, Tracker};
+use nj_camera_render::{Frame, Library, Renderer, Scene};
 
 /// Landmarks round each eye and the mouth: the two corners, the top and the bottom.
 const PARTS: [[usize; 4]; 3] = [[33, 133, 159, 145], [362, 263, 386, 374], [61, 291, 0, 17]];
@@ -66,7 +66,7 @@ fn particles_leave_the_eyes_and_the_mouth_clear() {
         next_id += 1;
         let rest = [acting::rest(&face, next_id)];
         let act = [acting::act(&face, effect, next_id)];
-        let mut shot = |stack: &Stack, faces: &[open_camera_face::Face], time: f64| {
+        let mut shot = |stack: &Stack, faces: &[nj_camera_face::Face], time: f64| {
             let scene = Scene {
                 faces,
                 mask: Some(&mask),

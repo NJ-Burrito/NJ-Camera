@@ -1,13 +1,13 @@
 //! The physical camera, on its own thread. Never used with `--demo`.
 
 use super::Mode;
+use nj_camera_effect_core::RgbFrame;
 use nokhwa::{
     Camera, FormatDecoder,
     pixel_format::RgbFormat,
     query,
     utils::{ApiBackend, CameraFormat, CameraIndex, RequestedFormat, RequestedFormatType},
 };
-use open_camera_effect_core::RgbFrame;
 use std::path::{Path, PathBuf};
 use std::sync::{
     Arc, Mutex,
@@ -34,7 +34,7 @@ pub fn list() -> Result<Vec<(String, CameraIndex, String)>, String> {
 
 /// Our own output cameras are never offered as an input: the app would film itself.
 fn is_our_own(name: &str) -> bool {
-    name.starts_with(vcam_host::NAME)
+    name.starts_with(vcam_host::NAME) || name.starts_with(vcam_host::OLD_NAME)
 }
 
 #[derive(Default)]
@@ -253,8 +253,9 @@ mod tests {
 
     #[test]
     fn our_own_cameras_are_not_inputs_but_others_are() {
-        assert!(is_our_own("Open Camera (Windows Virtual Camera)"));
-        assert!(is_our_own("Open Camera 3 (Windows Virtual Camera)"));
+        assert!(is_our_own("NJ-Camera (Windows Virtual Camera)"));
+        assert!(is_our_own("NJ-Camera 3 (Windows Virtual Camera)"));
+        assert!(is_our_own("Open Camera"));
         assert!(!is_our_own("Snap Camera"));
         assert!(!is_our_own("Fantech Luminous C30"));
     }

@@ -1,4 +1,4 @@
-//! "Open Camera" media source, loaded by the Windows Camera Frame Server, plus the
+//! "NJ-Camera" media source, loaded by the Windows Camera Frame Server, plus the
 //! frame format and shared-memory protocol it shares with `vcam-host`.
 #![cfg_attr(
     not(test),

@@ -1,11 +1,11 @@
 //! `sheet <out.png> <photo> [effect-id...]`: every effect on the faces of one photo.
-use open_camera_effect_core::{
+use nj_camera_effect_core::{
     framing::Framing,
     pack2::{Layer, Stack, StackItem},
     picture::PictureSettings,
 };
-use open_camera_face::{Segmenter, Tracker};
-use open_camera_render::{Frame, Library, Renderer, Scene};
+use nj_camera_face::{Segmenter, Tracker};
+use nj_camera_render::{Frame, Library, Renderer, Scene};
 
 const TILE: (u32, u32) = (360, 450);
 const COLUMNS: u32 = 6;

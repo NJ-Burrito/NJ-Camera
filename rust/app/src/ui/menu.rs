@@ -106,11 +106,11 @@ impl App {
             ("Status", None),
             ("Mini window", None),
             (
-                "Start camera when Open Camera opens",
+                "Start camera when NJ-Camera opens",
                 Some(self.settings.start_on_launch),
             ),
             ("Setup question", None),
-            ("About Open Camera", None),
+            ("About NJ-Camera", None),
         ];
         let corner = button.rect.right_bottom() + vec2(0.0, 6.0);
         let (chosen, close) = list(ui, "top", corner, Align2::RIGHT_TOP, 320.0, None, &rows);

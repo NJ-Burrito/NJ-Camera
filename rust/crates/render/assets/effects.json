@@ -1,8 +1,8 @@
 {
  "format_version": 2,
- "id": "open-camera-effects",
- "name": "Open Camera effects",
- "author": "Open Camera",
+ "id": "nj-camera-effects",
+ "name": "NJ-Camera effects",
+ "author": "NJ-Camera",
  "effects": [
   {
    "id": "round-glasses",

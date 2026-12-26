@@ -86,7 +86,7 @@ pub struct Real {
 #[cfg(windows)]
 mod real {
     use super::*;
-    use open_camera_recorder as crate_;
+    use nj_camera_recorder as crate_;
 
     fn theirs(m: &Microphone) -> crate_::Microphone {
         crate_::Microphone {
@@ -202,7 +202,7 @@ impl Studio for StandIn {
         let mut file = std::fs::File::create(&settings.path).map_err(|e| e.to_string())?;
         writeln!(
             file,
-            "Open Camera demo: {}x{} at {} fps. Not a video.",
+            "NJ-Camera demo: {}x{} at {} fps. Not a video.",
             settings.width, settings.height, settings.fps
         )
         .map_err(|e| e.to_string())?;
@@ -280,7 +280,13 @@ impl Recorder for Take {
     }
 }
 
-/// "Open Camera 2026-12-23 14.05.mp4", with a number when that minute already has one.
+/// The name of a take without the program's own, which was "Open Camera" until 0.8.
+pub fn short(name: &str) -> Option<&str> {
+    name.strip_prefix("NJ-Camera ")
+        .or_else(|| name.strip_prefix("Open Camera "))
+}
+
+/// "NJ-Camera 2026-12-23 14.05.mp4", with a number when that minute already has one.
 pub fn file_name(folder: &std::path::Path, now: [u16; 5]) -> PathBuf {
     named(folder, now, "mp4")
 }
@@ -295,7 +301,7 @@ fn named(
     [year, month, day, hour, minute]: [u16; 5],
     kind: &str,
 ) -> PathBuf {
-    let stem = format!("Open Camera {year}-{month:02}-{day:02} {hour:02}.{minute:02}");
+    let stem = format!("NJ-Camera {year}-{month:02}-{day:02} {hour:02}.{minute:02}");
     let mut path = folder.join(format!("{stem}.{kind}"));
     let mut n = 2;
     while path.exists() {
@@ -324,10 +330,10 @@ mod tests {
         let dir = folder().join(format!("photo-names-{}", std::process::id()));
         std::fs::create_dir_all(&dir).unwrap();
         let first = photo_name(&dir, [2026, 12, 24, 9, 7]);
-        assert!(first.ends_with("Open Camera 2026-12-24 09.07.png"));
+        assert!(first.ends_with("NJ-Camera 2026-12-24 09.07.png"));
         std::fs::write(&first, b"x").unwrap();
         let second = photo_name(&dir, [2026, 12, 24, 9, 7]);
-        assert!(second.ends_with("Open Camera 2026-12-24 09.07 (2).png"));
+        assert!(second.ends_with("NJ-Camera 2026-12-24 09.07 (2).png"));
         std::fs::remove_dir_all(dir).unwrap();
     }
 
@@ -336,10 +342,10 @@ mod tests {
         let dir = folder().join("names");
         std::fs::create_dir_all(&dir).unwrap();
         let first = file_name(&dir, [2026, 12, 23, 14, 5]);
-        assert!(first.ends_with("Open Camera 2026-12-23 14.05.mp4"));
+        assert!(first.ends_with("NJ-Camera 2026-12-23 14.05.mp4"));
         std::fs::write(&first, "x").unwrap();
         let second = file_name(&dir, [2026, 12, 23, 14, 5]);
-        assert!(second.ends_with("Open Camera 2026-12-23 14.05 (2).mp4"));
+        assert!(second.ends_with("NJ-Camera 2026-12-23 14.05 (2).mp4"));
         std::fs::remove_dir_all(dir).unwrap();
     }
 

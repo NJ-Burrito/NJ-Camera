@@ -14,7 +14,7 @@ use windows::Win32::System::Threading::{
 use windows_core::{HSTRING, PCWSTR, PWSTR};
 use windows_registry::LOCAL_MACHINE;
 
-const FILES: [&str; 2] = ["vcam_dshow64.dll", "vcam_dshow32.dll"];
+pub(crate) const FILES: [&str; 2] = ["vcam_dshow64.dll", "vcam_dshow32.dll"];
 /// Where a trial registration lives, beside an installed one.
 const TRIAL: &str = "dshow-trial";
 
@@ -226,12 +226,12 @@ fn install_into(folder: &Path, sources: [&Path; 2], name: &str) -> Result<(), St
     Ok(())
 }
 
-/// Installs the filter as "Open Camera". Needs administrator.
+/// Installs the filter as "NJ-Camera". Needs administrator.
 pub fn install_filter(dll64: &Path, dll32: &Path) -> Result<(), String> {
     install_into(&folder()?, [dll64, dll32], NAME)
 }
 
-/// The same beside the installed camera, under the name "Open Camera TEST".
+/// The same beside the installed camera, under the name "NJ-Camera TEST".
 pub fn install_filter_trial(dll64: &Path, dll32: &Path) -> Result<(), String> {
     install_into(
         &folder()?.join(TRIAL),

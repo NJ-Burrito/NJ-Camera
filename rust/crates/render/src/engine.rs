@@ -7,13 +7,13 @@ use std::{
     sync::{Arc, Mutex, PoisonError},
 };
 
-use open_camera_effect_core::{
+use nj_camera_effect_core::{
     cube::Cube,
     framing::{Framing, FramingError, Mapping},
     pack2::{Anchor, Blend, Layer, Origin, Stack, StackItem, StyleKind, Trigger},
     picture::{PictureAuto, PictureSettings, PictureValues},
 };
-use open_camera_face::{Face, Mask};
+use nj_camera_face::{Face, Mask};
 
 use crate::{
     art,
@@ -1813,7 +1813,7 @@ fn mirror_context(context: &mut Context, width: f32) {
         for p in &mut head.points {
             p[0] = width - p[0];
         }
-        head.frame = open_camera_face::head_frame(&head.points, mirrored);
+        head.frame = nj_camera_face::head_frame(&head.points, mirrored);
     }
 }
 

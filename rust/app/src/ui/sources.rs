@@ -277,7 +277,7 @@ impl App {
         let name = if status.obs {
             "OBS Virtual Camera"
         } else {
-            "Open Camera"
+            "NJ-Camera"
         };
         let sending = match status.sent {
             _ if !status.on_air => "Off".to_string(),
@@ -336,7 +336,7 @@ impl App {
                 if status.obs {
                     "OBS cannot say which app is using it. In your app, pick OBS Virtual Camera."
                 } else {
-                    "No app is using it. In your call or recording app, pick Open Camera."
+                    "No app is using it. In your call or recording app, pick NJ-Camera."
                 },
             );
             return;

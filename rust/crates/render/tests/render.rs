@@ -2,13 +2,13 @@
 
 mod acting;
 
-use open_camera_effect_core::{
+use nj_camera_effect_core::{
     EffectPack, EffectSettings, RgbFrame,
     framing::{AspectRatio, FitMode, Framing},
     pack2::{Stack, StackItem},
     picture::{Control, PictureSettings},
 };
-use open_camera_render::{Face, Frame, Library, Mask, Renderer, Scene, SharedFrame};
+use nj_camera_render::{Face, Frame, Library, Mask, Renderer, Scene, SharedFrame};
 
 const W: u32 = 192;
 const H: u32 = 108;
@@ -228,7 +228,7 @@ fn crop_and_custom_sizes_reach_the_output() {
 
 /// A face made from the canonical mesh, filling the middle of a frame.
 fn front_face(cx: f32, cy: f32, px_per_cm: f32) -> Face {
-    let points = open_camera_face::mesh::CANONICAL
+    let points = nj_camera_face::mesh::CANONICAL
         .positions
         .iter()
         .map(|p| {

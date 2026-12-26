@@ -3,7 +3,7 @@
 
 use super::{EffectInfo, Group, ParamSpec};
 use crate::model::Piece;
-use open_camera_effect_core::{EffectPack, EffectSettings, RgbFrame};
+use nj_camera_effect_core::{EffectPack, EffectSettings, RgbFrame};
 
 type P = [f32; 2];
 type Rgb = [u8; 3];

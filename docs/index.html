@@ -2,76 +2,59 @@
 <html lang="en">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Open Camera: free webcam effects for Windows</title>
-<meta name="description" content="Open Camera is a free, open-source webcam effects app for Windows: 253 effects, several at once, in the apps that let you choose a camera. Your picture stays on your PC.">
-<link rel="canonical" href="https://nj-burrito.github.io/Open-Camera/">
+<title>NJ-Camera: free webcam effects for Windows</title>
+<meta name="description" content="NJ-Camera is a free, open-source webcam effects app for Windows: 253 effects, several at once, in the apps that let you choose a camera. Your picture stays on your PC.">
+<link rel="canonical" href="https://nj-burrito.github.io/NJ-Camera/">
 <link rel="icon" href="icon.svg" type="image/svg+xml">
-<meta property="og:type" content="website"><meta property="og:title" content="Open Camera: free webcam effects for Windows">
+<meta property="og:type" content="website"><meta property="og:title" content="NJ-Camera: free webcam effects for Windows">
 <meta property="og:description" content="253 effects, several at once. Free and open source. Your picture stays on your PC.">
-<meta property="og:url" content="https://nj-burrito.github.io/Open-Camera/"><meta property="og:image" content="https://nj-burrito.github.io/Open-Camera/og.png">
-<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="A teal webcam on a monitor, wearing a top hat, round glasses and a moustache.">
+<meta property="og:url" content="https://nj-burrito.github.io/NJ-Camera/"><meta property="og:image" content="https://nj-burrito.github.io/NJ-Camera/og.jpg">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="A small teal webcam on a monitor in evening light, wearing a top hat, round glasses and a moustache.">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preload" href="fonts/NJSans[wght].woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="scene/hero.webp" as="image" fetchpriority="high">
 <link rel="stylesheet" href="room.css">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","@id":"https://nj-burrito.github.io/Open-Camera/#app","name":"Open Camera","url":"https://nj-burrito.github.io/Open-Camera/","description":"Open Camera is a free, open-source webcam effects app for Windows with 253 effects.","applicationCategory":"MultimediaApplication","operatingSystem":"Windows","softwareVersion":"0.7.0","dateModified":"2026-12-25","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"license":"https://opensource.org/licenses/MIT","downloadUrl":"https://github.com/NJ-Burrito/Open-Camera/releases/latest","author":{"@type":"Person","name":"Nader Alzghoul","url":"https://nj-burrito.github.io/"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","@id":"https://nj-burrito.github.io/NJ-Camera/#app","name":"NJ-Camera","alternateName":"Open Camera","url":"https://nj-burrito.github.io/NJ-Camera/","description":"NJ-Camera is a free, open-source webcam effects app for Windows with 253 effects.","applicationCategory":"MultimediaApplication","operatingSystem":"Windows","softwareVersion":"0.8.0","dateModified":"2026-12-26","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"license":"https://opensource.org/licenses/MIT","downloadUrl":"https://github.com/NJ-Burrito/NJ-Camera/releases/latest","author":{"@type":"Person","name":"Nader Alzghoul","url":"https://nj-burrito.github.io/"}}</script>
 </head>
 <body>
-<nav aria-label="Main"><a class="name" href="#top">Open Camera</a><a href="#door">Privacy</a><a href="#app">The app</a><a href="#start">Start</a><a href="https://github.com/NJ-Burrito/Open-Camera">GitHub</a></nav>
-<main>
-<section class="desk" id="top">
-  <div class="say"><h1>Dress up your webcam</h1><p>Open Camera is a free, open-source app for Windows. It adds hats, glasses, rooms and light to your picture, live, for calls, streams and recordings.</p>
-    <p class="do"><a class="go" href="https://github.com/NJ-Burrito/Open-Camera/releases/latest">Download for Windows</a><a href="https://github.com/NJ-Burrito/Open-Camera">Read the code</a></p></div>
-  <div class="stage">
-    <div class="cam" id="cam">
-      <svg viewBox="0 0 640 400" role="img" aria-label="A teal webcam with two lenses for eyes">
-        <path d="M250 300h140l26 100H224z" fill="#1D423E"/><path d="M236 352h168v14H236z" fill="#163430"/>
-        <rect x="60" y="80" width="520" height="236" rx="118" fill="#2C5F5A"/><path d="M178 80h284a118 118 0 0 1 116 98q-60-62-150-62H212q-90 0-150 62A118 118 0 0 1 178 80z" fill="#3D7F7A"/>
-        <rect class="ring" x="69" y="89" width="502" height="218" rx="109" fill="none" stroke="#F2A93B" stroke-width="7"/>
-        <g class="eye"><circle cx="200" cy="198" r="74" fill="#0E1716"/><circle cx="200" cy="198" r="54" fill="#1B2B3B"/></g>
-        <g class="eye"><circle cx="440" cy="198" r="74" fill="#0E1716"/><circle cx="440" cy="198" r="54" fill="#1B2B3B"/></g>
-        
-        <path class="smile" d="M288 262q32 22 64 0" fill="none" stroke="#0E1716" stroke-width="8" stroke-linecap="round"/>
-      </svg>
-      <img class="wear hat" data-hat alt="" src="art/top-hat.svg"><img class="wear glass" data-glass alt="" src="art/round-glasses.svg"><img class="wear lip" data-lip alt="" src="art/moustache.svg">
-      <svg class="eyes" viewBox="0 0 640 400" aria-hidden="true"><g class="look"><circle cx="200" cy="198" r="33" fill="#060A0D"/><circle cx="188" cy="184" r="11" fill="#fff"/><circle cx="213" cy="212" r="5" fill="#9FC4E8"/></g><g class="look"><circle cx="440" cy="198" r="33" fill="#060A0D"/><circle cx="428" cy="184" r="11" fill="#fff"/><circle cx="453" cy="212" r="5" fill="#9FC4E8"/></g><g class="lid" fill="#2C5F5A"><circle cx="200" cy="198" r="76"/><circle cx="440" cy="198" r="76"/><path d="M140 204q60 30 120 0M380 204q60 30 120 0" fill="none" stroke="#0E1716" stroke-width="8" stroke-linecap="round"/></g></svg>
-      <svg class="card" viewBox="0 0 320 200" aria-hidden="true"><rect width="320" height="200" rx="10" fill="#1B2A38"/><circle cx="160" cy="80" r="34" fill="none" stroke="#C9D3DC" stroke-width="4"/><text x="160" y="152" text-anchor="middle" fill="#fff" font-family="Sans" font-weight="600" font-size="22">Open Camera is paused</text></svg>
-    </div>
-    <div class="monitor" aria-hidden="true"></div>
-  </div>
+<header><a class="name" href="#top"><img src="icon.svg" width="38" height="38" alt=""><span>NJ-Camera<small>by Nader Alzghoul</small></span></a>
+<nav aria-label="Main"><a href="#door">Hide me</a><a href="#app">The app</a><a href="#start">Start</a><a href="https://github.com/NJ-Burrito/NJ-Camera">GitHub</a><a class="go" href="https://github.com/NJ-Burrito/NJ-Camera/releases/latest">Download</a></nav></header>
+<main id="top">
+<section class="scene hero" aria-label="A webcam you can dress up">
+  <div class="view" id="cam"><img class="art" src="scene/hero.webp" width="1672" height="941" alt="A small teal webcam with two round lenses for eyes, sitting on a monitor in evening light">
+    <img class="lay" data-glass alt="" src="scene/round.webp"><img class="lay look" src="scene/pupils.webp" alt=""><img class="lay" data-hat alt="" src="scene/tophat.webp"><img class="lay" data-lip alt="" src="scene/mo.webp"></div>
+  <div class="say"><h1>Dress up your webcam</h1><p>Hats, glasses, rooms and light on your picture, live. A free app for Windows, for calls, streams and recordings.</p>
+    <p class="do"><a class="go" href="https://github.com/NJ-Burrito/NJ-Camera/releases/latest">Download for Windows</a><nj-signature></nj-signature></p></div>
   <div class="shelf" role="group" aria-label="Things to put on the webcam">
-    <button data-put="hat" data-src="top-hat" aria-pressed="true"><img src="art/top-hat.svg" alt=""><span>Top hat</span></button>
-    <button data-put="hat" data-src="wizard-hat" aria-pressed="false"><img src="art/wizard-hat.svg" alt=""><span>Wizard hat</span></button>
-    <button data-put="hat" data-src="crown" aria-pressed="false"><img src="art/crown.svg" alt=""><span>Crown</span></button>
-    <button data-put="hat" data-src="bunny-ears" aria-pressed="false"><img src="art/bunny-ears.svg" alt=""><span>Bunny ears</span></button>
-    <button data-put="glass" data-src="round-glasses" aria-pressed="true"><img src="art/round-glasses.svg" alt=""><span>Round glasses</span></button>
-    <button data-put="glass" data-src="heart-glasses" aria-pressed="false"><img src="art/heart-glasses.svg" alt=""><span>Heart glasses</span></button>
-    <button data-put="glass" data-src="star-glasses" aria-pressed="false"><img src="art/star-glasses.svg" alt=""><span>Star glasses</span></button>
-    <button data-put="lip" data-src="moustache" aria-pressed="true"><img src="art/moustache.svg" alt=""><span>Moustache</span></button>
+<button data-put="hat" data-src="tophat" aria-pressed="true"><img src="scene/t-tophat.webp" width="120" height="90" alt=""><span>Top hat</span></button>
+<button data-put="hat" data-src="wizard" aria-pressed="false"><img src="scene/t-wizard.webp" width="120" height="90" alt=""><span>Wizard hat</span></button>
+<button data-put="hat" data-src="crown" aria-pressed="false"><img src="scene/t-crown.webp" width="120" height="90" alt=""><span>Crown</span></button>
+<button data-put="hat" data-src="bunny" aria-pressed="false"><img src="scene/t-bunny.webp" width="120" height="90" alt=""><span>Bunny ears</span></button>
+<button data-put="glass" data-src="round" aria-pressed="true"><img src="scene/t-round.webp" width="120" height="90" alt=""><span>Round glasses</span></button>
+<button data-put="glass" data-src="heart" aria-pressed="false"><img src="scene/t-heart.webp" width="120" height="90" alt=""><span>Heart glasses</span></button>
+<button data-put="glass" data-src="star" aria-pressed="false"><img src="scene/t-star.webp" width="120" height="90" alt=""><span>Star glasses</span></button>
+<button data-put="lip" data-src="mo" aria-pressed="true"><img src="scene/t-mo.webp" width="120" height="90" alt=""><span>Moustache</span></button>
   </div>
 </section>
 
-<section class="door" id="door">
-  <div><h2>Somebody at the door?</h2><p>Press <b>Hide me</b>. Everyone in the call sees a card instead of you, until you press <b>Show me</b>.</p>
-  <p>The app also lists which programs are taking its picture right now.</p>
-  <button class="bell" id="bell" aria-pressed="false"><span></span>Ring the bell</button></div>
-  <div class="call" aria-hidden="true"><div class="tile me"><img src="art/tile.webp" alt=""><i></i><svg viewBox="0 0 320 180"><rect width="320" height="180" fill="#1B2A38"/><circle cx="160" cy="76" r="26" fill="none" stroke="#C9D3DC" stroke-width="3"/><text x="160" y="132" text-anchor="middle" fill="#fff" font-family="Sans" font-weight="600" font-size="15">Open Camera is paused</text></svg><b>You</b></div></div>
-</section>
+<section class="scene ward" aria-labelledby="hw"><div class="view"><img class="art" src="scene/wardrobe.webp" width="1672" height="941" loading="lazy" alt="Wooden shelves with a top hat, a wizard hat, a crown, bunny ears and two pairs of glasses around the webcam"></div>
+  <div class="bar"><h2 id="hw">253 effects on the shelves</h2><p>Search them, wear several at once and set how strong each one is. Your own LUTs and PNG files go beside them.</p></div></section>
 
-<section class="app" id="app">
-  <h2>This is the whole app</h2>
-  <figure><img src="shots/main.png" width="1280" height="800" alt="The Open Camera window: the live picture, worn effects in a row below it, and the Add effect button."></figure>
-  <ul class="facts"><li><b>253 effects</b> in six groups, with search. Wear several at once and set how strong each one is.</li><li><b>Your picture stays here.</b> Finding your face and drawing on it both happen on your PC.</li><li><b>Webcam, picture or screen</b> as the source, one at a time. Crop, zoom, light and colour by hand or automatic.</li><li><b>Record</b> with your webcam's sound, take photos, and bring your own LUTs and PNG files.</li></ul>
-  <div class="pair"><figure><img src="shots/list.png" width="1280" height="800" loading="lazy" alt="The list of effects, each shown on your own picture."><figcaption>Every effect is shown on your own picture before you pick it.</figcaption></figure>
-  <figure><img src="shots/sources.png" width="1280" height="800" loading="lazy" alt="The Sources panel: inputs, outputs and the programs using the camera."><figcaption>Sources: what comes in, what goes out, and who is using it.</figcaption></figure></div>
-</section>
+<section class="scene door" id="door" aria-labelledby="hd"><div class="view"><img class="art" src="scene/door.webp" width="1672" height="941" loading="lazy" alt="The webcam on its monitor in front of a red wall, with a brass bell hanging beside it"><img class="lay swing" src="scene/bell.webp" alt="" loading="lazy"><div class="card" aria-hidden="true"><img src="scene/card.webp" alt="" loading="lazy"><b>NJ-Camera is paused</b></div></div>
+  <div class="say"><h2 id="hd">Somebody at the door?</h2><p>Press <b>Hide me</b>. Everyone in the call sees a card instead of you, until you press <b>Show me</b>.</p><p>The app also lists which programs are taking its picture right now.</p>
+  <button class="bell" id="bell" aria-pressed="false"><span></span><i>Ring the bell</i></button></div></section>
 
-<section class="start" id="start">
-  <h2>Start</h2>
-  <ol><li>Download the zip and open <b>Open Camera.exe</b>.</li><li>Press <b>Start camera</b>. The first time, Windows asks permission to install it.</li><li>In your call or browser, choose the camera named <b>Open Camera</b>.</li></ol>
-  <div class="honest"><h3>Good to know</h3><p>It is a software camera and says so. A site or app that refuses software cameras will refuse this one too.</p><p>Tried with Chrome and Edge. Not yet tried by us: OBS, Zoom, Teams, Windows 10. Told us it works, or does not? <a href="https://github.com/NJ-Burrito/Open-Camera/issues">Open an issue</a>.</p><p>The program is not signed, so Windows may warn you the first time.</p></div>
-  <p><a class="go" href="https://github.com/NJ-Burrito/Open-Camera/releases/latest">Download for Windows</a></p>
-</section>
+<section class="scene app" id="app" aria-labelledby="ha"><div class="view"><img class="art" src="scene/app.webp" width="1672" height="1170" loading="lazy" alt=""><div class="screen" tabindex="0" role="region" aria-label="Picture of the app"><img src="shots/main.webp" id="shot" width="1280" height="800" loading="lazy" alt="The NJ-Camera window: the live picture, the effects worn in a row below it, and the Add effect button."></div></div>
+  <div class="bar"><h2 id="ha">The whole app</h2><div class="tabs" role="group" aria-label="Which part of the app to show"><button aria-pressed="true" data-shot="main" data-alt="The NJ-Camera window: the live picture, the effects worn in a row below it, and the Add effect button.">Your picture</button><button aria-pressed="false" data-shot="list" data-alt="The list of effects, each shown on your own picture.">Effects</button><button aria-pressed="false" data-shot="sources" data-alt="The Sources panel: inputs, outputs and the programs using the camera.">Sources</button></div></div></section>
+
+<section class="facts" aria-label="What it does"><ul><li><b>Your picture stays here.</b> Finding your face and drawing on it both happen on your PC.</li><li><b>Webcam, picture or screen</b> as the source, one at a time. Crop, zoom, light and colour by hand or automatic.</li><li><b>Record</b> with your webcam’s sound, and take photos.</li></ul></section>
+
+<section class="scene start" id="start" aria-labelledby="hs"><div class="view"><img class="art" src="scene/box.webp" width="1672" height="941" loading="lazy" alt="The webcam in an open cardboard box, with a top hat and heart glasses beside it"></div>
+  <div class="say"><h2 id="hs">Out of the box</h2><ol><li>Download the zip and open <b>NJ-Camera.exe</b>.</li><li>Press <b>Start camera</b>. The first time, Windows asks permission to install it.</li><li>In your call or browser, choose the camera named <b>NJ-Camera</b>.</li></ol><p><a class="go" href="https://github.com/NJ-Burrito/NJ-Camera/releases/latest">Download for Windows</a></p></div></section>
+<section class="honest" aria-labelledby="hg"><h2 id="hg">Good to know</h2><div><p>It is a software camera and says so. A site or app that refuses software cameras will refuse this one too.</p><p>Tried with Chrome and Edge. Not yet tried by us: OBS, Zoom, Teams, Windows 10. Works for you, or does not? <a href="https://github.com/NJ-Burrito/NJ-Camera/issues">Open an issue</a>.</p><p>The program is not signed, so Windows may warn you the first time.</p></div></section>
 </main>
-<footer><nj-signature></nj-signature><p>Made in Amman by <a href="https://nj-burrito.github.io/">Nader Alzghoul</a>. MIT licence. Set in <a href="https://nj-burrito.github.io/NJ-Font/">NJ-Font</a>. Not made by or connected to Snap Inc.</p><p>More free tools: <a href="https://nj-burrito.github.io/NJ-Font/">NJ-Font</a> · <a href="https://nj-burrito.github.io/QA-Wrap/">QA-Wrap</a> · <a href="https://nj-burrito.github.io/NJ-Kit/">NJ-Kit</a> · <a href="https://nj-burrito.github.io/Profile-Wrap/">Profile-Wrap</a> · <a href="https://nj-burrito.github.io/Business-Wrap/">Business-Wrap</a> · <a href="https://nj-burrito.github.io/NJ-Whip/">NJ-Whip</a> · <a href="https://nj-burrito.github.io/NJ-Flush/">NJ-Flush</a> · <a href="https://nj-burrito.github.io/NJ-Sort/">NJ-Sort</a> · <a href="https://nj-burrito.github.io/NJ-Wallpaper/">NJ-Wallpaper</a> · <a href="https://nj-burrito.github.io/story-wrap/">Story-Wrap</a></p></footer>
+<footer><div class="foot"><div class="by"><nj-signature></nj-signature><p>Made in Amman by <a href="https://nj-burrito.github.io/">Nader Alzghoul</a></p>
+<p class="do"><a class="go" href="https://github.com/NJ-Burrito/NJ-Camera/releases/latest">Download NJ-Camera</a><a href="https://github.com/NJ-Burrito/NJ-Camera">Source on GitHub</a><a href="https://github.com/NJ-Burrito/NJ-Camera/blob/main/LICENSE">MIT licence</a></p><p class="fine">Not made by or connected to Snap Inc.</p></div>
+<nav aria-labelledby="more"><h2 id="more">More free tools</h2><ul><li><a href="https://nj-burrito.github.io/NJ-Font/"><b>NJ-Font</b><span>Fonts for Arabic and Latin</span></a></li><li><a href="https://nj-burrito.github.io/QA-Wrap/"><b>QA-Wrap</b><span>Bug reports from a test session</span></a></li><li><a href="https://nj-burrito.github.io/NJ-Kit/"><b>NJ-Kit</b><span>A working method in 63 skills</span></a></li><li><a href="https://nj-burrito.github.io/Profile-Wrap/"><b>Profile-Wrap</b><span>Plans and checks LinkedIn posts</span></a></li><li><a href="https://nj-burrito.github.io/Business-Wrap/"><b>Business-Wrap</b><span>Requirements documents in two languages</span></a></li><li><a href="https://nj-burrito.github.io/NJ-Whip/"><b>NJ-Whip</b><span>An on-screen whip for Windows</span></a></li><li><a href="https://nj-burrito.github.io/NJ-Flush/"><b>NJ-Flush</b><span>Frees memory with a flush</span></a></li><li><a href="https://nj-burrito.github.io/NJ-Sort/"><b>NJ-Sort</b><span>Puts desktop icons back</span></a></li><li><a href="https://nj-burrito.github.io/NJ-Wallpaper/"><b>NJ-Wallpaper</b><span>A light live wallpaper</span></a></li><li><a href="https://nj-burrito.github.io/story-wrap/"><b>Story-Wrap</b><span>Arabic story reels</span></a></li></ul></nav></div></footer>
 <script src="nj-signature.js" defer></script><script src="room.js" defer></script>
 </body></html>
