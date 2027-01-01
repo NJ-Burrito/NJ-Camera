@@ -2204,6 +2204,39 @@ fn seen_by_opens_the_list_and_leaves_the_camera_on() {
 }
 
 #[test]
+fn updates_are_asked_for_by_a_button_and_a_row_of_the_menu() {
+    use crate::update::{State, sample};
+    let mut w = Window::new(960.0, 600.0);
+    w.app.menu = true;
+    w.quiet();
+    w.ask("Check for updates", Act::Click, None);
+    w.quiet();
+    assert!(w.app.about.is_some());
+    assert_eq!(w.app.updater.state, State::Checking);
+    w.app.updater.state = State::Rest;
+    w.quiet();
+    w.press("about-update");
+    assert_eq!(w.app.updater.state, State::Checking);
+    let found = sample([9, 9, 9]);
+    w.app.updater.state = State::Found(found);
+    w.quiet();
+    assert!(w.said("Version 9.9.9 is out."));
+    w.press("about-update");
+    assert_eq!(w.app.updater.state, State::Installing(found));
+    w.press("about-update");
+    assert_eq!(
+        w.app.updater.state,
+        State::Installing(found),
+        "once is enough"
+    );
+    w.app.updater.state = State::Ready(found);
+    w.quiet();
+    assert!(!w.app.quitting);
+    w.press("about-update");
+    assert!(w.app.quitting, "the new one starts when this one has ended");
+}
+
+#[test]
 fn what_the_simulated_users_missed_is_there() {
     let mut w = sources(Vec::new());
     // The Windows Camera app says whether it is on, and one press changes it.

@@ -182,6 +182,7 @@ pub struct App {
     /// The slow effect notice already answered, and one a developer picture shows.
     slow_seen: Option<crate::engine::Slow>,
     pub shown_slow: Option<crate::engine::Slow>,
+    pub updater: crate::update::Updater,
 }
 
 #[cfg(windows)]
@@ -284,6 +285,7 @@ impl App {
             status_copied: false,
             slow_seen: None,
             shown_slow: None,
+            updater: Default::default(),
             offer: None,
             bin: crate::shell::recycle,
             look_menu: None,
@@ -367,6 +369,7 @@ impl App {
         if !cfg!(test) {
             std::thread::spawn(move || {
                 std::thread::sleep(most);
+                crate::update::restart();
                 std::process::exit(0);
             });
         }
@@ -412,6 +415,7 @@ impl App {
     /// What has to happen also while the window is minimised or hidden.
     pub fn logic(&mut self, ctx: &egui::Context) {
         self.come_and_go(ctx);
+        self.updater.poll();
         self.after_launch();
         self.expire(ctx.input(|i| i.time));
         let minimised = self.away || ctx.input(|i| i.viewport().minimized.unwrap_or(false));

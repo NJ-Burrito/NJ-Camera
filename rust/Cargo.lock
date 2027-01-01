@@ -507,15 +507,15 @@ dependencies = [
 
 [[package]]
 name = "camera-workbench"
-version = "0.7.0"
+version = "0.9.0"
 dependencies = [
  "eframe",
  "image",
- "nokhwa",
  "nj-camera-effect-core",
  "nj-camera-face",
  "nj-camera-recorder",
  "nj-camera-render",
+ "nokhwa",
  "pollster",
  "rfd",
  "serde",
@@ -1818,6 +1818,42 @@ dependencies = [
 ]
 
 [[package]]
+name = "nj-camera-effect-core"
+version = "0.1.0"
+dependencies = [
+ "serde",
+ "serde_json",
+]
+
+[[package]]
+name = "nj-camera-face"
+version = "0.1.0"
+dependencies = [
+ "image",
+ "ort",
+]
+
+[[package]]
+name = "nj-camera-recorder"
+version = "0.1.0"
+dependencies = [
+ "windows",
+]
+
+[[package]]
+name = "nj-camera-render"
+version = "0.1.0"
+dependencies = [
+ "image",
+ "nj-camera-effect-core",
+ "nj-camera-face",
+ "pollster",
+ "resvg",
+ "wgpu",
+ "windows-sys 0.61.2",
+]
+
+[[package]]
 name = "nohash-hasher"
 version = "0.2.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -2234,42 +2270,6 @@ name = "once_cell"
 version = "1.21.4"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "9f7c3e4beb33f85d45ae3e3a1792185706c8e16d043238c593331cc7cd313b50"
-
-[[package]]
-name = "nj-camera-effect-core"
-version = "0.1.0"
-dependencies = [
- "serde",
- "serde_json",
-]
-
-[[package]]
-name = "nj-camera-face"
-version = "0.1.0"
-dependencies = [
- "image",
- "ort",
-]
-
-[[package]]
-name = "nj-camera-recorder"
-version = "0.1.0"
-dependencies = [
- "windows",
-]
-
-[[package]]
-name = "nj-camera-render"
-version = "0.1.0"
-dependencies = [
- "image",
- "nj-camera-effect-core",
- "nj-camera-face",
- "pollster",
- "resvg",
- "wgpu",
- "windows-sys 0.61.2",
-]
 
 [[package]]
 name = "openssl"

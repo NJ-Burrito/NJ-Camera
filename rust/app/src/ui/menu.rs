@@ -110,6 +110,7 @@ impl App {
                 Some(self.settings.start_on_launch),
             ),
             ("Setup question", None),
+            ("Check for updates", None),
             ("About NJ-Camera", None),
         ];
         let corner = button.rect.right_bottom() + vec2(0.0, 6.0);
@@ -132,7 +133,11 @@ impl App {
                 self.picked = [false; 4];
                 self.ask = true;
             }
-            Some(7) => self.about = Some(ui.input(|i| i.time)),
+            Some(7) => {
+                self.about = Some(ui.input(|i| i.time));
+                self.updater.check(ui.ctx());
+            }
+            Some(8) => self.about = Some(ui.input(|i| i.time)),
             _ => {}
         }
     }

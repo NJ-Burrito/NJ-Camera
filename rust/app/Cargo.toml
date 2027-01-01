@@ -1,6 +1,6 @@
 [package]
 name = "camera-workbench"
-version = "0.8.0"
+version = "0.9.0"
 edition.workspace = true
 rust-version.workspace = true
 license.workspace = true
@@ -21,7 +21,7 @@ vcam-host = { path = "../crates/vcam-host" }
 nj-camera-recorder = { path = "../crates/recorder" }
 vcam-source = { path = "../crates/vcam-source" }
 windows-sys = { version = "0.61.2", features = ["Win32_Foundation", "Win32_Graphics_Gdi", "Win32_Security", "Win32_System_LibraryLoader", "Win32_System_Memory", "Win32_UI_WindowsAndMessaging", "Win32_System_Threading", "Win32_UI_Input_KeyboardAndMouse", "Win32_UI_Shell", "Win32_System_SystemInformation"] }
-windows = { version = "0.62.2", features = ["Win32_Media_DirectShow", "Win32_Media_MediaFoundation", "Win32_System_Com", "Win32_System_Ole", "Win32_System_Variant"] }
+windows = { version = "0.62.2", features = ["Win32_Media_DirectShow", "Win32_Media_MediaFoundation", "Win32_Networking_WinInet", "Win32_Security_Cryptography", "Win32_System_Com", "Win32_System_Com_Urlmon", "Win32_System_Ole", "Win32_System_Variant"] }
 
 [build-dependencies]
 winresource = "0.1"

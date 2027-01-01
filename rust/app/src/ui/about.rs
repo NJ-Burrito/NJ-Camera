@@ -3,6 +3,7 @@
 use super::App;
 use super::theme::{self, INK, MUTED};
 use super::{mark, start};
+use crate::update::{self, State};
 use eframe::egui::{Align2, Id, Rect, Ui, pos2, vec2};
 
 /// How long the pen takes, in seconds.
@@ -82,6 +83,78 @@ impl App {
             if theme::button_at(ui, close, id, "Close", font, theme::Look::Plain).clicked() {
                 self.about = None;
             }
+            self.updates(ui, rect);
         });
+    }
+
+    /// The button that asks for a newer version, and what came of it in the line above.
+    fn updates(&mut self, ui: &mut Ui, sheet: Rect) {
+        let (button, main, line) = match &self.updater.state {
+            State::Rest => (
+                "Check for updates".into(),
+                false,
+                "NJ-Camera goes online only when you press this.".into(),
+            ),
+            State::Checking => ("Checking...".into(), false, "Asking GitHub.".into()),
+            State::Latest => (
+                "Check again".into(),
+                false,
+                "You have the newest version.".into(),
+            ),
+            State::Found(r) => (
+                format!("Update to {}", update::dotted(r.version)),
+                true,
+                format!("Version {} is out.", update::dotted(r.version)),
+            ),
+            State::Installing(_) => (
+                "Updating...".into(),
+                false,
+                "Downloading it. You can go on using NJ-Camera.".into(),
+            ),
+            State::Ready(r) => (
+                "Restart now".into(),
+                true,
+                format!(
+                    "Version {} is ready. NJ-Camera closes and opens again.",
+                    update::dotted(r.version)
+                ),
+            ),
+            State::Failed(why) => ("Try again".to_string(), false, why.clone()),
+        };
+        let place = Rect::from_min_size(
+            sheet.left_bottom() + vec2(theme::SHEET_PAD, -theme::SHEET_FOOT),
+            theme::UPDATE_BUTTON,
+        );
+        let words = Rect::from_min_max(
+            pos2(place.left(), place.top() - theme::SHEET_LINE - theme::GAP_S),
+            pos2(sheet.right() - theme::SHEET_PAD, place.top() - theme::GAP_S),
+        );
+        theme::text(
+            ui.painter(),
+            words.left_center(),
+            Align2::LEFT_CENTER,
+            &line,
+            theme::sans(theme::NOTE),
+            MUTED,
+        );
+        theme::says(ui, words, Id::unique("about-update-words"), &line);
+        let look = if main {
+            theme::Look::Amber
+        } else {
+            theme::Look::Plain
+        };
+        let id = Id::unique("about-update");
+        if !theme::button_at(ui, place, id, &button, theme::bold(theme::BODY), look).clicked() {
+            return;
+        }
+        match self.updater.state.clone() {
+            State::Checking | State::Installing(_) => {}
+            State::Found(release) => self.updater.install(ui.ctx(), release),
+            State::Ready(_) => {
+                update::restart_after_quit();
+                self.quit(ui.ctx());
+            }
+            State::Rest | State::Latest | State::Failed(_) => self.updater.check(ui.ctx()),
+        }
     }
 }

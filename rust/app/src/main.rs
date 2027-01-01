@@ -13,6 +13,7 @@ mod settings;
 mod shell;
 mod still;
 mod ui;
+mod update;
 
 use eframe::egui;
 use engine::local::{Gpu, Local, Options};
@@ -60,6 +61,7 @@ fn main() -> eframe::Result {
     if !dev.unattended() && !first_instance(dev.demo, dev.away) {
         return Ok(());
     }
+    update::clear_old();
     // Only now: an earlier version still running keeps its settings where it knows them.
     log_crashes(if dev.demo {
         folder("LOCALAPPDATA", "NJ-Camera/demo/crash.txt")
@@ -123,11 +125,13 @@ fn main() -> eframe::Result {
             }
         });
     }
-    eframe::run_native(
+    let ended = eframe::run_native(
         "NJ-Camera",
         options,
         Box::new(move |creation| Ok(Box::new(Shell::new(creation, dev)))),
-    )
+    );
+    update::restart();
+    ended
 }
 
 /// The window program has no console, so a crash is written down where it can be read.

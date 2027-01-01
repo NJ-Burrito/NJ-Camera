@@ -71,7 +71,8 @@ pub const INSTALL_WIDTH: f32 = 520.0;
 pub const STEPS_SHEET: Vec2 = vec2(520.0, 376.0);
 pub const QUESTION_SHEET: Vec2 = vec2(760.0, 396.0);
 pub const STATUS_SHEET: Vec2 = vec2(560.0, 440.0);
-pub const ABOUT_SHEET: Vec2 = vec2(520.0, 380.0);
+pub const ABOUT_SHEET: Vec2 = vec2(520.0, 412.0);
+pub const UPDATE_BUTTON: Vec2 = vec2(180.0, 40.0);
 /// The title's middle on the sheets that open the program.
 pub const SHEET_HEAD_LOW: f32 = 42.0;
 /// In the help: the columns' first line, the causes', a cause's step under its name, and the

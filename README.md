@@ -38,7 +38,7 @@
 | 🎩 **253 effects** | Face, Colour, Style, Head, Room and Shape, with tags and search. Several at once, each with its own strength. |
 | 🚪 **Hide me** | One press, and everybody sees a "paused" card instead of you. |
 | 👀 **Who is using it** | A list of the programs taking the picture right now. |
-| 🔒 **Stays on your PC** | Face tracking and drawing both happen on your computer. There is no network code in the program. |
+| 🔒 **Stays on your PC** | Face tracking and drawing both happen on your computer. The program goes online only when you press **Check for updates**, and then only to GitHub. |
 | 🎛️ **Sources** | Webcams, picture files and screens, one live at a time. Crop, zoom, light and colour, by hand or automatic. |
 | ⏺️ **Record** | Video with the webcam's sound, photos, global shortcuts and a mini window. |
 | 🧩 **Your own** | `.cube` LUTs, PNG and SVG pictures, and effect packs. |
